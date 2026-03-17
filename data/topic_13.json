@@ -1,0 +1,1022 @@
+{
+  "title": "Тема 13: НЕБЛАГОПРИЯТНО ВРЕМЕ ЗА ПЪТУВАНЕ ГОДИШНИТЕ СЕЗОНИ И УПРАВЛЕНИЕТО НА МПС",
+  "topic": "13",
+  "questions": [
+    {
+      "number": "1/1",
+      "points": 2,
+      "question": "При движение през нощта МПС трябва да бъдат:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "с включени къси или дълги светлини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с включени габаритни светлини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с включен светлина за осветяване на задната табела с регистрационния номер",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с включен авариен сигнал",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/1",
+      "points": 2,
+      "question": "При движение при намалена видимост МПС трябва да бъде:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "с включени къси или дълги светлини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с включени габаритни светлини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с включена светлина за осветяване на задната табела с регистрационния номер",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с включен авариен сигнал",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "3/1",
+      "points": 2,
+      "question": "На водача е забранено да използва дълги светлини при:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "разминаване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "движение по осветени участъци от пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "движение зад друго МПС на разстояние, по-малко от 50 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "намалена видимост",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/1",
+      "points": 2,
+      "question": "През нощта на осветен участък от пътя движението се извършва:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "с включени къси светлини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с включени дълги светлини",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с включени само габаритни светлини",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "без включени светлини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/2",
+      "points": 2,
+      "question": "През нощта на осветен участък от пътя движението с включени дълги светлини е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "винаги разрешено",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено само при изпреварване",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "по преценка на водача",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/1",
+      "points": 2,
+      "question": "При движение през нощта по неосветен път скоростта се избира в зависимост и от дължината на участъка, осветен от фаровете.",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "6/1",
+      "points": 2,
+      "question": "През нощта, при разминаване на неосветен път, водачът е длъжен да се движи с включени:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "дълги светлини",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "къси светлини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само габаритни светлини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "7/1",
+      "points": 2,
+      "question": "Когато предприема изпреварване през нощта, водачът трябва:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да бъде внимателен, защото има видимост само в дължината на осветения участък",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да бъде внимателен, защото може да бъде заслепен от светлините на насрещно движещите се автомобили",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да подаде звуков сигнал преди да започне изпреварването",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да включи дългите светлини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/1",
+      "points": 2,
+      "question": "През деня двуколесните моторни превозни средства трябва да се движат с  включени къси светлини:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "само при намалена видимост",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "винаги, независимо от видимостта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само извън населените места",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само в периода от 1 ноември до 1 март",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/2",
+      "points": 2,
+      "question": "През деня, с включени къса светлина отпред и габаритна светлина отзад, трябва да се движат:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "мотоциклетите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотопедите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "велосипедите",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само мотоциклетите с кош",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/3",
+      "points": 2,
+      "question": "През деня мотоциклетите и мотопедите трябва да се движат с включени:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "къси светлини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "дълги светлини",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "габаритни светлини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "9/1",
+      "points": 2,
+      "question": "През деня, моторните превозни средства се движат с включени светлини за движение през деня или с къси светлини.",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/2",
+      "points": 2,
+      "question": "Кои от посочените светлини на автомобила се използват при движение през деня?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "светлини за движение през деня",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "къси светлини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "дълги светлини",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "габаритни светлини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "11/1",
+      "points": 2,
+      "question": "”Дневните светлини” са предназначени:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "за подобряване на възприемането и видимостта на предната част на ППС при движението му",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "за обозначаване през деня на паркирано МПС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "за движение по осветен път през нощта",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "за подобряване осветеността на пътя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "12/1",
+      "points": 2,
+      "question": "Разрешено ли е допълнителните светлини за мъгла да се използват самостоятелно?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "13/1",
+      "points": 2,
+      "question": "Допълнителни светлини за мъгла се използват само при значително намалена видимост:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "поради мъгла",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "поради снеговалеж",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "поради дъжд",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "през тъмната част от денонощието",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "13/2",
+      "points": 2,
+      "question": "Разрешено ли е допълнителните светлини за мъгла да се използват при снеговалеж?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да, във всички случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, но само при значително намалена видимост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "13/3",
+      "points": 2,
+      "question": "Разрешено ли е допълнителните светлини за мъгла да се използват при дъжд?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да, във всички случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, но само при значително намалена видимост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "14/1",
+      "points": 2,
+      "question": "Използването на дългите светлини е забранено, когато при снеговалеж видимостта е намалена.",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не е забранено, но е неправилно",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "15/1",
+      "points": 2,
+      "question": "Допълнителна задна светлина за мъгла е разрешено да се използва:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "при движение през нощта",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "винаги при намалена видимост",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само когато видимостта е намалена под 50 м",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "16/1",
+      "points": 2,
+      "question": "Разрешено ли е при движение в мъгла да използвате дългите светлини?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да, но е неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "17/1",
+      "points": 2,
+      "question": "Превключването от дълги на къси светлини преди разминаване през нощта се извършва, когато разстоянието между двата автомобила е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не по-малко от 50 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не по-малко от 100 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не по-малко от 150 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не по-малко от 200 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/1",
+      "points": 2,
+      "question": "При разминаване през нощта превключването от дълги на къси светлини е задължително, когато:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "разстоянието между превозните средства е не по-малко от 150 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "насрещният водач подаде сигнал чрез превключването на светлините",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разстоянието между превозните средства е не по-повече от 50 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/1",
+      "points": 2,
+      "question": "Преди разминаване през нощта, когато водачът на насрещното МПС подаде сигнал чрез светлините, длъжни ли сте да превключите от дълги на къси светлини?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да, независимо от разстоянието",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не, ако разстоянието е по-голямо от 150 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не, защото не съм длъжен да се съобразявам с неговите сигнали",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, но само ако разстоянието между автомобилитге е по-малко от 50 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "20/1",
+      "points": 2,
+      "question": "През нощта движението зад друго МПС на разстояние по-малко от 50 м се извършва с включени:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "къси светлини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "дълги светлини",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само габаритни светлини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "21/1",
+      "points": 2,
+      "question": "Как ще постъпите при заслепяване от светлините на насрещно движещото се превозно средство?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "ще намаля скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ще се движа с готовност за спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ще продължа движението, като включа дългите светлини",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ще сигнализирам със звуков сигнал",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/2",
+      "points": 2,
+      "question": "Кое от изброените действия е опасно при навлизане в заледен участък от пътя?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "рязкото намаляване на скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "рязкото подаване на газ",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "изключването на скоростния механизъм",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "навлизането с висока скорост",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "23/1",
+      "points": 2,
+      "question": "Кое от изброените действия е най-опасно при навлизане в заледен пътен участък?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "навлизането с висока скорост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "задържане натиснат педала на съединителя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "изключването на скоростния механизъм",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "23/2",
+      "points": 2,
+      "question": "Кое от изброените действия е най-опасно при движение по този заледен пътен участък?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_13_18.07.2023-17_56_49_BG/assets/29191.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "рязкото подаване на газ",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "задържане натиснат педала на съединителя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "превключването на скоростния механизъм",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "24/1",
+      "points": 2,
+      "question": "Този знак сигнализира за:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_13_18.07.2023-17_56_49_BG/assets/29110.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "задължително движение с вериги за сняг най-малко на две от двигателните колела",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "хлъзгав участък от пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забрана за движение с неподходящи за сезона гуми",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "25/1",
+      "points": 2,
+      "question": "На кои колела на автомобила се поставят при необходимост веригите за сняг?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "веригите за сняг се поставят винаги на предните колела",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на колелата, които не се задвижват от двигателя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на колелата, които се задвижват от двигателя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "веригите за сняг се поставят винаги на задните колела",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/1",
+      "points": 2,
+      "question": "Разрешено ли е използването на гуми с шипове при движение по пътищата, отворени за обществено ползване?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не е разрешено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, винаги при сняг и зимни условия",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, но само когато пътните условия изискват това",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не е разрешено, само за автомобили с обща маса над 3,5 t",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "27/1",
+      "points": 2,
+      "question": "При намалена видимост под 50 м е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "паркирането",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "тегленето",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "завиването в обратна посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "движението без включени светлини",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "28/1",
+      "points": 2,
+      "question": "При намалена видимост под 50 м е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "спирането за престой на платното за движение извън населено място без включени габаритни светлини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "движението на извънгабаритни ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "изпреварването",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "движението на самоходни машини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "28/2",
+      "points": 2,
+      "question": "При намалена видимост под 50 м е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "движението на извънгабаритни ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "спирането за престой на платното за движение на извънгабаритни ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "изпреварването",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "движението на самоходни машини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "28/3",
+      "points": 2,
+      "question": "При намалена видимост под 50 м е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "тегленето",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "завиването в обратна посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "спирането за престой",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "движението назад",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "29/1",
+      "points": 2,
+      "question": "Какво влияние оказва върху движението на превозното средство силният страничен вятър?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "може да го отклони от посоката му на движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не му влияе",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "намалява разхода на гориво",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "30/1",
+      "points": 2,
+      "question": "При тази ситуация трябва да намалите скоростта и да управлявате с готовност за спиране заради:",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_13_18.07.2023-17_56_49_BG/assets/59_video.mp4",
+      "answers": [
+        {
+          "text": "синия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "зеления автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трактора",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "31/1",
+      "points": 2,
+      "question": "Какво е правилното поведение при тази ситуация (поради мъгла видимостта е намалена под 50 m)?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_13_18.07.2023-17_56_49_BG/assets/62_video.mp4",
+      "answers": [
+        {
+          "text": "намалявам скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "включвам задните светлини за мъгла",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "управлявам с допустимата за пътя скорост",
+          "image": null,
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

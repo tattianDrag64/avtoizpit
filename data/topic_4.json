@@ -1,0 +1,4350 @@
+{
+  "title": "Тема 4: РЕГУЛИРАНЕ НА ДВИЖЕНИЕТО",
+  "topic": "4",
+  "questions": [
+    {
+      "number": "1/1",
+      "points": 3,
+      "question": "За кой от водачите, това положение на тялото и ръцете на регулировчика е сигнал, че може да премине направо или да завие надясно?",
+      "image": "data/media/topic_4/q_1_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на жълтия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на зеления автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "1/2",
+      "points": 3,
+      "question": "За кой от водачите, това положение на тялото и ръцете на регулировчика е сигнал, че може да премине направо или да завие надясно?",
+      "image": "data/media/topic_4/q_1_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на зеления автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на жълтия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/1",
+      "points": 3,
+      "question": "За кой от водачите, това положение на тялото и ръцете на регулировчика е сигнал, че преминаването е забранено във всички посоки?",
+      "image": "data/media/topic_4/q_2_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на зеления автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на жълтия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/2",
+      "points": 3,
+      "question": "За кой от водачите, това положение на тялото и ръцете на регулировчика е сигнал, че преминаването е забранено във всички посоки?",
+      "image": "data/media/topic_4/q_2_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на жълтия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на зеления автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "3/1",
+      "points": 3,
+      "question": "Сигналът на регулировчика означава, че:",
+      "image": "data/media/topic_4/q_3_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "преминаването ми е забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мога да завия надясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мога да завия наляво",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мога да завия в обратна посока",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "3/2",
+      "points": 3,
+      "question": "Сигналът на регулировчика означава, че:",
+      "image": "data/media/topic_4/q_3_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "преминаването ми е забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мога да завия надясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мога да завия наляво",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мога да завия в обратна посока",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/1",
+      "points": 3,
+      "question": "Сигналът на регулировчика означава, че:",
+      "image": "data/media/topic_4/q_4_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "мога да премина направо",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мога да завия надясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мога да завия наляво",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мога да завия в обратна посока",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/2",
+      "points": 3,
+      "question": "Сигналът на регулировчика означава, че:",
+      "image": "data/media/topic_4/q_4_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "мога да премина направо",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мога да завия надясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мога да завия наляво",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мога да завия в обратна посока",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/1",
+      "points": 3,
+      "question": "За кой от водачите, това положение на тялото и ръцете на регулировчика е сигнал, значението на който е „Преминаването е разрешено”?",
+      "image": "data/media/topic_4/q_5_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на зеления автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на жълтия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/2",
+      "points": 3,
+      "question": "За кой от водачите, това положение на тялото и ръцете на регулировчика е сигнал, значението на който е „Преминаването е разрешено”?",
+      "image": "data/media/topic_4/q_5_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на зеления автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на жълтия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "6/1",
+      "points": 3,
+      "question": "За кой от водачите, това положение на тялото и ръцете на регулировчика е сигнал, значението на който е „Преминаването е забранено”?",
+      "image": "data/media/topic_4/q_6_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на зеления автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на жълтия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "6/2",
+      "points": 3,
+      "question": "За кой от водачите, това положение на тялото и ръцете на регулировчика е сигнал, значението на който е „Преминаването е забранено”?",
+      "image": "data/media/topic_4/q_6_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на зеления автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на жълтия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "7/1",
+      "points": 3,
+      "question": "Сигналът на регулировчика означава, че е:",
+      "image": "data/media/topic_4/q_7_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено да завия наляво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено да премина направо",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено да завия надясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено да завия в обратна посока",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "7/2",
+      "points": 3,
+      "question": "Сигналът на регулировчика означава, че:",
+      "image": "data/media/topic_4/q_7_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "преминаването ми е забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е разрешено да завия надясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е разрешено да завия наляво",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е разрешено да завия в обратна посока",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/1",
+      "points": 3,
+      "question": "Сигналът на регулировчика означава, че:",
+      "image": "data/media/topic_4/q_8_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "преминаването ми е забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е разрешено да завия надясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е разрешено да завия наляво",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е разрешено да завия в обратна посока",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/2",
+      "points": 3,
+      "question": "Сигналът на регулировчика означава, че:",
+      "image": "data/media/topic_4/q_8_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "преминаването ми е забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е разрешено да завия надясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е разрешено да завия наляво",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е разрешено да завия в обратна посока",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/1",
+      "points": 3,
+      "question": "Значението на този сигнал на регулировчика е:",
+      "image": "data/media/topic_4/q_10_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "„Внимание, спри!”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "„Премини с повишено внимание”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Внимание”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Пропусни движещите се по пресичания път”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/2",
+      "points": 3,
+      "question": "Значението на този сигнал на регулировчика е:",
+      "image": "data/media/topic_4/q_10_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "„Внимание, спри!”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "„Премини с повишено внимание”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Внимание”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Пропусни движещите се по пресичания път”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "11/1",
+      "points": 3,
+      "question": "Значението на този немигащ сигнал на светофара е:",
+      "image": "data/media/topic_4/q_11_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "„Преминаването е забранено”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "„Преминаването е разрешено”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Внимание!”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Внимание, спри!”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "12/1",
+      "points": 3,
+      "question": "Значението на този сигнал на светофара е:",
+      "image": "data/media/topic_4/q_12_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "„Забранено е преминаването направо или завиването надясно”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "„Забранено е навлизането в кръстовището за всички участници в движението”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Забранено е преминаването, освен на ППС, преминаващи направо или завиващи надясно”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "13/1",
+      "points": 3,
+      "question": "Значението на този сигнал на светофара е:",
+      "image": "data/media/topic_4/q_13_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "„Преминаването е забранено”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "„Преминаването е разрешено”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Внимание!”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Внимание, спри!”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "15/1",
+      "points": 3,
+      "question": "Значението на този сигнал на светофара е:",
+      "image": "data/media/topic_4/q_15_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "„Преминаването е разрешено”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "„Разрешено е преминаването във всички посоки”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Разрешено е преминаването направо и надясно”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "16/1",
+      "points": 3,
+      "question": "Значението на този немигащ сигнал на светофара е:",
+      "image": "data/media/topic_4/q_16_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "„Внимание, спри!”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "„Преминаването е разрешено”, но водачите са длъжни да бъдат внимателни и предпазливи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Преминаването е разрешено”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "17/1",
+      "points": 3,
+      "question": "Този сигнал на светофара означава, че е забранено навлизането в кръстовището на ППС, които:",
+      "image": "data/media/topic_4/q_17_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "преминават направо",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "завиват наляво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "завиват надясно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/1",
+      "points": 3,
+      "question": "Жълтата мигаща светлина:",
+      "image": "data/media/topic_4/q_18_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "означава „Внимание”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "предупреждава водачите да бъдат внимателни и предпазливи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "означава, че преминаването без спиране е забранено",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва, че движението се регулира от регулировчик",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/2",
+      "points": 3,
+      "question": "Значението на жълтата мигаща светлина на светофара е:",
+      "image": "data/media/topic_4/q_18_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "„Внимание”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "„Преминаването е забранено”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Внимание, спри!”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Преминаването без спиране е забранено”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/1",
+      "points": 3,
+      "question": "Мигащата червена светлина или две последователно мигащи една след друга червени светлини означават, че преминаването е:",
+      "image": "data/media/topic_4/q_19_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/2",
+      "points": 3,
+      "question": "Мигащата червена светлина или две последователно мигащи една след друга червени светлини означават:",
+      "image": "data/media/topic_4/q_19_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "че преминаването е забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "че преминаването е разрешено",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "че това е сигнал само за водачите на релсови превозни средства",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Внимание!”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "20/1",
+      "points": 3,
+      "question": "При тази ситуация сигналът от бавно мигаща светлина с луннобял цвят указва на участниците в движението, че:",
+      "image": "data/media/topic_4/q_20_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "светофарната уредба е в изправност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е забранено преминаването през прелеза",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "бариерите ще започнат да се спускат",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "че към прелеза се приближава влак",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "21/1",
+      "points": 3,
+      "question": "Значението на този светлинен сигнал е:",
+      "image": "data/media/topic_4/q_21_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "„Навлизането е разрешено” по пътната лента, над която е поставен",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "„Задължителна посока за движение”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Навлизането е забранено” по пътната лента, над която е поставен",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Място за задължително спиране” в пътната лента, над която е поставен",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "21/2",
+      "points": 3,
+      "question": "Този светлинен сигнал:",
+      "image": "data/media/topic_4/q_21_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "сигнализира, че навлизането по пътната лента, над която е поставен, е разрешено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "указва задължителна посока за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва място за задължително спиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранява навлизането в другите пътни ленти",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/1",
+      "points": 3,
+      "question": "Значението на този светлинен сигнал е:",
+      "image": "data/media/topic_4/q_22_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "„Навлизането е забранено” по пътната лента, над която е поставен",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "„Следва кръстовище на равнозначни пътища”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Навлизането е разрешено” по пътната лента, над която е поставен",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Място за задължително спиране”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/2",
+      "points": 3,
+      "question": "Този светлинен сигнал:",
+      "image": "data/media/topic_4/q_22_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "сигнализира, че навлизането по пътната лента, над която е поставен, е забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "указва, че е забранено движението в най-лявата пътна лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва място за задължително спиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранява движението по пътното платно над което е поставен",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "23/1",
+      "points": 3,
+      "question": "Когато и двете секции на този светофар не работят и няма пътен знак за броя и посоките на движение по пътните ленти, това означава, че:",
+      "image": "data/media/topic_4/q_23_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "навлизането по пътната лента, над която е поставен светофарът, е забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "навлизането по пътната лента, над която е поставен светофарът, е разрешено",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "водачът трябва да спре на линията, на която е поставен светофарът",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "24/1",
+      "points": 2,
+      "question": "Този пътен знак предупреждава:",
+      "image": "data/media/topic_4/q_24_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "за приближаване към подвижен мост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "за приближаване към повреден мост",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "че пътят води до кей или бряг",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "че пътят е затворен за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "25/1",
+      "points": 2,
+      "question": "Този пътен знак предупреждава:",
+      "image": "data/media/topic_4/q_25_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "че пътят води до кей или бряг",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "за приближаване към подвижен мост",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "за приближаване към повреден мост",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "че пътят е затворен за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/1",
+      "points": 2,
+      "question": "Този пътен знак предупреждава:",
+      "image": "data/media/topic_4/q_26_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "че е възможно изхвърляне на малки камъни",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "за неукрепен пътен банкет",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "за хлъзгав участък от пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "за неравности по платното за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "27/1",
+      "points": 2,
+      "question": "Този пътен знак предупреждава:",
+      "image": "data/media/topic_4/q_27_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "за опасност от срутване на камъни на пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "че е възможно да има паднали камъни на пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "че пътят отдясно е стеснен и е с разбита настилка",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "че отдясно на пътя се извършват строително-ремонтни работи",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "28/1",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_4/q_28_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "предупреждава, че е възможна появата на домашни животни на пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "сигнализира път, по който се движат ППС с животинска тяга",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранява воденето на домашни животни по платното за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва път задължителен за движение на ППС теглени от животни",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "29/1",
+      "points": 2,
+      "question": "Този пътен знак предупреждава водачите, че:",
+      "image": "data/media/topic_4/q_29_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "е възможна поява на диви животни на пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "преминават покрай зоопарк",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "пътят навлиза в ловен участък",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е възможна появата на домашни животни на пътя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "30/1",
+      "points": 2,
+      "question": "Значението на този пътен знак е:",
+      "image": "data/media/topic_4/q_30_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "\"Двупосочно движение\"",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "\"Пропусни насрещно движещите се автомобили\"",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "\"Премини ако пътят е свободен\"",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "\"Разминаването е забранено\"",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "31/1",
+      "points": 2,
+      "question": "Този пътен знак предупреждава за:",
+      "image": "data/media/topic_4/q_31_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "място на пътя, където движението се регулира със светлинни сигнали",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "кръстовище, на което светофарите са изключени или повредени",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "кръстовище, на което се пресичат равнозначни пътища",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "железопътен прелез със светофарно регулиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "32/1",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_4/q_32_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "предупреждава за възможна поява на силен страничен вятър",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "обозначава район на летище",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "предупреждава за нисколетящи самолети",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализира място за отдих",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "33/1",
+      "points": 3,
+      "question": "Значението на този пътен знак е:",
+      "image": "data/media/topic_4/q_33_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "\"Пропусни движещите се по пътя с предимство\"",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "\"Пропусни насрещно движещите се превозни средства\"",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "\"Внимание, други опасности\"",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "\"Внимание спри\"",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "36/1",
+      "points": 3,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_4/q_36_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранява влизането на ППС срещу него",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранява влизането само на леки автомобили срещу знака",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешава влизането на мотоциклетисти срещу знака",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва, че пътят е без изход",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "36/2",
+      "points": 3,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_4/q_36_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранява влизането на ППС срещу него",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "сигнализира път затворен за обществено ползване",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранява преминаването без спиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва, че пътят е без изход",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "36/4",
+      "points": 3,
+      "question": "На кои от изброените превозни средства е забранено да навлизат след този знак?",
+      "image": "data/media/topic_4/q_36_4.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "леки автомоби",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобили със специален режим на движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трактори",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "велосипеди",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "36/6",
+      "points": 3,
+      "question": "На кои от изброените превозни средства е разрешено да навлизат след този знак?",
+      "image": "data/media/topic_4/q_36_6.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "велосипеди",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ППС теглени от животни",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автомобили със специален режим на движение",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "37/2",
+      "points": 3,
+      "question": "На кои от изброените превозни средства е разрешено да навлизат след този знак?",
+      "image": "data/media/topic_4/q_37_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "автомобили със специален режим на движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "превозни средства от редовните линии за обществен превоз на пътници",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "специални автомобили",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автобуси",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "37/3",
+      "points": 3,
+      "question": "На кои от изброените превозни средства е забранено да навлизат след този знак?",
+      "image": "data/media/topic_4/q_37_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "товарни автомобили",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трактори",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобили със специален режим на движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "специални автомобили",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "37/4",
+      "points": 3,
+      "question": "На кои от изброените превозни средства е забранено да навлизат след този знак?",
+      "image": "data/media/topic_4/q_37_4.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "автомобили със специален режим на движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мотоциклети",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "велосипеди",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "37/5",
+      "points": 3,
+      "question": "На кои от изброените превозни средства е забранено да навлизат след този знак?",
+      "image": "data/media/topic_4/q_37_5.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "автобуси",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ППС теглени от животни",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобили със специален режим на движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "превозни средства от редовните линии за обществен превоз на пътници",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "38/1",
+      "points": 3,
+      "question": "Този пътен знак означава:",
+      "image": "data/media/topic_4/q_38_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "че е забранено завиването в обратна посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "че е забранено движението назад",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "край на ограничението за завиване в обратна посока",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/1",
+      "points": 3,
+      "question": "Този пътен знак забранява влизането:",
+      "image": "data/media/topic_4/q_39_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на МПС, с изключение на мотоциклети без кош и мотопеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на всички МПС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само на леки автомобили",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на всички ППС",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/2",
+      "points": 3,
+      "question": "На кои от изброените превозни средства е забранено да навлизат след този знак?",
+      "image": "data/media/topic_4/q_39_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "леки автомобили",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "товарни автомобили",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трактори",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "39/3",
+      "points": 3,
+      "question": "На кои от изброените превозни средства е забранено да навлизат след този знак?",
+      "image": "data/media/topic_4/q_39_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "мотоциклети с кош",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклети без кош",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "велосипеди",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "40/1",
+      "points": 3,
+      "question": "Значението на този пътен знак е:",
+      "image": "data/media/topic_4/q_40_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "„Забранено е влизането на товарни автомобили с допустима максимална маса над 7 t”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "„Забранено влизането на товарни автомобили с товароносимост над 7 t”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Забранено влизането на товарни автомобили, на които товарът е над 7 t”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Забранено влизането на товарни автомобили, на които натоварването на ос е над 7 t”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "41/1",
+      "points": 3,
+      "question": "Този пътен знак забранява влизането на автомобили теглещи:",
+      "image": "data/media/topic_4/q_41_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "ремаркета с две и повече оси",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "полуремаркета",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "едноосни ремаркета",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "41/2",
+      "points": 3,
+      "question": "Този пътен знак не забранява влизането на:",
+      "image": "data/media/topic_4/q_41_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "автомобил, теглещ едноосно ремарке",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобил с полуремарке",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобил, теглещ ремарке с две и повече оси",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "41/3",
+      "points": 3,
+      "question": "Значението на този пътен знак е:",
+      "image": "data/media/topic_4/q_41_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "\"Забранено е влизането на МПС с ремаркета, освен с полуремаркета или единични едноосни ремаркета\"",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "\"Забранено е влизането на МПС с ремаркета\"",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "\"Забранено е влизането на товарни автомобили\"",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "42/1",
+      "points": 3,
+      "question": "Значението на този пътен знак е:",
+      "image": "data/media/topic_4/q_42_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "\"Забранено е влизането на МПС с ремаркета\"",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "\"Забранено е влизането на МПС с ремаркета, освен с полуремаркета или единични едноосни ремаркета\"",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "42/2",
+      "points": 3,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_4/q_42_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранява влизането на МПС с ремаркета с две и повече оси",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не забранява влизането на МПС с полуремаркета",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранява влизането на МПС с единични едноосни ремаркета",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "43/1",
+      "points": 3,
+      "question": "Освен за трактори, забраната за влизане след този пътен знак се отнася и за:",
+      "image": "data/media/topic_4/q_43_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "самоходни машини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклети с кош",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "товарни автомобили",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "специални автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "43/2",
+      "points": 3,
+      "question": "Този пътен знак забранява влизането на:",
+      "image": "data/media/topic_4/q_43_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трактори",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "самоходни машини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "товарни автомобили",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ППС теглени от животни",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "44/1",
+      "points": 3,
+      "question": "Разрешено ли е влизането на мотопеди след този пътен знак?",
+      "image": "data/media/topic_4/q_44_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "44/2",
+      "points": 3,
+      "question": "Този пътен знак забранява влизането на:",
+      "image": "data/media/topic_4/q_44_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "мотоциклети",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "велосипеди",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "самоходни машини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "45/1",
+      "points": 3,
+      "question": "Задължително ли е спирането при този пътен знак?",
+      "image": "data/media/topic_4/q_45_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "45/2",
+      "points": 3,
+      "question": "Значението на този пътен знак е:",
+      "image": "data/media/topic_4/q_45_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "\"Забранено е преминаването без спиране\"",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "\"Забранено е влизането срещу знака\"",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "\"Внимание! Митница\"",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "\"Път, затворен за обществено ползване\"",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "46/1",
+      "points": 3,
+      "question": "Този пътен знак забранява:",
+      "image": "data/media/topic_4/q_46_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "влизането на изобразените ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "изпреварването на товарни автомобили от мотоциклети",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "влизането на ППС, с изключение на изобразените",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "паркирането на товарни автомобили и мотоциклети",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "46/2",
+      "points": 3,
+      "question": "На кои от изброените превозни средства е забранено да навлизат след този знак?",
+      "image": "data/media/topic_4/q_46_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "товарни автомобили",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклети",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "велосипеди",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "46/3",
+      "points": 3,
+      "question": "На кои от изброените превозни средства е забранено да навлизат след този знак?",
+      "image": "data/media/topic_4/q_46_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "товарни автомобили",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклети с кош",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклети без кош",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трактори",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "46/4",
+      "points": 3,
+      "question": "На кои от изброените превозни средства е забранено да навлизат след този знак?",
+      "image": "data/media/topic_4/q_46_4.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трактори",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "самоходни машини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ППС теглени от животни",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобили с ремаркета",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "46/5",
+      "points": 3,
+      "question": "На кои от изброените превозни средства е забранено да навлизат след този пътен знак?",
+      "image": "data/media/topic_4/q_46_5.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "автобуси",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобили с ремаркета",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобили с полуремаркета",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "товарни автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "47/1",
+      "points": 3,
+      "question": "Значението на този пътен знак е:",
+      "image": "data/media/topic_4/q_47_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "„Забранено е влизането на ППС, с маса с товар, по- голяма от означената”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "„Забранено е влизането на ППС, с товар е по-голям от означения”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Забранено е влизането на ППС с товароносимост по- голяма от означената”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Забранено е влизането на ППС с натоварване, на която и да е от осите по-голямо от означеното”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "48/1",
+      "points": 3,
+      "question": "Значението на този пътен знак е:",
+      "image": "data/media/topic_4/q_48_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "„Забранено е влизането на ППС с натоварване, на която и да е от осите, по-голямо от означеното”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "„Забранено е влизането на ППС с маса с товар, по- голяма от означената”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Забранено е влизането на ППС с товар, по-голям от означения”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Забранено е влизането на ППС с товароносимост, по- голяма от означената”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "49/1",
+      "points": 3,
+      "question": "Този пътен знак забранява влизането на пътни превозни средства:",
+      "image": "data/media/topic_4/q_49_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "с височина, включително и товара, по-голяма от означената",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с дължина, включително и товара, по-голяма от означената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с широчина, включително и товара, по-голяма от означената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "движещи се едно зад друго на разстояние по-малко от означеното",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "49/2",
+      "points": 3,
+      "question": "Този пътен знак забранява влизането след него на превозно средство, на което:",
+      "image": "data/media/topic_4/q_49_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "височината на превозното средство е по-голяма от означената",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "височината на превозното средство с товара е по- голяма от означената",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "дължината на превозното средство е по-голяма от означената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "товарът е с дължина по-голяма от означената",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "50/1",
+      "points": 3,
+      "question": "Този пътен знак забранява влизането на ППС:",
+      "image": "data/media/topic_4/q_50_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "с широчина, включително и товара, по-голяма от означената",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с дължина, включително и товара, по-голяма от означената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с височина, включително и товара, по-голяма от означената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "движещи се едно зад друго, на разстояние по-малко от означеното",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "50/2",
+      "points": 3,
+      "question": "Този пътен знак забранява влизането след него на превозно средство, на което:",
+      "image": "data/media/topic_4/q_50_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "широчината на превозното средство е по-голяма от означената",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "широчината на превозното средство с товара е по- голяма от означената",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "дължината на превозното средство е по-голяма от означената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "товарът е с дължина по-голяма от означената",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "51/1",
+      "points": 3,
+      "question": "След този пътен знак е:",
+      "image": "data/media/topic_4/q_51_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено влизането на ППС с дължината по-голяма от означената",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено влизането за ППС, на които товарът е с дължина по-голяма от означената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено влизането за ППС, на които дължината заедно с товара е по-голяма от означената",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "51/2",
+      "points": 3,
+      "question": "Този пътен знак забранява влизането на ППС:",
+      "image": "data/media/topic_4/q_51_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "с дължина, включително и товара, по-голяма от означената",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "движещи се едно зад друго, на разстояние по-малко от означеното",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с широчина, включително и товара, по-голяма от означената",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "51/3",
+      "points": 3,
+      "question": "Този пътен знак забранява влизането след него на превозно средство, на което:",
+      "image": "data/media/topic_4/q_51_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "дължината на превозното средство е по-голяма от означената",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "дължината на превозното средство с товара е по- голяма от означената",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "широчината на превозното средство е по-голяма от означената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "товарът е с широчина по-голяма от означената",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "52/1",
+      "points": 3,
+      "question": "Този пътен знак означава:",
+      "image": "data/media/topic_4/q_52_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забрана за движение на дистанция, по-малка от означената",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разстояние между автомобилите при паркиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забрана за движение на дистанция, по-голяма от означената",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "53/1",
+      "points": 3,
+      "question": "Значението на този пътен знак е:",
+      "image": "data/media/topic_4/q_53_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "край на забраните, въведени с пътни знаци",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "край на пътя с предимство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "край на всички забрани",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "55/1",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_4/q_55_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "задължава водачите да се движат само направо след знака",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "сигнализира за еднопосочно движение след знака",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва посоката на пътя с предимство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "препоръчва на водачите да се движат направо след знака",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "56/1",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_4/q_56_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "задължава водачите да завиват само надясно след знака",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "препоръчва на водачите да завиват надясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва посоката на предимството в кръстовището",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "предупреждава, че пътят завива надясно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "58/1",
+      "points": 2,
+      "question": "Този пътен знак задължава водачите да продължат движението наляво:",
+      "image": "data/media/topic_4/q_58_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пред знака",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "след знака",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "58/2",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_4/q_58_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "задължава водачите да се движат само наляво пред знака",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "задължава водачите да се движат само наляво след знака",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "задължава водачите да преминат отляво на знака",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "58/3",
+      "points": 2,
+      "question": "При този пътен знак водачът трябва:",
+      "image": "data/media/topic_4/q_58_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да премине отдясно на знака",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да продължи движението си надясно след знака",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да завие надясно след знака",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да спре вдясно от знака",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "60/1",
+      "points": 2,
+      "question": "Значението на този пътен знак е:",
+      "image": "data/media/topic_4/q_60_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "„Задължителен път само за пешеходци”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "„Пешеходна пътека”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Забранено е движението на пешеходци”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "„Пешеходна алея”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "61/1",
+      "points": 2,
+      "question": "Задължителното предписание на този пътен знак се отнася за водачите на:",
+      "image": "data/media/topic_4/q_61_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "ППС, обозначени с опознавателен знак за опасен товар",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "извънгабаритни ППС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "бавнодвижещи се ППС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "специални автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "65/1",
+      "points": 2,
+      "question": "Значението на този пътен знак е:",
+      "image": "data/media/topic_4/q_65_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "еднопосочно движение след знака",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено е завиването наляво и надясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "задължителна посока за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "движение само направо след знака",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "66/1",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_4/q_66_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "е указател за предварително престрояване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "указва началото на пътна лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва броя на лентите за движение по пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва, че пътят е с еднопосочно движение след знака",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "67/1",
+      "points": 2,
+      "question": "След този пътен знак водачът:",
+      "image": "data/media/topic_4/q_67_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да вземе мерки за ограничаване на шума",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да паркира от двете страни на пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не трябва да се движи със скорост по-висока от 40 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "67/2",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_4/q_67_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "сигнализира близост до болница",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "указва, че водачът трябва да вземе мерки за ограничаване на шума",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "указва, че може да се паркира от двете страни на пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ограничава скоростта на движение до 40 km /h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "67/4",
+      "points": 2,
+      "question": "След този пътен знак водачът:",
+      "image": "data/media/topic_4/q_67_4.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да вземе мерки за ограничаване на шума",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да паркира от двете страни на пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не трябва да се движи със скорост по-висока от 40 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "68/1",
+      "points": 2,
+      "question": "Този пътен знак сигнализира за:",
+      "image": "data/media/topic_4/q_68_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "допълнителна пътна лента за бавнодвижещи се ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "задължително заобикаляне отдясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ограничение на скоростта до 30 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "еднопосочно движение след знака",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "69/1",
+      "points": 2,
+      "question": "Този пътен знак сигнализира:",
+      "image": "data/media/topic_4/q_69_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "уширение на пътното платно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "място за неограничено паркиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "спирка на превозни средства за обществен превоз на пътници",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "пътна лента със съоръжение за аварийно спиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "72/1",
+      "points": 2,
+      "question": "За какво сигнализира този пътен знак?",
+      "image": "data/media/topic_4/q_72_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "начало на пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пътна лента за принудително спиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "допълнителна пътна лента за бавнодвижещи се ППС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "пътна лента за завиване надясно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "74/1",
+      "points": 2,
+      "question": "Този пътен знак сигнализира:",
+      "image": "data/media/topic_4/q_74_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "край на пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пътна лента в ремонт",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "средна лента за изпреварване в указаната посока",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "изход от крайпътен обект",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "75/1",
+      "points": 2,
+      "question": "Този пътен знак сигнализира:",
+      "image": "data/media/topic_4/q_75_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътна лента със съоръжение за аварийно спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пътна лента за бавнодвижещи се ППС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "място за паркиране извън пътното платно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "край на пътна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "76/1",
+      "points": 2,
+      "question": "Този пътен знак указва:",
+      "image": "data/media/topic_4/q_76_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "място за завиване в обратна посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "задължителна посока за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "начин за заобикаляне на препятствие",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "кръстовище с кръгово движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "77/1",
+      "points": 2,
+      "question": "В кой от изброените отговори е посочено вярно значението на пътния знак с допълнителна табела?",
+      "image": "data/media/topic_4/q_77_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "стесненият участък от платното за движение започва на 200 метра след знака",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "стесненият участък от платното за движение е с дължина 200 метра",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "стесненият участък от пътя завършва на 200 метра след знака",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "77/2",
+      "points": 2,
+      "question": "С допълнителната табела към този пътен знак се указва:",
+      "image": "data/media/topic_4/q_77_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разстоянието до стеснения участък от платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "дължината на стеснения участък от платното за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разстоянието до края на стеснения участък от платното за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "78/1",
+      "points": 2,
+      "question": "Пътният знак с допълнителна табела предупреждават че:",
+      "image": "data/media/topic_4/q_78_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разстоянието до участъка с последователни опасни завои е 50 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "дължината на участъка с последователни опасни завои е 50 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разстоянието от знака до края на участъка с последователни завои е 50 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "79/1",
+      "points": 2,
+      "question": "В кой отговор е посочено вярно значението на пътния знак с допълнителна табела?",
+      "image": "data/media/topic_4/q_79_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "стесненият участък от платното за движение е с дължина 200 метра",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "стесненият участък от платното за движение започва на 200 метра след знака",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "стесненият участък от пътя завършва на 200 метра след знака",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "79/2",
+      "points": 2,
+      "question": "С допълнителната табела към този пътен знак се указва:",
+      "image": "data/media/topic_4/q_79_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "дължината на стеснения участък от платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разстоянието до стеснения участък от платното за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разстоянието до края на стеснения участък от платното за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "80/1",
+      "points": 2,
+      "question": "При тази ситуация дължината на участъка с последователни опасни завои е 1000 м.",
+      "image": "data/media/topic_4/q_80_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "80/2",
+      "points": 2,
+      "question": "Пътният знак с допълнителна табела предупреждават че:",
+      "image": "data/media/topic_4/q_80_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "дължината на участъка с последователни опасни завои е 1000 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разстоянието до участъка с последователни опасни завои е 1000 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разстоянието от знака до края на участъка с последователни завои е 1000 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "81/1",
+      "points": 2,
+      "question": "Допълнителната табела указва, че в посоченото време паркирането е:",
+      "image": "data/media/topic_4/q_81_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "82/1",
+      "points": 2,
+      "question": "Допълнителната табела указва, че забраната, въведена с този знак, важи само:",
+      "image": "data/media/topic_4/q_82_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "в неработни дни",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в работни дни",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "83/1",
+      "points": 2,
+      "question": "Допълнителната табела указва, че забраната за завиване наляво се отнася:",
+      "image": "data/media/topic_4/q_83_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "само за товарните автомобили",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "за всички автомобили",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "за всички автомобили, с изключение на товарните",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "за всички ППС, с изключение на товарните автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "83/2",
+      "points": 2,
+      "question": "За кои товарни автомобили се отнася знакът с допълнителната табела?",
+      "image": "data/media/topic_4/q_83_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "за всички товарни автомобили",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само за тези с маса над 3,5 тона",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само за тези с обща маса над 7,5 тона",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само за тези с допустима максимална маса над 12,5 тона",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "84/1",
+      "points": 2,
+      "question": "За кои автомобили се отнася знакът с допълнителната табела?",
+      "image": "data/media/topic_4/q_84_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "товарните",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "леките",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автобусите",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "84/2",
+      "points": 2,
+      "question": "При тази допълнителна табела разрешено ли е водачите на леки автомобили да завиват надясно след знака?",
+      "image": "data/media/topic_4/q_84_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "85/1",
+      "points": 2,
+      "question": "При тази допълнителна табела забранено ли е водачите на леки автомобили да завиват надясно след знака?",
+      "image": "data/media/topic_4/q_85_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "85/2",
+      "points": 2,
+      "question": "Забраната, въведена с този пътен знак с допълнителна табела, отнася ли се за водачите на автобуси?",
+      "image": "data/media/topic_4/q_85_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "86/1",
+      "points": 2,
+      "question": "Задължителната посока за движение въведена с този пътен знак с допълнителна табела, се отнася за:",
+      "image": "data/media/topic_4/q_86_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "леките автомобили",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклетите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автобусите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "товарните автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "87/1",
+      "points": 2,
+      "question": "Забраната, въведена с този пътен знак с допълнителна табела, се отнася за:",
+      "image": "data/media/topic_4/q_87_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "леките автомобили",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "товарните автомобили",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклетите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автобусите",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "88/1",
+      "points": 2,
+      "question": "Допълнителната табела към пътния знак указва:",
+      "image": "data/media/topic_4/q_88_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "край на участъка, в който са забранени престоят и паркирането",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "начало на участъка, в който е забранено спирането",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "88/2",
+      "points": 2,
+      "question": "Допълнителната табела към пътния знак указва:",
+      "image": "data/media/topic_4/q_88_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "край на участъка, в който са забранени престоят и паркирането",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "начало на участъка, в който е забранено спирането",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "89/1",
+      "points": 2,
+      "question": "Допълнителната табела към пътния знак указва:",
+      "image": "data/media/topic_4/q_89_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "начало на участъка, в който е забранено паркирането",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "край на участъка, в който е забранено паркирането",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "89/2",
+      "points": 2,
+      "question": "Допълнителната табела към пътния знак указва:",
+      "image": "data/media/topic_4/q_89_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "начало на участъка, в който е забранено паркирането",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "край на участъка, в който е забранено паркирането",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "90/1",
+      "points": 2,
+      "question": "Допълнителната табела към пътния знак указва:",
+      "image": "data/media/topic_4/q_90_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "начало на участък с дължина 10 метра, където е забранено паркирането",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "че началото на участъка, в който е забранено паркирането, е след 10 метра",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "края на участък с дължина 10 метра, в който е забранено паркирането",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "91/1",
+      "points": 2,
+      "question": "Допълнителната табела към пътния знак указва:",
+      "image": "data/media/topic_4/q_91_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "продължаване зоната на действие на пътния знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "край на участък, в който са забранени престоят и паркирането",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "начало на участък, в който са забранени престоят и паркирането",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "91/3",
+      "points": 2,
+      "question": "Допълнителната табела към пътния знак указва:",
+      "image": "data/media/topic_4/q_91_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "продължаване зоната на действие на пътния знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "край на участък, в който са забранени престоят и паркирането",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "че забраната за престой и паркиране се отнася и за двете страни на пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "начало на участък, в който са забранени престоят и паркирането",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "92/1",
+      "points": 2,
+      "question": "Този пътен знак с допълнителна табела указват:",
+      "image": "data/media/topic_4/q_92_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "място за паркиране на ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "начин за паркиране на ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забрана за паркиране на тротоара",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "че е разрешено паркирането само на леки автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "93/1",
+      "points": 2,
+      "question": "В кои случаи, при тази допълнителна табела, водачът е задължен да спазва забраната, въведена с пътния знак?",
+      "image": "data/media/topic_4/q_93_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "при снеговалеж",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при сняг на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при температури, при които пътното покритие може да се заледи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при силен дъжд",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "97/1",
+      "points": 2,
+      "question": "На какво разстояние след знака, когато е поставен извън населено място, се намира опасният завой?",
+      "image": "data/media/topic_4/q_97_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "от 100 до 150 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от 150 до 200 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "от 200 до 500 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "над 500 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "97/2",
+      "points": 2,
+      "question": "На какво разстояние след знака, когато е поставен в населено място, се намира пешеходната пътека?",
+      "image": "data/media/topic_4/q_97_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "от 50 до 100 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от 100 до 150 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не повече от 50 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "непосредствено след знака",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "97/3",
+      "points": 2,
+      "question": "На какво разстояние преди опасността се поставят предупредителните пътни знаци?",
+      "image": "data/media/topic_4/q_97_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "от 50 до 100 метра в населено място",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от 100 до 150 метра извън населено място",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на не повече от 50 метра",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "непосредствено преди опасността",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "98/1",
+      "points": 2,
+      "question": "При тази ситуация на какво разстояние трябва да очакваме опасния завой, за който ни предупреждава пътният знак?",
+      "image": "data/media/topic_4/q_98_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "от 100 до 150 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от 50 до 100 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на повече от 200 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на повече от 50 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "99/1",
+      "points": 2,
+      "question": "При тази ситуация, на какво разстояние след пътния знак се намира пешеходната пътека?",
+      "image": "data/media/topic_4/q_99_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "от 50 до 100 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "до 50 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "от 100 до 150 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на 200 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "100/1",
+      "points": 2,
+      "question": "По този път извън населено място, участъкът с опасни завои започва на разстояние:",
+      "image": "data/media/topic_4/q_100_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "от 100 до 150 метра след знака",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от 50 до 100 метра след знака",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на 250 метра след знака",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не повече от 250 метра",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "101/1",
+      "points": 2,
+      "question": "Забраната, въведена с този пътен знак, е валидна:",
+      "image": "data/media/topic_4/q_101_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "до следващото кръстовище",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "до знак, който отменя забраната",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "до края на пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на 150 м след знака",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "102/1",
+      "points": 2,
+      "question": "При тази ситуация забраната за изпреварване, е валидна:",
+      "image": "data/media/topic_4/q_102_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "до края на стеснения участък от пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "до знак, който отменя забраната",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "до следващото кръстовище",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "до края на пътя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "103/1",
+      "points": 2,
+      "question": "При тази ситуация забраната от пътния знак е валидна:",
+      "image": "data/media/topic_4/q_103_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "до края на участъка от пътя с наклон",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "до знак, който отменя забраната",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на разстояние, указано в забранителния знак",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "до следващото кръстовище",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "103/2",
+      "points": 2,
+      "question": "При тази ситуация забраната за движение със скорост, по-висока от означената, е валидна:",
+      "image": "data/media/topic_4/q_103_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "до края на опасността, сигнализирана с предупредителния пътен знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "до знак, който отменя забраната",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "до следващото кръстовище",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на 50м след знака",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "104/1",
+      "points": 2,
+      "question": "При тази ситуация забраната за престой и паркиране е валидна:",
+      "image": "data/media/topic_4/q_104_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "до края на опасността, сигнализирана с предупредителния пътен знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "до знак, който отменя забраната",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "до следващото кръстовище",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само на мястото, на което са поставени знаците",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "105/1",
+      "points": 2,
+      "question": "Когато над платното за движение е поставен пътен знак с допълнителната табела “Стрелка”, това означава, че:",
+      "image": "data/media/topic_4/q_105_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "знакът се отнася само за пътната лента, над която е поставен",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "знакът не се отнася за пътната лента, над която е поставен",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "знакът се отнася само за тези, които след него продължават движението си направо",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "знакът се отнася за цялата широчина на платното за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "105/2",
+      "points": 2,
+      "question": "При тази ситуация, движението на товарни автомобили по лентата, над която е поставен пътният знак, е:",
+      "image": "data/media/topic_4/q_105_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено без ограничения",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено, но само със скорост не по-висока от означената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено, ако масата им с товар е не по-голяма от 3.5 t",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "106/1",
+      "points": 2,
+      "question": "При тази ситуация движението на товарни автомобили в лентата, над която е поставен пътният знак, е:",
+      "image": "data/media/topic_4/q_106_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "107/1",
+      "points": 2,
+      "question": "Разрешено ли е пресичането на единичната непрекъсната линия между съседните пътни ленти?",
+      "image": "data/media/topic_4/q_107_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "107/2",
+      "points": 2,
+      "question": "Пресичането на единичната непрекъсната линия между съседните пътни ленти е:",
+      "image": "data/media/topic_4/q_107_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "108/1",
+      "points": 2,
+      "question": "Пресичането на единичната непрекъсната линия между съседните пътни ленти е:",
+      "image": "data/media/topic_4/q_108_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено във всички случаи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено, освен за спиране от другата страна на пътя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "109/1",
+      "points": 2,
+      "question": "При тази ситуация пресичането на единичната непрекъсната линия е:",
+      "image": "data/media/topic_4/q_109_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено във всички случаи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено, освен за спиране от другата страна на пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "109/2",
+      "points": 2,
+      "question": "При тази ситуация, на водача на лекия автомобил е разрешено да пресече единичната непрекъсната линия за да спре от другата страна на пътя.",
+      "image": "data/media/topic_4/q_109_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "110/1",
+      "points": 2,
+      "question": "Пресичането на единичната прекъсната линия между съседните пътни ленти е:",
+      "image": "data/media/topic_4/q_110_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "110/2",
+      "points": 2,
+      "question": "При тази ситуация, на водача на лекия автомобил е разрешено да пресече единичната прекъсната линия за да спре от другата страна на пътя.",
+      "image": "data/media/topic_4/q_110_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "111/1",
+      "points": 2,
+      "question": "При тази ситуация пресичането на единичната непрекъсната линия, очертаваща границата на платното за движение, е:",
+      "image": "data/media/topic_4/q_111_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "112/1",
+      "points": 2,
+      "question": "Разрешено ли е пресичането на единичната непрекъсната линия, очертаваща границата на платното за движение?",
+      "image": "data/media/topic_4/q_112_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "113/1",
+      "points": 2,
+      "question": "Разрешено ли е пресичането на единичната прекъсната линия, очертаваща границата на платното за движение?",
+      "image": "data/media/topic_4/q_113_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "115/1",
+      "points": 2,
+      "question": "При тази ситуация на кой от автомобилите е разрешено да пресече пътната маркировка?",
+      "image": "data/media/topic_4/q_115_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "синия",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "червения",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на двата автомобила",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "116/1",
+      "points": 2,
+      "question": "При тази ситуация разрешено ли е пресичането на маркировката, за да се извърши указаната със стрелка маневра?",
+      "image": "data/media/topic_4/q_116_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "117/1",
+      "points": 2,
+      "question": "При тази ситуация разрешено ли е пресичането на маркировката, за да извършите указаната със стрелка маневра?",
+      "image": "data/media/topic_4/q_117_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "118/1",
+      "points": 2,
+      "question": "Върху маркираната с коси успоредни линии част от платното за движение навлизането е:",
+      "image": "data/media/topic_4/q_118_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено за паркиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено само за спиране за престой",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "119/1",
+      "points": 2,
+      "question": "Върху маркираната с коси успоредни линии част от платното за движение навлизането е:",
+      "image": "data/media/topic_4/q_119_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено само при изпреварване",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено само за спиране за престой",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "120/1",
+      "points": 2,
+      "question": "При тази ситуация пътната маркировка, поставена напречно на пътя, сигнализира:",
+      "image": "data/media/topic_4/q_120_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "изкуствена неравност на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "участък от пътя в ремонт",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "линия за изчакване",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "място за задължително спиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "121/1",
+      "points": 2,
+      "question": "Върху площта, очертана с жълтата начупена линия е разрешено да спрете за:",
+      "image": "data/media/topic_4/q_121_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "престой",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "паркиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "престой и паркиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "122/1",
+      "points": 2,
+      "question": "Временната пътна маркировка се разпознава по:",
+      "image": "data/media/topic_4/q_122_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "цвета на маркировката",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "широчината на линиите",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "коефициента на светлоотразяване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "123/1",
+      "points": 2,
+      "question": "При тази ситуация пресичането на линията, сигнализирана с конусите, е:",
+      "image": "data/media/topic_4/q_123_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "124/1",
+      "points": 2,
+      "question": "При тази ситуация конусите очертават линия, пресичането на която е:",
+      "image": "data/media/topic_4/q_124_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "125/1",
+      "points": 2,
+      "question": "Белият бастун, носен от пешеходец, означава, че той е:",
+      "image": "data/media/topic_4/q_125_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "сляп",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "глухоням",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "много възрастен",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "126/1",
+      "points": 2,
+      "question": "При несъответствие между временната пътна маркировка и постоянната пътна маркировка, водачите:",
+      "image": "data/media/topic_4/q_126_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да се съобразяват с временната пътна маркировка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да се съобразяват с постоянната пътна маркировка",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не трябва да се съобразяват с пътната маркировка",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "127/1",
+      "points": 2,
+      "question": "При тази ситуация, кой от пътните знаци трябва да спазва водачът на синия автомобил?",
+      "image": "data/media/topic_4/q_127_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "поставения на платното за движение преносим пътен знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "постоянно поставения пътен знак",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "128/1",
+      "points": 2,
+      "question": "“Изкуствената неравност” върху платното за движение е предназначена за:",
+      "image": "data/media/topic_4/q_128_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "ограничаване скоростта на ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "обозначаване на препятствие върху платното за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализиране на площи забранени за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

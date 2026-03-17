@@ -1,0 +1,1224 @@
+{
+  "title": "Тема 19: ОБЩО УСТРОЙСТВО НА МПС",
+  "topic": "19",
+  "questions": [
+    {
+      "number": "1/1",
+      "points": 1,
+      "question": "Съединителят е предназначен:",
+      "image": "data/media/topic_19/q_1_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да прекъсва силовата връзка между двигателя и предавателната кутия",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да осъществява връзка между двигателя и карданното предаване",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да съединява елементите на трансмисията с рамата",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да прекъсва връзката между предавателната кутия и карданното предаване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/1",
+      "points": 1,
+      "question": "Допустимата минимална дълбочина на протектора на гумите на автомобилите през периода от 1 март до 15 ноември е:",
+      "image": "data/media/topic_19/q_2_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "1,6 mm",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "0,5 mm",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "1,0 mm",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "3,0 mm",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/2",
+      "points": 1,
+      "question": "Минималната дълбочина на протектора на гумите (които не са за зимни условия) на автомобилите през периода от 15 ноември до 1 март е:",
+      "image": "data/media/topic_19/q_2_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "4,0 mm",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "0,5 mm",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "1,0 mm",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "3,0 mm",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "3/1",
+      "points": 1,
+      "question": "Когато налягането на въздуха в автомобилната гума е по-високо от предписаното, протекторът на гумата се износва:",
+      "image": "data/media/topic_19/q_3_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неравномерно, на отделни места",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само по външната страна на протектора",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "в средата на протектора по цялата окръжност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само по вътрешната страна на протектора",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/1",
+      "points": 1,
+      "question": "Когато налягането на въздуха в автомобилната гума е по-ниско от предписаното, протекторът на гумата се износва:",
+      "image": "data/media/topic_19/q_4_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "в двата края, по цялата окръжност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неравномерно, на отделни места",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "в средата на протектора по цялата окръжност",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "винаги в дясната част по посока на въртенето",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/1",
+      "points": 1,
+      "question": "Разликата между късите и дългите светлини на МПС е:",
+      "image": "data/media/topic_19/q_5_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "в дължината на осветявания участък от пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в разположението на източника на светлината",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "в цвета на светлината",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "в големината на светлинния източник",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "6/1",
+      "points": 1,
+      "question": "При намалена дължина на участъка от пътя, осветяван от фаровете на автомобила, е необходимо:",
+      "image": "data/media/topic_19/q_6_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да се регулират фаровете",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да се подмени акумулаторната батерия",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да се подменят източниците на светлина",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да се провери окачването на автомобила",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "7/1",
+      "points": 1,
+      "question": "Коя от изброените неизправности води до „пропадане” на спирачния педал?",
+      "image": "data/media/topic_19/q_7_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "изтичането на спирачна течност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "омасляването на спирачните накладки",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "високото ниво на спирачната течност",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "високата температура на спирачната течност",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/1",
+      "points": 1,
+      "question": "При спускане по наклон честото и продължително използване на спирачките:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "влошава ефективността им",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "подобрява ефективността им",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не влияе на ефективността им",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "9/1",
+      "points": 1,
+      "question": "Използването на вода като охладителна течност в охладителната уредба на МПС в зимни условия:",
+      "image": "data/media/topic_19/q_9_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не се препоръчва, защото при температура под нула градуса водата замръзва",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не се използва, защото при кипене водата се изпарява",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не се използва, защото водата причинява корозия на охладителната уредба",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е забранено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/1",
+      "points": 1,
+      "question": "При хидравлична охладителна уредба като охлаждаща течност може да се използва:",
+      "image": "data/media/topic_19/q_10_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "вода",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "нискозамръзваща течност /антифриз/",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "смес от вода и спирачна течност",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разредена със спирт нискозамръзваща течност /антифриз/",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "11/1",
+      "points": 1,
+      "question": "Трябва ли водачът да следи нивото на маслото в картера на двигателя.",
+      "image": "data/media/topic_19/q_11_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "12/1",
+      "points": 1,
+      "question": "Количеството на течността в охладителната уредба е отчетено правилно, когато проверката на нивото на течността е извършена:",
+      "image": "data/media/topic_19/q_12_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "при студен двигател",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "без съобразяване с температурата на двигателя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "при подгрят двигател",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "13/1",
+      "points": 1,
+      "question": "Как се контролира нивото на течността в охладителната уредба на МПС?",
+      "image": "data/media/topic_19/q_13_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "като се следи нивото на течността в разширителния резервоар",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "зависи от вида на охладителната течност",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "нивото на течността в охладителната уредба не се контролира",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "14/1",
+      "points": 1,
+      "question": "Увеличеният свободен ход на кормилното колело може ли да предизвиква самоволна промяна на посоката на движение на автомобила?",
+      "image": "data/media/topic_19/q_14_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "14/2",
+      "points": 1,
+      "question": "Увеличеният свободен ход на кормилното колело при управление на автомобила предизвиква:",
+      "image": "data/media/topic_19/q_14_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неустойчивост при праволинейно движение на автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "интензивно едностранно износване на гумите на двигателните колела",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трудно завъртане на кормилното колело",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "15/1",
+      "points": 1,
+      "question": "Налягането на въздуха в автомобилните гуми се измерва:",
+      "image": "data/media/topic_19/q_15_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "при “загрята” от движението гума",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "при студена гума",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "независимо от температурното състояние на гумата",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "16/1",
+      "points": 1,
+      "question": "Пониженото ниво на коя от изброените течности може да причини пътнотранспортно произшествие?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "на течността в спирачната система",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на течността в охладителната система",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на маслото в трансмисията",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "17/1",
+      "points": 1,
+      "question": "По какво се различават зимните от летните гуми?",
+      "image": "data/media/topic_19/q_17_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "по налягането на въздуха",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "по материала, от който е изработен протекторът",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "по шарките на протектора",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "по цвета",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/1",
+      "points": 1,
+      "question": "При отрицателни температури на околния въздух протекторът на летните автомобилни гуми:",
+      "image": "data/media/topic_19/q_18_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "се втвърдява и рязко намалява сцеплението на гумата с пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "омеква и се износва по-бързо",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не се влияе от температурата",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "променя цвета си",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/1",
+      "points": 1,
+      "question": "Когато през зимата няма сняг, използването на зимни гуми не е необходимо.",
+      "image": "data/media/topic_19/q_19_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "20/1",
+      "points": 1,
+      "question": "Използването на зимни гуми през летния сезон, води до:",
+      "image": "data/media/topic_19/q_20_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "увеличаване на разхода на гориво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "по-бързо износване на гумите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "намаляване на разхода на гориво",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "21/1",
+      "points": 1,
+      "question": "Светването по време на движение на този символ върху арматурното табло на автомобила означава, че:",
+      "image": "data/media/topic_19/q_21_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "има неизправност в антиблокиращата система",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "задействана е антиблокиращата система на спирачната уредба",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "спирачните накладки са износени",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "системата е готова за използване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/1",
+      "points": 1,
+      "question": "Светването на този символ върху арматурното табло означава, че:",
+      "image": "data/media/topic_19/q_22_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не се зарежда акумулаторната батерия",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не работи осветлението",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "има повреда в запалителната уредба",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "задължително трябва да се подмени акумулаторната батерия",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "23/1",
+      "points": 1,
+      "question": "Светването на този символ върху арматурното табло означава, че са включени:",
+      "image": "data/media/topic_19/q_23_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "дългите светлини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "аварийните светлини",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "габаритните светлини",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "късите светлини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "24/1",
+      "points": 1,
+      "question": "При светването на този символ върху арматурното табло, има опасност от блокиране на двигателя:",
+      "image": "data/media/topic_19/q_24_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "24/2",
+      "points": 1,
+      "question": "Светването на този символ върху арматурното табло означава, че:",
+      "image": "data/media/topic_19/q_24_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "има опасност от блокиране на двигателя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "се увеличава разходът на гориво",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "има ускорено изгаряне на маслото в картера на двигателя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "25/1",
+      "points": 1,
+      "question": "Какво трябва да предприеме водачът, когато върху арматурното табло свети този символ?",
+      "image": "data/media/topic_19/q_25_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да спре на подходящо място",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да изгаси двигателя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да продължи движението, но на по-ниска предавка",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да продължи движението, но с по-високи обороти на двигателя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/1",
+      "points": 1,
+      "question": "Светването на този символ върху арматурното табло означава, че:",
+      "image": "data/media/topic_19/q_26_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "е задействана спирачката за паркиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "са включени светлините за паркиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "налягането на маслото в двигателя е ниско",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "има повреда в спирачната система",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "28/1",
+      "points": 1,
+      "question": "Проверката на нивото на маслото в картера на двигателя се извършва:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "при неработещ двигател",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при работещ двигател в режим на средни натоварвания",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "при работещ двигател, без натоварване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "29/1",
+      "points": 1,
+      "question": "При техническото обслужване на автомобила опасност представляват:",
+      "image": "data/media/topic_19/q_29_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "проводниците за високо напрежение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "проводниците, с които се подава напрежение към фаровете",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "проводниците, с които се подава напрежение към стоп-светлините",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "проводниците с червен цвят",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "30/1",
+      "points": 1,
+      "question": "За предпазване от нараняване от въртящи се части проверки на нивото на течностите в автомобила се извършват:",
+      "image": "data/media/topic_19/q_30_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "при неработещ двигател",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при работещ двигател, но изключени предавки",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "при работещ двигател и неработеща вентилаторна перка",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "31/1",
+      "points": 1,
+      "question": "С какво трябва да се съобразявате при отварянето на капачката на разширителния резервоар на охладителната уредба при загрят двигател?",
+      "image": "data/media/topic_19/q_31_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "с опасността от заливане с гореща охладителна течност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с намаляване на количеството на охладителната течност поради изпаряване",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с понижаването на температурата на охладителната течност",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "32/1",
+      "points": 1,
+      "question": "При работа на МПС с двигател с вътрешно горене в затворено помещение най-голяма опасност представляват:",
+      "image": "data/media/topic_19/q_32_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "изгорелите газове от двигателя с вътрешно горене",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "шумът",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "вибрациите",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "бензиновите изпарения",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "34/1",
+      "points": 1,
+      "question": "Какво означават нормите Евро 1, Евро 2, Евро 3?",
+      "image": "data/media/topic_19/q_34_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "изисквания за екологичност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "изисквания за спирачна ефективност",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "изисквания за комфорта в автомобила",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "изисквания за аеродинамичност",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "38/1",
+      "points": 1,
+      "question": "По какъв начин водачите на МПС могат да допринесат за намаляване на вредните емисии отделяни от автомобилите?",
+      "image": "data/media/topic_19/q_38_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "чрез икономично управление",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "чрез поддържане на автомобила чист",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "водачите не могат да влияят на количеството на вредните емисии",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "чрез движение с висока скорост",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/1",
+      "points": 1,
+      "question": "Вредно ли е за хората шумовото замърсяване, предизвикано от превозните средства при движение?",
+      "image": "data/media/topic_19/q_39_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "40/1",
+      "points": 1,
+      "question": "Какво влияние оказва скоростта на превозното средство върху „шумовото замърсяване”?",
+      "image": "data/media/topic_19/q_40_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "с увеличаване на скоростта шумът се увеличава",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с увеличаване на скоростта шумът намалява",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "шумовото замърсяване не зависи от скоростта",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "41/1",
+      "points": 1,
+      "question": "Честата употреба на спирачки води до:",
+      "image": "data/media/topic_19/q_41_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "загуба на енергия",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "увеличаване на разхода на гориво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "износване на автомобилните гуми",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ускорено износване на окачването на автомобила",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "42/1",
+      "points": 1,
+      "question": "Антиблокиращата спирачна система (ABS) не допуска блокирането на:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "колелата на автомобила в процеса на спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "спирачния педал",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "буталото в главния спирачен цилиндър",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "42/2",
+      "points": 1,
+      "question": "Как работи антиблокиращата спирачна система (ABS)?",
+      "image": "data/media/topic_19/q_42_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "при аварийно/рязко спиране не позволява на колелата да блокират",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "усилва налягането в привода (хидравличен или пневматичен) към спирачните механизми",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "усилва натиска на педала на спирачката",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "42/3",
+      "points": 1,
+      "question": "Антиблокиращата спирачна система (ABS) не позволява на колелата да блокират при рязко спиране.",
+      "image": "data/media/topic_19/q_42_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "43/1",
+      "points": 1,
+      "question": "Антиблокиращата спирачна система (ABS) е предназначена:",
+      "image": "data/media/topic_19/q_43_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да подобри устойчивостта на автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да подобри управляемостта на автомобила при спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да увеличи налягането в спирачната система",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да намали свободния ход на спирачния педал",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "44/1",
+      "points": 1,
+      "question": "В кой случай ефектът от действието на антиблокиращата спирачна система (ABS) е най–голям?",
+      "image": "data/media/topic_19/q_44_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "при спиране на хлъзгъв път",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при спиране на сух път",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "когато накладките на спирачните механизми са износени",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "45/1",
+      "points": 1,
+      "question": "Ако при работещ двигател индикаторът на провобуксуващата система (ASR) свети постоянно, това означава че:",
+      "image": "data/media/topic_19/q_45_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "има технически проблем в системата",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "спирачните накладки са износени",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "системата е готова за използване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "46/1",
+      "points": 1,
+      "question": "Какъв е резултатът от действието на електронната стабилизираща система (ESP)?",
+      "image": "data/media/topic_19/q_46_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "запазва траекторията на движение при резки маневри",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не позволява на автомобила да потегли, когато е спрян в наклон",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не позволява развиването на високи скорости",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "поддържа постоянна скоросттта на движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "47/1",
+      "points": 1,
+      "question": "Индикаторът на електронната стабилизираща система (ESP) на арматурното табло светва за определено време, когато:",
+      "image": "data/media/topic_19/q_47_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "се активира системата",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "системата е повредена",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автомобилът е спрян",
+          "image": null,
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

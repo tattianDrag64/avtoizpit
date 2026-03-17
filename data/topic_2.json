@@ -1,0 +1,1410 @@
+{
+  "title": "Тема 2: ПЪТИЩАТА И УЛИЦИТЕ ПО КОИТО СЕ ДВИЖИМ",
+  "topic": "2",
+  "questions": [
+    {
+      "number": "1/1",
+      "points": 2,
+      "question": "Значението на този пътен знак е:",
+      "image": "data/media/topic_2/q_1_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "път с предимство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "премини, ако пътят е свободен",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "пропусни насрещно движещите се ППС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "внимание, кръстовище",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/1",
+      "points": 2,
+      "question": "Този пътен знак сигнализира:",
+      "image": "data/media/topic_2/q_4_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "че за използването на пътя се изисква платена винетна такса",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "двупосочно движение след знака",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автомобилен път",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "броя на пътните ленти за движение в една посока",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/2",
+      "points": 2,
+      "question": "При тази ситуация пътният знак сигнализира, че:",
+      "image": "data/media/topic_2/q_4_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "за използването на пътя се изисква платена винетна такса",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "маркировката, която отделя пътните ленти е разрешена за пресичане",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "и двете пътни ленти са предназначени за движение в една посока",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/3",
+      "points": 2,
+      "question": "Този пътен знак сигнализира:",
+      "image": "data/media/topic_2/q_4_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "за използването на пътя се изисква платена винетна или ТОЛ такса",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "двупосочно движение след знака",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автомобилен път",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "броя на пътните ленти за движение в една посока",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/4",
+      "points": 2,
+      "question": "Този пътен знак сигнализира:",
+      "image": "data/media/topic_2/q_4_4.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "за използването на пътя се изисква платена ТОЛ такса",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "двупосочно движение след знака",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "движение само направо след знака",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "броя на пътните ленти за движение в една посока",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/5",
+      "points": 2,
+      "question": "Този пътен знак сигнализира:",
+      "image": "data/media/topic_2/q_4_5.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "място за паркиране на електрически превозни средства за зареждане",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобилен път",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забрана за престой и паркиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/6",
+      "points": 2,
+      "question": "Този пътен знак предупреждава за:",
+      "image": "data/media/topic_2/q_4_6.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "намалена видимост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "настъпило пътнотранспортно произшествие",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "възможна е поява на силен страничен вятър",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "образувано задръстване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/7",
+      "points": 2,
+      "question": "Този пътен знак предупреждава за:",
+      "image": "data/media/topic_2/q_4_7.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "намалена видимост",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "настъпило пътнотранспортно произшествие",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "възможна е поява на силен страничен вятър",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "образувано задръстване",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "4/8",
+      "points": 2,
+      "question": "Този пътен знак предупреждава за:",
+      "image": "data/media/topic_2/q_4_8.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "опасен пътен банкет",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "опасност от хлъзгане",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "настъпило пътнотранспортно произшествие",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "образувано задръстване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/1",
+      "points": 2,
+      "question": "Този пътен знак предупреждава за:",
+      "image": "data/media/topic_2/q_5_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "опасен завой надясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "опасност ППС да излезе от пътя надясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "кръстовище, на което задължително трябва да се завие надясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "място за паркиране край пътя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/2",
+      "points": 2,
+      "question": "Този пътен знак предупреждава за:",
+      "image": "data/media/topic_2/q_5_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "опасeн завой наляво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "опасност ППС да излезе от пътя наляво",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "кръстовище, на което задължително трябва да се завие наляво",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "опасен наклон на пътя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "6/1",
+      "points": 2,
+      "question": "Този пътен знак предупреждава за:",
+      "image": "data/media/topic_2/q_6_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "последователни опасни завои, първият от които е наляво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "последователност от стръмни изкачвания и спускания",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "опасност от хлъзгане",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "препятствие, което трябва да бъде заобиколено отляво",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "6/2",
+      "points": 2,
+      "question": "Този пътен знак предупреждава за:",
+      "image": "data/media/topic_2/q_6_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "последователни опасни завои, първият от които е надясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "последователност от стръмни изкачвания и спускания",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "опасност от хлъзгане",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "препятствие, което трябва да бъде заобиколено отдясно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/1",
+      "points": 2,
+      "question": "Как се променя устойчивостта на превозното средство, когато при навлизане в завой се увеличава скоростта?",
+      "image": "data/media/topic_2/q_8_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "влошава се",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "подобрява се",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не се променя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/2",
+      "points": 2,
+      "question": "При навлизане в завой, с увеличаването на скоростта, устойчивостта на превозното средство се подобрява.",
+      "image": "data/media/topic_2/q_8_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/3",
+      "points": 2,
+      "question": "При навлизане в завой, с увеличаването на скоростта, устойчивостта на превозното средство се влошава.",
+      "image": "data/media/topic_2/q_8_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "9/1",
+      "points": 2,
+      "question": "При движение на превозното средство в завой, с висока скорост, най- опасно е:",
+      "image": "data/media/topic_2/q_9_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "възможното странично хлъзгане на автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ускореното неправилно износване на протектора на гумите",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ускореното износване на кормилната уредба",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ускореното износване на окачването",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/1",
+      "points": 2,
+      "question": "При движение в завой радиусът на завоя оказва ли влияние на устойчивостта на превозното средство?",
+      "image": "data/media/topic_2/q_10_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/2",
+      "points": 2,
+      "question": "Как се променя устойчивостта на превозното средство, при движение в завой, с намаляване на радиуса на завоя?",
+      "image": "data/media/topic_2/q_10_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "влошава се",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "подобрява се",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не се променя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "11/1",
+      "points": 2,
+      "question": "Този пътен знак предупреждава за:",
+      "image": "data/media/topic_2/q_11_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "опасен пътен банкет",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "хлъзгав участък от пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "неравности по пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "начин на паркиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "12/1",
+      "points": 2,
+      "question": "Този пътен знак предупреждава, за приближаване към:",
+      "image": "data/media/topic_2/q_12_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "платно за движение, стеснено от двете страни",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мост",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "тунел",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "съоръжение за аварийно спиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "12/2",
+      "points": 2,
+      "question": "Този пътен знак предупреждава за:",
+      "image": "data/media/topic_2/q_12_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "стесняване на платното за движение отляво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "промяна в наклона на пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "вливане на пътна лента отляво",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "опасен пътен банкет отляво",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "12/3",
+      "points": 2,
+      "question": "Този пътен знак предупреждава за:",
+      "image": "data/media/topic_2/q_12_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "платно за движение, стеснено отдясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "опасен пътен банкет отдясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "крайпътен обект отдясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "намаляване на броя на пътните ленти",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "14/1",
+      "points": 2,
+      "question": "Значението на този пътен знак е:",
+      "image": "data/media/topic_2/q_14_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "Внимание! Други опасности",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "Внимание! Пешеходна пътека",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "Внимание! Спри!",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "Внимание! Деца",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "17/1",
+      "points": 2,
+      "question": "Допълнителният контур с жълтозелен флуоресцентен светлоотразителен фон около пътния знак значава, че:",
+      "image": "data/media/topic_2/q_17_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пешеходната пътека се намира в участък от пътя, на който често стават произшествия",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пешеходната пътека не е осветена",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "след пешеходната пътека следва участък от пътя в ремонт",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "има интензивно движение на пешеходци",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "17/2",
+      "points": 2,
+      "question": "Допълнителният контур с жълтозелен флуоресцентен светлоотразителен фон около пътния знак значава, че:",
+      "image": "data/media/topic_2/q_17_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "в този участък от пътя често стават произшествия",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "знакът е валиден само при мокър път",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "следва участък от пътя в ремонт",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ограничението се отнася само за товарните автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "17/3",
+      "points": 2,
+      "question": "При тази ситуация, жълтозеленият флуоресцентен светлоотразителен фон, върху който е поставен пътният знак:",
+      "image": "data/media/topic_2/q_17_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "сигнализира, че пътният участък е с концентрация на пътнотранспортни произшествия",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "указва, че е забранено и изпреварването",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва, че ограничението на скоростта се спазва само при движение в завой",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва, че следва участък от пътя в ремонт",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/1",
+      "points": 2,
+      "question": "Този пътен знак сигнализира:",
+      "image": "data/media/topic_2/q_18_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "че следва участък от пътя с концентрация на произшествия",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "че пътят навлиза в тунел",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "за опасност от паднали камъни на пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "участък от пътя в ремонт",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/2",
+      "points": 2,
+      "question": "При тази ситуация пътните знаци сигнализират, че:",
+      "image": "data/media/topic_2/q_18_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "следва участък от пътя с концентрация на пътнотранспортни произшествия",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "следва участък от пътя в ремонт",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "съществува опасност от паднали камъни на пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "след завоя пътят навлиза в тунел",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/1",
+      "points": 2,
+      "question": "Този знак предупреждава за възможна опасност от:",
+      "image": "data/media/topic_2/q_19_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "работещи хора на платното за движение или в обхвата на пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "строителни машини на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неравности по платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "играещи деца на платното за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/2",
+      "points": 2,
+      "question": "След този пътен знак:",
+      "image": "data/media/topic_2/q_19_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на платното за движение може да има работещи хора",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да има препятствия по платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пътят е затворен за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "паркирането е забранено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "20/1",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_2/q_20_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "предупреждава, че следва участък от пътя в ремонт",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранява извършването на ремонтни работи по пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва място за извършване на товарно-разтоварна дейност на пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализира, че пътният участък е с концентрация на произшествия",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "21/1",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_2/q_21_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "предупреждава за място, където на пътя излизат велосипедисти",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "сигнализира участък от пътя, по който е забранено движението на велосипедисти",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва начало на велосипедна алея",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва начало на път само за велосипедисти",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "23/1",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_2/q_23_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "предупреждава за кръстовище с път без предимство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "указва, че на следващото кръстовище задължително трябва да се премине направо",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализира за край на пътя с предимство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализира за начало на пътя с предимство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "23/2",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_2/q_23_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "предупреждава за кръстовище с път отдясно, който е без предимство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "указва посоки за преминаване на следващото кръстовище",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализира място за спиране край пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализира за уширение на платното за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "23/3",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_2/q_23_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "предупреждава за кръстовище с път отляво, който е без предимство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "указва задължителна посока за преминаване през следващото кръстовище",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализира за пресичане на равнозначни пътища",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализира място за спиране край пътя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "25/1",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_2/q_25_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "предупреждава за кръстовище, на което се пресичат равнозначни пътища",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "указва началото на участък от пътя, в който е забранено навлизането",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализира участък от пътя, по който са забранени престоят и паркирането",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализира за край на пътя с предимство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/1",
+      "points": 2,
+      "question": "Този пътен знак предупреждава за:",
+      "image": "data/media/topic_2/q_26_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "кръстовище с кръгово движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "място, на което задължително се завива в обратна посока",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "участък от пътя, по който е забранено да се завива в обратна посока",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "остров на платното за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "28/1",
+      "points": 2,
+      "question": "На пътя пешеходни пътеки са:",
+      "image": "data/media/topic_2/q_28_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "продълженията на тротоарите и пътните банкети върху платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "очертаните с пътна маркировка места за преминаване на пешеходците през платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "сигнализираните с пътен знак места за преминаване на пешеходците",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само местата обозначени с пътна маркировка тип „Зебра”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "29/1",
+      "points": 2,
+      "question": "На кръстовище, на пешеходците е разрешено да преминават през платното за движение по продължението на тротоара:",
+      "image": "data/media/topic_2/q_29_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "когато продължението е очертано с пътна маркировка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато продължението не е очертано с пътна маркировка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само когато това е указано с пътен знак",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само когато продължението е очертано с пътна маркировка тип “Зебра”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "30/1",
+      "points": 2,
+      "question": "При тази ситуация пешеходецът пресича платното за движение по пешеходна пътека.",
+      "image": "data/media/topic_2/q_30_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "31/1",
+      "points": 2,
+      "question": "Когато в близост няма пешеходна пътека, на пешеходците е разрешено да пресичат платното за движение извън определените за това места:",
+      "image": "data/media/topic_2/q_31_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "по пътища извън населените места",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "по двулентовите двупосочни пътища в населените места",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на пътните възли на автомагистралите",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "по всички пътища отворени за обществено ползване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "32/1",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_2/q_32_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "предупреждава водачите за приближаване към пешеходна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "обозначава точното място на пешеходна пътека",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва началото на път само пешеходци",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "предупреждава за кръстовище с интензивно преминаване на пешеходци",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "34/1",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_2/q_34_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "обозначава точното място на пешеходна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "предупреждава водачите, че приближават пешеходна пътека",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализира началото на задължителен път само за пешеходци",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва начало на пешеходен маршрут",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "35/1",
+      "points": 2,
+      "question": "Този пътен знак предупреждава за приближаване към:",
+      "image": "data/media/topic_2/q_35_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "железопътен прелез без бариери",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "железопътен надлез",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "железопътна гара",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "железопътен прелез с автоматични бариери",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "36/1",
+      "points": 2,
+      "question": "Този пътен знак предупреждава за приближаване към:",
+      "image": "data/media/topic_2/q_36_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "железопътен прелез с бариери",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "подвижен мост",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трамвайна линия",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "път затворен за обществено ползване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "38/1",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_2/q_38_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "сигнализира, че железопътният прелез е с два или повече коловоза",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранява преминаването без спиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва място за задължително спиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализира, че железопътният прелез е с един коловоз",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/1",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_2/q_39_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "сигнализира, че железопътният прелез е с един коловоз",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранява навлизането срещу знака",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "предупреждава за кръстовище на равнозначни пътища",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализира, че железопътният прелез е с два или повече коловоза",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "40/1",
+      "points": 2,
+      "question": "На показаната схема с буква „а” е означен пътният знак, който сигнарлизира, че разстоянието до железопътния прелез е:",
+      "image": "data/media/topic_2/q_40_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "80 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "160 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "240 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "40/2",
+      "points": 2,
+      "question": "На показаната схема с буква „б” е означен пътният знак, който сигнарлизира, че разстоянието до железопътния прелез е:",
+      "image": "data/media/topic_2/q_40_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "80 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "160 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "240 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "40/3",
+      "points": 2,
+      "question": "На показаната схема с буква „в” е означен пътният знак, който сигнарлизира, че разстоянието до железопътния прелез е:",
+      "image": "data/media/topic_2/q_40_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "80 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "160 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "240 м",
+          "image": null,
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

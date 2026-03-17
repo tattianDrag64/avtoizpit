@@ -1,0 +1,2322 @@
+{
+  "title": "Тема 6: СКОРОСТ ДИСТАНЦИЯ НАМАЛЯВАНЕ НА СКОРОСТТА",
+  "topic": "6",
+  "questions": [
+    {
+      "number": "1/1",
+      "points": 3,
+      "question": "Когато няма други ограничения, водачът на мотопед при движение в населено място не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "45 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "40 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "50 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "55 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "1/2",
+      "points": 3,
+      "question": "Когато няма други ограничения, водачът на мотопед при движение извън населено място не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "45 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "60 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "70 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "55 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "1/3",
+      "points": 3,
+      "question": "Когато няма други ограничения, водачите на леки моторни превозни средства с четири колела от категория АМ, при движение извън населено място, не трябва да превишават:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "45 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "50 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "40 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "55 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/1",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на мотоциклет при движение в населено място не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "40 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "60 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "55 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/2",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на мотоциклет при движение извън населено място не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "80 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "60 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "70 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "90 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/3",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на триколесно МПС от категория А при движение извън населено място не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "80 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "60 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "70 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "90 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "3/1",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на автомобил от категория В при движение в населено място не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "40 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "60 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "55 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "3/2",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на автомобил от категория В при движение извън населено място не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "90 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "80 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "100 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "70 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "3/3",
+      "points": 2,
+      "question": "Когато разрешената максимална скорост за движение в населено място не е сигнализирана с пътен знак, водачите на леки автомобили не трябва да превишават:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "40 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "60 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "45 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/1",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на автомобил от категория В1 при движение в населено място не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "40 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "60 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "55 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/2",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на автомобил от категория В1 при движение извън населено място не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "90 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "80 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "100 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "70 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/1",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на състав от ППС от категория ВЕ при движение в населено място не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "60 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "40 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "55 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/2",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на състав от ППС от категория ВЕ при движение извън населено място не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "70 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "60 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "80 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "90 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "6/1",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на товарен автомобил с допустима максимална маса 3 t., при движение извън населено място, не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "90 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "70 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "80 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "60 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "6/2",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на товарен автомобил с допустима максимална маса 3 t., при движение в населено място, не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "40 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "55 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "60 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "7/1",
+      "points": 3,
+      "question": "Този пътен знак:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/53696.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранява движението със скорост по-висока от означената",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "указва задължителна минимална скорост за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализира препоръчителна скорост за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "7/2",
+      "points": 3,
+      "question": "Кой от пътните знаци забранява движението със скорост, по-висока от означената?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/53730.png",
+          "correct": true
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/53731.png",
+          "correct": false
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/53732.png",
+          "correct": false
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/334711.png",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/1",
+      "points": 3,
+      "question": "Разрешено ли е след този пътен знак движение със скорост по-висока от означената?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/53771.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/2",
+      "points": 3,
+      "question": "Разрешено ли е след този пътен знак движение със скорост по-висока от означената?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/53889.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, във всички случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, но само когато има необходимите условия за безопасност",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, но само когато пътят е сух",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "9/1",
+      "points": 3,
+      "question": "Този пътен знак:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/334711.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "сигнализира за край на ограничението на скоростта, въведено с пътен знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранява движението на МПС, които не могат да развият скорост, по-голяма от означената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забрананява движението със скорост, по-висока от означената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забрананява движението със скорост, по-ниска от означената",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/1",
+      "points": 3,
+      "question": "След този пътен знак няма ограничение за скоростта на движение.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/53963.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/2",
+      "points": 3,
+      "question": "След този пътен знак разрешената максимална скорост за движение извън населено място е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/54016.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "в зависимост от категорията на превозното средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "130 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "60 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "90 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "11/1",
+      "points": 3,
+      "question": "След този пътен знак движението с разрешената максимална скорост е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/54052.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено само при наличие на необходимите условия за безопасност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено във всички случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "11/2",
+      "points": 3,
+      "question": "При тази ситуация водачът на червения автомобил може да се движи с разрешената максимална скорост:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/54069.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "само при наличието на необходимите условия за безопасност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "във всички случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само, ако има стаж като водач над 2 години",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "12/1",
+      "points": 3,
+      "question": "Този пътен знак:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/334712.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "указва препоръчителна скорост за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранява движение със скорост, по-висока от означената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва задължителна минимална скорост за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "12/2",
+      "points": 3,
+      "question": "Значението на кой от пътните знаци е “Препоръчителна скорост”?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/334712.png",
+          "correct": true
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/53730.png",
+          "correct": false
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/334713.png",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "13/1",
+      "points": 3,
+      "question": "При тази ситуация разрешено ли е движение със скорост, по-висока от означената?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/103539.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "13/2",
+      "points": 3,
+      "question": "При тази ситуация разрешено ли е движение със скорост, по-ниска от означената?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/54273.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "14/1",
+      "points": 3,
+      "question": "Този пътен знак:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/334713.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "указва задължителна минимална скорост за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранява движение със скорост, по-висока от означената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва препоръчителна скорост за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "14/2",
+      "points": 3,
+      "question": "Значението на кой от пътните знаци е “Задължителна минимална скорост”?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/334713.png",
+          "correct": true
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/334712.png",
+          "correct": false
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/53730.png",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "15/1",
+      "points": 3,
+      "question": "При тази ситуация разрешено ли е движение със скорост, по-висока от означената?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/54350.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "15/2",
+      "points": 3,
+      "question": "При тази ситуация разрешено ли е движение със скорост по-ниска от означената?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/57482.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да, когато няма необходимите условия за безопасност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, във всички случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "16/1",
+      "points": 3,
+      "question": "Разрешено ли е след този пътен знак да се движите със скорост 40 km/h?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/57515.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "16/2",
+      "points": 3,
+      "question": "Този пътен знак:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/57569.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "означава край на задължителната минимална скорост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранява движението със скорост по-висока от означената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранява движението със скорост по-ниска от означената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "означава край на препоръчителната скорост на движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "17/1",
+      "points": 3,
+      "question": "След този пътен знак движението със скорост, по-висока от означената е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/57621.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено за всички ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено за транзитно преминаващите ППС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено за МПС от категория “В”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено само за водачите на двуколесни ППС",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/1",
+      "points": 3,
+      "question": "При тази ситуация забраната за движение със скорост, по-висока от означената се отнася:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/57654.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "за всички улици в зоната",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само за улицата, в чието начало е поставен",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "за водачите на всички ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само за водачите на леки автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/1",
+      "points": 3,
+      "question": "Коефициентът на сцепление на автомобилните гуми с пътя е показател за:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "взаимодействието между автомобилната гума и пътната настилка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "аеродинамичните качества на автомобила",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ефективността на спирачната система на автомобила",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "20/1",
+      "points": 3,
+      "question": "За стабилно и сигурно движение на превозното средство, стойността на коефициента на сцепление на автомобилните гуми с пътя:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да е възможно по-голяма",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да е възможно по-малка",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е без значение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "21/1",
+      "points": 3,
+      "question": "Коефициентът на сцепление на автомобилните гуми с пътя е най-голям когато пътната настилка е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "суха",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мокра",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "заснежена",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "заледена",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/1",
+      "points": 3,
+      "question": "Влияние върху големината на коефициента на сцепление на автомобилните гуми с пътя оказват:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "видът на пътната настилка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "състоянието на пътната настилка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "видът на автомобилните гуми",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "диаметърът на автомобилните гуми",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/2",
+      "points": 3,
+      "question": "Влияние върху големината на коефициента на сцепление на автомобилните гуми с пътя оказват:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "видът на пътната настилка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "видът на автомобилната гума",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разположението на двигателя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "диаметърът на автомобилните гуми",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/3",
+      "points": 3,
+      "question": "Най-силно влияние върху големината на коефициента на сцепление на автомобилните гуми с пътя оказват:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "състоянието на пътната настилка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "състоянието на автомобилната гума",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "видът на окачването на автомобила",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "диаметърът на автомобилните гуми",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "23/1",
+      "points": 3,
+      "question": "Зависи ли коефициентът на сцепление на автомобилните гуми с пътя от състоянието на пътната настилка?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "24/1",
+      "points": 3,
+      "question": "Как се изменя сцеплението на автомобилните гуми с пътя при мокра настилка в сравнение със суха?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "намалява",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "увеличава се",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не се променя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "зависи от вида на автомобилната гума",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "24/2",
+      "points": 3,
+      "question": "Как се изменя сцеплението на автомобилните гуми с пътя при заледена настилка в сравнение със суха?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "намалява",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "увеличава се",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не се променя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "зависи от вида на автомобилната гума",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "25/1",
+      "points": 3,
+      "question": "При спиране на автомобила дължината на спирачния път зависи от:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "скоростта на движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "състоянието на гумите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "състоянието на пътната настилка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "диаметъра на гумите",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "25/2",
+      "points": 3,
+      "question": "Влияе ли масата на превозното средство върху дължината на неговия спирачен път?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/1",
+      "points": 3,
+      "question": "Как се променя дължината на спирачния път при мокра настилка в сравнение със суха, когато гумите са износени?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "увеличава се",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "намалява",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не се променя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "зависи от вида на автомобилната гума",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "27/1",
+      "points": 3,
+      "question": "Рязко спиране на превозното средство се допуска:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "когато е необходимо да се предотврати ПТП",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при подаден сигнал със стоп-палка",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "когато зад него не се движи друго ППС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "винаги",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "28/1",
+      "points": 3,
+      "question": "Блокирането на колелата на превозното средство при спиране може да доведе до:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "влошаване управляемостта на превозното средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "подобряване управляемостта на превозното средство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "увеличаване сцеплението на гумите с пътя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "29/1",
+      "points": 3,
+      "question": "Какво влияние оказва върху дължината на спирачния път блокирането на колелата при спиране?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "увеличава дължината на спирачния път",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не оказва влияние върху дължината на спирачния път",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "намалява дължината на спирачния път",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "30/1",
+      "points": 3,
+      "question": "Преди да намали значително скоростта на движение, водачът на МПС е задължен:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да се убеди, че няма да застраши останалите участници в движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да сигнализира с десен пътепоказател",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да премине в най-дясната пътна лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да напусне платното за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "31/1",
+      "points": 3,
+      "question": "След пътния знак движението трябва да се извършва на дистанция от предния автомобил:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/57706.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не по-малка от 70 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не по-голяма от 70 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "32/1",
+      "points": 3,
+      "question": "Кой два от изброените фактори са с най-голямо значение за определяне на дистанцията при движение зад друго ППС?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "състоянието на пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "скоростта на движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "видът на движещото се отпред ППС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "видът на превозвания товар",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "33/1",
+      "points": 3,
+      "question": "Най-важният фактор за избягване на сблъсък с движещия се отпред автомобил е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "поддържане на необходимата дистанция",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "движението с постоянна скорост",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автомобилът да бъде оборудван с подходящи гуми",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автомобилът да бъде с нисък център на тежестта",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "34/1",
+      "points": 3,
+      "question": "Интервалът от 2 секунди между движещите се леки автомобили е достатъчен когато:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "пътят е сух",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "видимостта е намалена поради мъгла",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "пътят е мокър",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "видимостта е ограничена",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "34/2",
+      "points": 3,
+      "question": "За безопасно движение при сух път и добра видимост, интервалът между леките автомобили трябва да бъде не по-малък от:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "2 секунди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "дължината на един автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "2 метра",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "35/1",
+      "points": 3,
+      "question": "При избиране скоростта на движение, водачите на пътни превозни средства:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да се съобразяват с атмосферните условия",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да се съобразяват с релефа на местността",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не са длъжни да се съобразяват със състоянието на пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не са длъжни да се съобразяват със състоянието на превозното средство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "35/2",
+      "points": 3,
+      "question": "При избиране скоростта на движение, водачите на пътни превозни средства:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не са длъжни да се съобразяват с атмосферните условия",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не са длъжни да се съобразяват с релефа на местността",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трябва да се съобразяват с характера и интензивността на движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да се съобразяват с конкретните условия на видимост",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "35/3",
+      "points": 3,
+      "question": "При избиране скоростта на движение, водачите на пътни превозни средства:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да се съобразяват със състоянието на превозното средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да се съобразяват с превозвания товар",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не са длъжни да се съобразяват с характера и интензивността на движението",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не са длъжни да се съобразяват с конкретните условия на видимост",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "36/1",
+      "points": 3,
+      "question": "Водачът на пътно превозно средство:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не трябва да намалява скоростта рязко, освен ако това е необходимо за предотвратяване на произшествие",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да намали скоростта и при необходимост да спре, когато възникне опасност за движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е задължен да намали скоростта и при необходимост да спре при заслепяване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не е задължен да намали скоростта за да предпази пешеходците от изцапване, когато на платното за движение има вода или кал",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "36/2",
+      "points": 3,
+      "question": "Водачът на пътно превозно средство:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не трябва да намалява скоростта рязко, освен ако това е необходимо за предотвратяване на произшествие",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да намали скоростта и при необходимост да спре, когато възникне опасност за движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е задължен да намали скоростта и при необходимост да спре при заслепяване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не е задължен да намали скоростта за да предпази пешеходците от нараняване, когато на  платното за движение има дребни камъни",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "37/1",
+      "points": 3,
+      "question": "Когато възникне опасност за движението водачът трябва:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да намали скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в случай на необходимост да спре",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да включи аварийните светлини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да изключи двигателя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "38/1",
+      "points": 3,
+      "question": "Движението със съобразена скорост позволява на водача:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да владее превозното средство в конкретната пътна обстановка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при необходимост безопасно да намали скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при необходимост безопасно да спре",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да предотврати настъпването на произшествие след употребата на алкохол",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/1",
+      "points": 3,
+      "question": "Как ще постъпите при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/125071123.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "намалявам скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "движа се с готовност за спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "продължавам движението, без да намалявам скоростта",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "подавам сигнал, за да привлека вниманието на детето",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "40/1",
+      "points": 3,
+      "question": "При тази ситуация, за да осигуря безопасността на децата, е достатъчно само да намаля скоростта.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/57792.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "41/1",
+      "points": 3,
+      "question": "Кое от изброените действия на водача е най-опасно при преминаването покрай децата?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/57825.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "стремежът бързо да се премине през опасното място",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "подаването на звуков сигнал за предупреждаване на децата",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "рязкото спиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "42/1",
+      "points": 3,
+      "question": "При тази ситуация няма ограничения и мога да увелича скоростта на движение.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/57858.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "42/2",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/57891.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да намаля скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да управлявам с готовност за спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пешеходците не са на платното за движение и не съм задължен да променям скоростта",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "движа се по път с предимство и не съм задължен да намалявам скоростта",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "43/1",
+      "points": 3,
+      "question": "Как ще постъпите при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/57963.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "намалявам скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при необходимост спирам, докато се убедя, че преминаването е безопасно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "предупреждавам децата със звуков сигнал да освободят пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "преминавам в съседната пътна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "43/2",
+      "points": 3,
+      "question": "След като преминат децата, увеличавам скоростта и продължавам движението.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/58063.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "44/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/58097.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "длъжен съм да намаля скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да управлявам с готовност за спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да премина в лентата за насрещно движение, за да заобиколя децата",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "длъжен съм да подам звуков сигнал",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "45/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/58149.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "намалявам скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "управлявам с готовност за спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "подавам звуков сигнал за да привлека вниманието на велосипедистите",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "подавам авариен сигнал",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "45/2",
+      "points": 3,
+      "question": "Кое от изброените действия трябва да предприемете при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/58182.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да осигуря достатъчна странична дистанция",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да бъда внимателен и предпазлив",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да подам звуков сигнал",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "незабавно да спра",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "46/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/58249.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да намаля скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да се движа с готовност за спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мога да премина зад децата, без да намалявам скоростта",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трябва да подам звуков сигнал, за да предупредя децата",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "47/1",
+      "points": 3,
+      "question": "При тази ситуация, за да осигуря по-голяма безопасност за децата, е достатъчно само да увелича страничната дистанция.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/58320.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "48/1",
+      "points": 3,
+      "question": "При тази ситуация, за да осигуря безопасността за велосипедиста при изпреварването, е достатъчно само да намаля скоростта.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/58514.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "49/1",
+      "points": 3,
+      "question": "При заобикаляне на спрелия пред пешеходната пътека автобус:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/58433.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да намаля скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да управлявам с готовност да спра пред пешеходната пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не съм задължен да намалявам скоростта",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "50/1",
+      "points": 3,
+      "question": "При движение в мъгла, непосредствено зад друго превозно средство, водачът може да намали вероятността за произшествие като:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "намали скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "увеличи дистанцията",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "се придържа близо до движещото се пред него превозно средство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "използва дълги светлини вместо къси светлини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "51/1",
+      "points": 3,
+      "question": "При преминаване през локви по платното за движение водачът е длъжен:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да се движи със скорост, с която да предпази пешеходците от изпръскване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да подаде сигнал, за да предупреди пешеходците да се пазят от изпръскване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "52/1",
+      "points": 3,
+      "question": "Когато поради вида на превозвания товар, центърът на тежестта на автомобила е по-висок от конструктивния, водачът трябва да намали скоростта:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "преди навлизане в завой",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при неравности на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при силен страничен вятър",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при движение по стръмен наклон при изкачване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "53/1",
+      "points": 3,
+      "question": "Каква трябва да бъде скоростта на движение, когато широчината на пътя не позволява разминаване без допълнителни мерки за сигурност?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "такава, че водачът да може да спре на половината от дължината на пътя, който вижда",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не по-голяма от 50 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "такава, че водачът да може да спре в зоната на пътя, който вижда",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "54/1",
+      "points": 3,
+      "question": "Какво трябва да направите при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/11_video.mp4",
+      "answers": [
+        {
+          "text": "да увелича скоростта",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да спра аварийно/рязко",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да продължа движението си, като подам звуков сигнал",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "55/1",
+      "points": 3,
+      "question": "Какво трябва да направите при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/12_video.mp4",
+      "answers": [
+        {
+          "text": "да намаля скоростта и да управлявам с готовност за спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да продължа движението си, без да променям скоростта си",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да навляза в лявата пътна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "56/1",
+      "points": 3,
+      "question": "Какъв е правилният начин на действие при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/13_video.mp4",
+      "answers": [
+        {
+          "text": "намалявам скоростта си на движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "рязко се отклонявам/преминавам надясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "избягвам резки действия, свързани с управлението на МПС",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "57/1",
+      "points": 3,
+      "question": "Какъв е правилният начин на действие при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/14_video.mp4",
+      "answers": [
+        {
+          "text": "да се движа възможно най-вдясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да не променям скоростта си и разположението на автомобила",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да намаля скоростта и при необходимост да спра",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "58/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да управлявам с готовност за спиране заради:",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/15_video.mp4",
+      "answers": [
+        {
+          "text": "трактора",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ограничението на скоростта",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мотоциклета",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "59/1",
+      "points": 3,
+      "question": "Какво трябва да очаквате в тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/16_video.mp4",
+      "answers": [
+        {
+          "text": "синият автомобил да навлезе в моята лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мотоциклетистът да намали скоростта си",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "тракторът да навлезе на пътя пред мен",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "60/1",
+      "points": 3,
+      "question": "Какъв е правилният начин на действие в тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_6_04.07.2023%2017_31_08_BG/assets/17_video.mp4",
+      "answers": [
+        {
+          "text": "увеличавам скоростта си, за да осигуря безопасна дистанция",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "намалявам скоростта си, за да може и водачът отзад да намали скоростта си",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "продължавам движението си, без да променям скоростта си",
+          "image": null,
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

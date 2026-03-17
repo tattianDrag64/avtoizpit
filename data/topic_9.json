@@ -1,0 +1,2114 @@
+{
+  "title": "Тема 9: ДВИЖЕНИЕ ПО АВТОМАГИСТРАЛА И АВТОМОБИЛЕН ПЪТ",
+  "topic": "9",
+  "questions": [
+    {
+      "number": "1/1",
+      "points": 2,
+      "question": "С този пътен знак се обозначава:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/40609.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "автомагистрала",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобилен път",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "път, за движение само на леки автомобили",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "пътен възел",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/1",
+      "points": 2,
+      "question": "С този пътен знак се обозначава:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/40658.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "автомобилен път",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомагистрала",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "път, за движение само на леки автомобили",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "задължетелен път само за леки автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/1",
+      "points": 2,
+      "question": "Автомагистралата е път:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "който не пресича пътища, железопътни и трамвайни линии и пешеходни пътеки на едно ниво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на който началото е обозначено със съответния  пътен знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на който краят е обозначен със съответния  пътен знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "по който движението се извършва без ограничение на скоростта",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/1",
+      "points": 2,
+      "question": "Автомагистралата е път:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "по който действат специални правила за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "предназначен за движение с високи скорости",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "по който движението се извършва без ограничение на скоростта",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "6/1",
+      "points": 2,
+      "question": "Автомагистралата е път:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "който не обслужва пряко прилежащи територии",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с две самостоятелни еднопосочни платна за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "който не се пресича с други пътища на едно ниво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "по който e разрешено движението само на автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "7/1",
+      "points": 2,
+      "question": "Автомобилният път е предназначен за движение на:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "автомобили",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклети",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "МПС с изключение на самоходните машини",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "МПС с изключение на мотопедите",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/1",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на МПС от категория “В” при движение по автомагистрала не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "140 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "100 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "110 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "120 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "9/1",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на състав от ППС от категория ВЕ, при движение по автомагистрала не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "100 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "110 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "120 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "130 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "9/2",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на състав от ППС от категория ВЕ, при движение по скоростен път не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "90 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "100 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "110 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "120 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/1",
+      "points": 2,
+      "question": "Когато няма други ограничения, на водача на лек автомобил, при движение извън населено място, по автомобилен път, е забранено да се движи със скорост по-висока от:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "90 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "130 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "120 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "100 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/2",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на МПС от категория В при движение по скоростен път не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "120 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "110 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "100 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "130 кkm/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "11/1",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на мотоциклет при движение по автомагистрала не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "100 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "110 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "120 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "130 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "12/1",
+      "points": 2,
+      "question": "Когато няма други ограничения, на водача на мотоциклет, при движение извън населено място, по автомобилен път, е забранено да се движи със скорост по-висока от:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "80 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "120 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "100 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "90 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "12/2",
+      "points": 2,
+      "question": "Когато няма други ограничения, водачът на МПС от категория А при движение по скоростен път не трябва да превишава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "90 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "100 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "110 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "120 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "13/1",
+      "points": 2,
+      "question": "При  навлизане на автомагистрала водачът е длъжен да пропусне превозните средства, които се движат по нея:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "във всички случаи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само когато е поставен пътен знак за осигуряване на предимство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само, когато те се движат с висока скорост",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "13/2",
+      "points": 2,
+      "question": "При  навлизане на автомагистрала задължени ли сте да пропуснете превозните средства, които се движат по нея?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да, във всички случаи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, но само когато има пътен знак за осигуряване на предимство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "13/3",
+      "points": 2,
+      "question": "При  навлизане на скоростен път, водачът е длъжен да пропусне превозните средства, които се движат по него:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "във всички случаи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само когато е поставен пътен знак за осигуряване на предимство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само когато те се движат с висока скорост",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "14/1",
+      "points": 2,
+      "question": "При тази ситуация с предимство е водачът на:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/40964.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "автомобилa, който се движи по автомагистралата",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобила отдясно, който навлиза на автомагистралата",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автомобилa, който се движи с по-висока скорост",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "14/2",
+      "points": 2,
+      "question": "При тази ситуация с предимство е водачът на:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/40997.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "червения автомобил, защото се движи по автомагистралата",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "червения автомобил, защото не променя посоката си на движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "синия автомобил, защото се намира от дясната страна на червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "синия автомобил, защото навлиза на автомагистралата",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "15/1",
+      "points": 2,
+      "question": "При тази ситуация с предимство е водачът на:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/41063.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "15/2",
+      "points": 2,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/41161.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "червеният автомобил е с предимство, защото се движи по автомагистралата",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "синият автомобил, който  навлиза на автомагистралата, пропуска червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "синия автомобил е с предимство, защото се намира отдясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "червения автомобил е с предимство, защото не променя посоката си на движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "16/1",
+      "points": 2,
+      "question": "Навлизането по автомагистрала е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "при теглене на МПС с гъвкава връзка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато поради повреда МПС не може да се движи със скорост по-висока от 50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при превоз на животни",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "при теглене с твърда връзка",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "17/1",
+      "points": 2,
+      "question": "Какво трябва да предприемете, ако при движение по автомагистрала в превозното средство възникне повреда и то не може да се движи със скорост по-висока от 50 km/h?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да напусна автомагистралата на най-близкото разрешено място",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мога да продължа движението в лентата за принудително спиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "задължен съм да спра в лентата за принудително спиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "17/2",
+      "points": 2,
+      "question": "При движение по автомагистрала на водача е забранено да спира в лентата за принудително спиране, освен при:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "повреда на пътното превозно средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "здравословни проблеми на водача",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "здравословни проблеми на пътниците в превозното средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "необходимост от сън/почивка на водача",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/1",
+      "points": 2,
+      "question": "Когато еднопосочното платно на автомагистрала е с две пътни ленти за движение в една посока, в лявата лента движението е разрешено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "когато дясната пътна лента е заета",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при изпреварване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "винаги, когато лентата е свободна",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само когато е разрешено движение със скорост над 90 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/1",
+      "points": 2,
+      "question": "При тази ситуация разположението на автомобила върху платното за движение е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/41406.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "20/1",
+      "points": 2,
+      "question": "При тази ситуация разположението на автомобила върху платното за движение е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/41441.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "21/1",
+      "points": 2,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/41507.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "ако не мога да изпреваря червения автомобил, трябва да премина в дясната пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мога да продължа да се движа в лявата лента, без да изпреварвам червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мога да използвам най-удобната за мен пътна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/1",
+      "points": 2,
+      "question": "Кой от автомобилите нарушава правилата за движение по автомагистрала?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/41540.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "и двата автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само лекият автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само товарният автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/2",
+      "points": 2,
+      "question": "При тази ситуация кой от автомобилите нарушава правилата за движение по автомагистрала?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/41573.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "само лекият автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само товарният автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "и двата автомобила",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "23/1",
+      "points": 2,
+      "question": "При тази ситуация водачът на товарния автомобил не извършва нарушение ако:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/41606.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "е спрял поради повреда",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е спрял за престой",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "се движи със скорост не по- висока от 30 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е паркирал",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "24/1",
+      "points": 2,
+      "question": "Кое от превозните средства нарушава правилата за движение по автомагистрала?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/41655.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "и трите превозни средства",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само тракторът",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само товарният автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само лекият автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "25/1",
+      "points": 2,
+      "question": "На автомагистрала с три пътни ленти за движение в една посока, на водача на състав от ППС с дължина над 7 метра е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено да се движи в най-дясната пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено да се движи в средната пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено да се движи в крайната лява лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено да навлиза в крайната лява лента при изпреварване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/1",
+      "points": 2,
+      "question": "На автомагистрала е забранено движението на:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "автомобили с конструктивна максимална скорост по-малка от 50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклети с конструктивна максимална скорост по-малка от 50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "специални автомобили",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автомобили с товар над 10 t",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "27/1",
+      "points": 2,
+      "question": "На автомобилен път е забранено движението на:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "автомобили с конструктивна максимална скорост по-малка от 50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклети с конструктивна максимална скорост по-малка от 50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "леки автомобили с ремаркета",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "27/2",
+      "points": 2,
+      "question": "На скоростен път е забранено движението на:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "автомобили с конструктивна максимална скорост по-малка от 50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклети с конструктивна максимална скорост по-малка от 50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "съчленени пътни превозни средства",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "27/3",
+      "points": 2,
+      "question": "На скоростен път е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "движението на превозни средства с рекламна цел",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "провеждането на технически изпитания на автомобили",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "движението на рекламни и други шествия",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "движението на автомобили с товар над 10 т",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "28/1",
+      "points": 2,
+      "question": "На автомобилен път е забранено движението на:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "автомобили с конструктивна максимална скорост по-малка от 50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклети с конструктивна максимална скорост по-малка от 50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "съчленени пътни превозни средства",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автомобили с товар над 10 t",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "29/1",
+      "points": 2,
+      "question": "На автомобилен път е забранено движението на:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "автомобили с конструктивна максимална скорост по-малка от 50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трактори",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобили с товар над 10 t",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автомобили превозващи живи животни",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "30/1",
+      "points": 2,
+      "question": "На автомагистрала е забранено движението на:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трактори",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "леки автомобили с ремаркета",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "велосипеди",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "31/1",
+      "points": 2,
+      "question": "На автомобилен път е забранено движението на:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трактори",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "леки автомобили с ремаркета",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "велосипеди",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "32/1",
+      "points": 2,
+      "question": "На автомагистрала е забранено движението на:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трактори",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "съчленени пътни превозни средства",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мотоциклети с кош",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "32/2",
+      "points": 2,
+      "question": "На автомагистрала е забранено движението на:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трактори",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклети с кош",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автомобили превозващи живи животни",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "33/1",
+      "points": 2,
+      "question": "На автомагистрала е разрешено движението на автомобили и мотоциклети, чиято конструктивна максимална скорост е по-висока от:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "30 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "40 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "45 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "34/1",
+      "points": 2,
+      "question": "На автомобилен път е забранено движението на МПС с конструктивна максимална скорост по-малка от:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "50 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "55 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "60 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "35/1",
+      "points": 2,
+      "question": "Движението назад по автомагистрала е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено във всички случаи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено само в лентата за принудително спиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено без ограничения",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено само през нощта",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "36/1",
+      "points": 2,
+      "question": "На автомагистрала е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "движението назад",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "завиването в обратна посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "движението на мотоциклети без кош",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "отстраняване на повреда на МПС в лентата за принудително спиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "37/1",
+      "points": 2,
+      "question": "Разрешено ли е водач, който отмине пътния възел за излизане от автомагистрала, да се придвижи обратно назад по лентата за принудително спиране?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, във всички случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, ако разстоянието е по-малко от 100 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, ако е с включени аварийни светлини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "38/1",
+      "points": 2,
+      "question": "На автомагистрала, преминаването в платното за насрещното движение е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено на местата, където разделителната ивица между платната за движение е прекъсната",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено навсякъде, където е възможно, ако не се пречи на насрещно движещите се ППС",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/1",
+      "points": 2,
+      "question": "Завиването в обратна посока при движение по автомагистрала е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено във всички случаи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено само през светлата част от денонощието",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено, но водачът трябва да продължи движението си по лентата за принудително спиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено за напускане на автомагистралата",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "40/1",
+      "points": 2,
+      "question": "При тази ситуация на автомагистрала:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/41739.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на водача на лекия автомобил е забранено да пресича разделителната ивица",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "водачът на лекия автомобил може да пресече раздилителната ивица, когато няма автомобили в другото платно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "водачът на лекия автомобил трябва да пропусне товарния автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "водачът на лекия автомобил преминава преди товарния автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "43/1",
+      "points": 2,
+      "question": "При движение по автомагистрала на водача е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да се движи или спира в лентата за принудително спиране, освен при повреда на пътното превозно средство, както и при здравословни проблеми на водача или пътниците в превозното средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да спира пътното превозно средство за престой или за паркиране извън специално обозначените за това места",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да управлява моторно превозно средство с прикачено ремарке",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "43/2",
+      "points": 2,
+      "question": "При движение по скоростен път на водача е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да спира за престой извън обозначените за това места",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пресича разделителната ивица, включително на местата, където тя е прекъсната",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да се движи в платното за насрещно движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да спира за отстраняване на неизправност по автомобила",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "44/1",
+      "points": 2,
+      "question": "При движение по автомобилен път на водача е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да спира за паркиране извън обозначените за това места",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да спира за престой извън местата обозначени за паркиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да спира за отстраняване на неизправност по автомобила",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да се движи с прикачено ремарке",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "44/2",
+      "points": 2,
+      "question": "При движение по автомобилен път на водача е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да завива в обратна посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да се движи в платното за насрещно движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да тегли повредено МПС с твърда връзка",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "45/1",
+      "points": 2,
+      "question": "На автомобилен път спирането за престой е разрешено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "само на специално обозначените места за паркиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "най-вдясно на платното за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само извън платното за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "най-вдясно на пътното платно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "46/1",
+      "points": 2,
+      "question": "На автомобилен път паркирането е разрешено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "само на специално обозначените за това места",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "най-вдясно на платното за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само извън платното за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "най-вдясно на пътното платно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "47/1",
+      "points": 2,
+      "question": "При движение по автомагистрала на водача е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да спира за престой извън местата обозначени за паркиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да навлиза в разделителната ивица",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пресича разделителната ивица, включително и на местата, където тя е прекъсната",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да се движи с прикачено ремарке",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "48/1",
+      "points": 2,
+      "question": "При движение по автомагистрала на водача е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да завива в обратна посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да навлиза в разделителната ивица или да я пресича, включително и на местата, където тя е прекъсната",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да се движи по лентата за принудително спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да тегли повредено МПС с твърда връзка",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "48/2",
+      "points": 2,
+      "question": "При движение по автомагистрала на водача е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да завива в обратна посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да се движи в платното за насрещно движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да тегли повредено МПС с твърда връзка",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "49/1",
+      "points": 2,
+      "question": "При движение по автомобилен път на водача е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да навлиза в разделителната ивица или да я пресича, включително и на местата, където тя е прекъсната",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да завива в обратна посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да се движи назад",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да спира за отстраняване на неизправност по автомобила",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "49/2",
+      "points": 2,
+      "question": "При движение по автомобилен път на водача е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да спира за престой извън местата обозначени за паркиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да навлиза в разделителната ивица или да я пресича, включително и на местата, където тя е прекъсната",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да завива в обратна посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да тегли повредено МПС с твърда връзка",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "49/3",
+      "points": 2,
+      "question": "При движение по автомобилен път на водача е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да навлиза в разделителната ивица или да я пресича, включително и на местата, където тя е прекъсната",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да завива в обратна посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да се движи назад",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да тегли повредено МПС с твърда връзка",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "49/4",
+      "points": 2,
+      "question": "При движение по скоростен път на водача е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да спира пътното превозно средство за престой извън специално обозначените за това места",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да навлиза в разделителната ивица или да я пресича, включително и на местата, където тя е прекъсната",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да завива в обратна посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да тегли повредено МПС с твърда връзка",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "50/1",
+      "points": 2,
+      "question": "Разрешено ли е лентата за принудително спиране на автомагистрала да се използва за движение при теглене на повредено МПС?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, когато се тегли с гъвкава връзка",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, но само през нощта",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, но само при теглене с твърда връзка",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "51/1",
+      "points": 2,
+      "question": "При теглене с твърда връзка по автомагистрала разрешената максимална скорост за движение е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "70 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "30 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "40 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "50 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "51/2",
+      "points": 2,
+      "question": "При теглене с твърда връзка по скоростен път разрешената максимална скорост за движение е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "70 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "30 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "40 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "50 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "52/1",
+      "points": 2,
+      "question": "Теглене с гъвкава връзка по автомобилен път е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено само за изтегляне до най-близкото място за напускане на пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено без ограничения",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено във всички случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено само в тъмната част от денонощието",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "52/2",
+      "points": 2,
+      "question": "Теглене с гъвкава връзка по скоростен път е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено само за изтегляне до най-близкото място за напускане на пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено без ограничения",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено във всички случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено само в тъмната част от денонощието",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "53/1",
+      "points": 2,
+      "question": "Лентата за принудително спиране на автомагистрала е разрешено да се използва:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "при здравословни проблеми на водача или пътниците в превозното средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при повреда на пътното превозно средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "за движение на бавнодвижещи се МПС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "за паркиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "54/1",
+      "points": 2,
+      "question": "На автомагистрала движението в лентата за принудително спиране е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено, без ограничения",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено само за МПС, движещи се със скорост по-ниска от 30 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "55/1",
+      "points": 2,
+      "question": "При тази ситуация, ако лекият автомобил се движи бавно, разрешено ли е да използвате за движение лентата за принудително спиране?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/41756.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "56/1",
+      "points": 2,
+      "question": "В кои случаи автомобилът, спрян в лентата за принудително спиране на автомагистрала, задължително се сигнализира?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "през нощта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при намалена видимост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "винаги",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "при ограничена видимост",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "56/2",
+      "points": 2,
+      "question": "В кои случаи автомобилът, спрян върху площадката за принудително спиране на скоростен път, задължително се сигнализира?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "през нощта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при намалена видимост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "винаги",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "при ограничена видимост",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "57/1",
+      "points": 2,
+      "question": "На какво разстояние зад МПС, принудително спряло на автомагистрала, се поставя предупредителният светлоотразителен триъгълник?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не по-малко от 100 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не по-малко от 30 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не по-малко от 50 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не по-малко от 70 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "57/2",
+      "points": 2,
+      "question": "По кой от посочените начини се сигнализира автомобил, спрян върху площадката за принудително спиране на скоростен път, през нощта и при намалена видимост?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "с предупредителен светлоотразителен триъгълник",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с включен авариен сигнал",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с включени дълги светлини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "58/1",
+      "points": 2,
+      "question": "Какво трябва да направите при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_9_04.07.2023%2017_54_56_BG/assets/54_video.mp4",
+      "answers": [
+        {
+          "text": "веднага се отклонявам наляво и навлизам в лявата лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "увеличавам скоростта",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "пропускам синия автомобил да навлезе пред мен",
+          "image": null,
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

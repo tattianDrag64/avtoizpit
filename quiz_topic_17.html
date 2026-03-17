@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест по теми – ИА АА</title>
+    <link rel="stylesheet" href="assets/quiz.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Изпълнителна агенция „Автомобилна администрация"</h1>
+        <h2 id="topic-title"></h2>
+        <div id="progress-bar-wrap">
+            <div id="progress-bar"></div>
+        </div>
+        <div id="stats">
+            <span id="stat-total">📋 0 въпроса</span>
+            <span id="stat-answered">✏️ 0 отговорени</span>
+        </div>
+    </header>
+
+    <main>
+        <div id="quiz-wrap">
+            <div id="round-banner"></div>
+            <div id="summary"></div>
+            <div id="questions-container"></div>
+            <div id="completion">
+                <div class="trophy">🏆</div>
+                <h2>Браво! Завърши успешно!</h2>
+                <p id="completion-msg"></p>
+                <button id="btn-restart" onclick="restartAll()">🔄 Започни отначало</button>
+            </div>
+        </div>
+    </main>
+
+    <button id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+    <div id="bottom-bar">
+        <button id="btn-check" onclick="checkAnswers()">✅ Провери отговорите</button>
+        <button id="btn-retry" onclick="retryWrong()">🔁 Повтори грешните въпроси</button>
+        <button id="btn-reset" onclick="resetQuiz()">↺ Нулирай теста</button>
+    </div>
+
+    <script>
+        window.TOPIC_NUMBER = "17";
+    </script>
+    <script src="assets/quiz.js"></script>
+
+
+</body>
+
+</html>

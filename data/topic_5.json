@@ -1,0 +1,1200 @@
+{
+  "title": "Тема 5: РАЗПОЛОЖЕНИЕ НА НЕРЕЛСОВИТЕ ППС ВЪРХУ ПЪТЯ",
+  "topic": "5",
+  "questions": [
+    {
+      "number": "1/1",
+      "points": 3,
+      "question": "При тази ситуация разположението на автомобила върху платното за движение е:",
+      "image": "data/media/topic_5/q_1_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "1/2",
+      "points": 3,
+      "question": "При тази ситуация трябва да се движа:",
+      "image": "data/media/topic_5/q_1_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "в дясната пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в по-удобната за мен пътна лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "в лявата пътна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/1",
+      "points": 3,
+      "question": "Кой от автомобилите се движи неправилно по пътното платно?",
+      "image": "data/media/topic_5/q_2_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "синият автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "червеният автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "и двата автомобила",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/2",
+      "points": 3,
+      "question": "На двупосочен път, с по една пътна лента за движение във всяка посока, превозните средства трябва да се движат:",
+      "image": "data/media/topic_5/q_2_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "в дясната пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в средната част на пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "в лявата пътна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "3/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "data/media/topic_5/q_3_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "следва участък от пътя с двупосочно движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "лявата част на пътното платно е за автомобилите от насрещното движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "движещите се насреща автомобили са с предимство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "навлизаме в участък от пътя, в който е забранено разминаването",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/1",
+      "points": 3,
+      "question": "На двулентов път с двупосочно движение навлизането в лентата за насрещно движение е:",
+      "image": "data/media/topic_5/q_4_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено при изпреварване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено при заобикаляне",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено във всички случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено винаги, когато е свободна",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "6/1",
+      "points": 3,
+      "question": "На двулентов път с двупосочно движение водачът трябва да се движи:",
+      "image": "data/media/topic_5/q_6_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "възможно най-вдясно по платното за движение, когато лентите не са очертани с пътна маркировка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в дясната лента, когато лентите са очертани с пътна маркировка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в по-удобната за него пътна лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "в лявата пътна лента винаги, когато е свободна",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "7/1",
+      "points": 3,
+      "question": "Разположението върху пътя на червения автомобил, движещ се извън населено място е:",
+      "image": "data/media/topic_5/q_7_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/1",
+      "points": 3,
+      "question": "По този път извън населено място водачът трябва да се движи:",
+      "image": "data/media/topic_5/q_8_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "възможно най-вдясно по платното за движение, когато лентите не са очертани с пътна маркировка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в дясната пътна лента, когато лентите са очертани с пътна маркировка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в по-удобната за него пътна лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "в лявата пътна лента винаги, когато е свободна",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "13/1",
+      "points": 3,
+      "question": "Кой от автомобилите се движи правилно по този път извън населеното място?",
+      "image": "data/media/topic_5/q_13_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "синият автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "червеният автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "двата автомобила",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "14/1",
+      "points": 3,
+      "question": "При тази ситуация, на път извън населено място, на водачите е разрешено:",
+      "image": "data/media/topic_5/q_14_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да се движат в най-дясната свободна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да се движат в средната пътна лента, когато дясната е заета",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да се движат в най удобната за тях пътна лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да се движат в средната пътна лента винаги, когато е свободна",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "14/2",
+      "points": 3,
+      "question": "При тази ситуация, на път извън населено място, на водачите е разрешено:",
+      "image": "data/media/topic_5/q_14_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да се движат в най-дясната свободна пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да се движат в средната пътна лента, когато дясната е заета",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да навлизат в средната лента при изпреварване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да навлизат в крайната лява лента при изпреварване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "15/1",
+      "points": 3,
+      "question": "При тази ситуация разположението на червения автомобил върху платното за движение е:",
+      "image": "data/media/topic_5/q_15_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "16/1",
+      "points": 3,
+      "question": "При тази ситуация, на водача е разрешено:",
+      "image": "data/media/topic_5/q_16_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да навлиза в средната пътна лента при изпреварване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да навлиза в средната пътна лента при заобикаляне",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да се движи в най-удобната за него пътна лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да навлизат в крайната лява лента при изпреварване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/1",
+      "points": 3,
+      "question": "При тази ситуация навлизанетo в лентите за насрещното движение е:",
+      "image": "data/media/topic_5/q_18_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено без ограничения",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено, но само при изпреварване",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено, когато са свободни",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/2",
+      "points": 3,
+      "question": "На двупосочен път с четири пътни ленти навлизанетo в лента за насрещното движение е:",
+      "image": "data/media/topic_5/q_18_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено без ограничения",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено при изпреварване",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено при заобикаляне",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/1",
+      "points": 3,
+      "question": "Кои от посочените условия е необходимо да бъдат налице за да може при движение в населено място водачът да използва най-удобната за него пътна лента?",
+      "image": "data/media/topic_5/q_19_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътното платно да е с две и повече пътни ленти за движение в една посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "лентите за двиние да са обозначени с пътна маркировка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешената скорост за движение да е не по-голяма от 80 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "общата маса на превозното средство да е не повече от 3,5 тона",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/2",
+      "points": 3,
+      "question": "Кои от посочените условия е необходимо да бъдат налице за да може при движение в населено място водачът да използва най-удобната за него пътна лента?",
+      "image": "data/media/topic_5/q_19_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътното платно да е с две и повече пътни ленти за движение в една посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "броят на пътните ленти и посоките за движение по тях да са обозначени с пътен знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешената скорост за движение да е не по-голяма от 80 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пътят да е с две платна за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/3",
+      "points": 3,
+      "question": "Кои от посочените условия е необходимо да бъдат налице за да може при движение в населено място водачът да използва най-удобната за него пътна лента?",
+      "image": "data/media/topic_5/q_19_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътното платно да е с две и повече пътни ленти за движение в една посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешената скорост за движение да е не по-голяма от 80 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пътното платно да е с не по-малко от три пътни ленти за движение в една посока",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешената скорост за движение да е не по-голяма от 50 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "20/1",
+      "points": 3,
+      "question": "При тази ситуация задължени ли сте да преминете в крайната дясна лента, ако не успеете да изпреварите двата автомобила?",
+      "image": "data/media/topic_5/q_20_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "21/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "data/media/topic_5/q_21_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "е разрешено да използвам за движение най-удобната за мен пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "длъжен съм да се движа възможно най-вдясно на платното за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трябва да се движа в най-дясната свободна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/1",
+      "points": 3,
+      "question": "При тази ситуация разположението на червения автомобил върху платното за движение е:",
+      "image": "data/media/topic_5/q_22_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "23/1",
+      "points": 3,
+      "question": "Кой от автомобилите се движи прaвилно по този път в населено място?",
+      "image": "data/media/topic_5/q_23_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "само синият автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само червеният автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "и двата автомобила",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "23/2",
+      "points": 3,
+      "question": "При тази ситуация водачът на червения автомобил:",
+      "image": "data/media/topic_5/q_23_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "може да продължи да се движи в лявата лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да използва за движение по-удобната за него пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да премине в дясната лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трябва да се движи в най-дясната свободна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "24/1",
+      "points": 3,
+      "question": "Разположението на автомобила върху платното за движение е:",
+      "image": "data/media/topic_5/q_24_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "25/1",
+      "points": 3,
+      "question": "При тази ситуация няма да извърша нарушение ако:",
+      "image": "data/media/topic_5/q_25_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "премина в дясната пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "продължа движението си в същата пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "премина в лявата пътна лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "спра пред светофара, в лентата, над която е поставен",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/1",
+      "points": 3,
+      "question": "При тази ситуация ще извърша нарушение ако:",
+      "image": "data/media/topic_5/q_26_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "продължа движението си в същата пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "премина в лявата пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "спра пред светофара, в лентата, над която е поставен",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "премина в дясната пътна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "27/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "data/media/topic_5/q_27_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да премина в дясната пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да премина в лявата пътна лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мога да продължа движението си в същата пътна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "28/1",
+      "points": 3,
+      "question": "При тази ситуация, на водача на червения автомобил е разрешено:",
+      "image": "data/media/topic_5/q_28_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да продължи движението си в същата пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премине в дясната пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премине в лявата пътна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "29/1",
+      "points": 3,
+      "question": "Разрешено ли е да навлезете и да се движите по BUS-лентата?",
+      "image": "data/media/topic_5/q_29_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "30/1",
+      "points": 3,
+      "question": "При тази ситуация навлизането в BUS-лентата е разрешено за:",
+      "image": "data/media/topic_5/q_30_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "превозни средства от редовните линии за обществен превоз на пътници",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "спиране за престой за всички автобуси",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "придвижване на повредено МПС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "движение на бавнодвижещи се МПС",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "30/2",
+      "points": 3,
+      "question": "На кои ППС е разрешено движението в BUS - лентата след този знак?",
+      "image": "data/media/topic_5/q_30_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на ППС от редовните линии за обществен превоз на пътници",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на всички автобуси",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на таксиметровите автомобили",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на бавнодвижещите се превозни средства",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "31/1",
+      "points": 3,
+      "question": "С този пътен знак се обозначава:",
+      "image": "data/media/topic_5/q_31_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътна лента за движение само на превозни средства от редовните линии за обществен превоз на пътници",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "платно за движение само на превозни средства от редовните линии за обществен превоз на пътници",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобилен път",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "път за движение само на автобуси",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "32/1",
+      "points": 3,
+      "question": "При тази ситуация на кои от посочените ППС е разрешено да се движат в средната пътна лента:",
+      "image": "data/media/topic_5/q_32_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "автобуси",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "леки автомобили",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "товарни автомобили с допустима максимална маса над 3,5 t",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "товарни автомобили с допустима максимална маса до 3,5 t",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "33/1",
+      "points": 3,
+      "question": "При тази ситуация в средната пътна лента е:",
+      "image": "data/media/topic_5/q_33_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено движението на автобуси с ремаркета",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено движението на леки автомобили с ремаркета",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено движението на товарни автомобили с ремаркета",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено движението на товарни автомобили с полуремаркета",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "34/1",
+      "points": 3,
+      "question": "На път с три пътни ленти за движение в една посока, указани с пътен знак, в крайната лява лента е забранено движението на:",
+      "image": "data/media/topic_5/q_34_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "превозни средства, които не могат да развиват максималната за пътя скорост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "превозни средства, на които е забранено да развиват разрешената за пътя максимална скорост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "превозни средства, водачите на които са със стаж по- малко от 1 година",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "35/1",
+      "points": 3,
+      "question": "При тази ситуация, в крайната лява пътна лента е забранено движението на:",
+      "image": "data/media/topic_5/q_35_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "леки автомобили с ремаркета над 750 kg",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклети",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "всички товарни автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "36/1",
+      "points": 3,
+      "question": "Кои от посочените условия е необходимо да бъдат налице за да може водачите на мотопеди да използват за движение пътния банкет?",
+      "image": "data/media/topic_5/q_36_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътният банкет да е разположен отдясно по посока на движението им и да е годен за това",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да няма специално предназначена за тях пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да не пречат на другите участници в движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пътният банкет да е сигнализиран с пътен знак",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "37/1",
+      "points": 3,
+      "question": "Мотопедистите могат да използват за движение пътния банкет, който:",
+      "image": "data/media/topic_5/q_37_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "се намира отдясно по посока на движението им",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "се намира отляво по посока на движението им",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е по-удобен за тях, независимо от коя страна на пътя се намира",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "38/1",
+      "points": 3,
+      "question": "На кои от изброените пътни превозни средства е разрешено движението по пътния банкет?",
+      "image": "data/media/topic_5/q_38_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "велосипеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклети",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автомобили с допустима максимална маса до 1,5 t",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/1",
+      "points": 3,
+      "question": "Когато има обозначена с пътен знак пътна лента за бавнодвижещи се ППС, водачите на такива ППС:",
+      "image": "data/media/topic_5/q_39_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "са длъжни да използват за движение тази лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "използват тази лента само когато тя е свободна",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не са задължени да я използват",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "40/1",
+      "points": 3,
+      "question": "При тази ситуация, движението по обозначената с пътен знак лента за бавнодвижещи се ППС е:",
+      "image": "data/media/topic_5/q_40_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено за автомобили обозначени с опознавателен знак „бавнодвижещи се ППС”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено за автомобили, които не могат да се движат със скорост по-висока от 30 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено за трактори",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено за товарни автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "40/2",
+      "points": 3,
+      "question": "При тази ситуация, движението по обозначената с пътен знак лента за бавнодвижещи се ППС е:",
+      "image": "data/media/topic_5/q_40_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено за автомобили обозначени с опознавателен знак „бавнодвижещи се ППС”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено за автомобили, които не могат да се движат със скорост по-висока от 30 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено за велосипеди",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено за мотопеди",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "41/1",
+      "points": 3,
+      "question": "При тази ситуация водачът на бавнодвижещото се ППС:",
+      "image": "data/media/topic_5/q_41_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "е задължен да използва най-дясната пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да използва средната пътна лента при заобикаляне",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да използва крайната лява лента при завиване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да използва крайната лява лента при изпреварване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "42/1",
+      "points": 3,
+      "question": "Водачът на бавнодвижещо се пътно превозно средство задължително се движи в най-дясната пътна лента, освен при:",
+      "image": "data/media/topic_5/q_42_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "завиване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "заобикаляне",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "изпреварване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "43/1",
+      "points": 3,
+      "question": "При тази ситуация разрешено ли е да преминете по трамвайните линии, за да изпреварите товарния автомобил?",
+      "image": "data/media/topic_5/q_43_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

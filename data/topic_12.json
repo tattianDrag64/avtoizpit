@@ -1,0 +1,2056 @@
+{
+  "title": "Тема 12: ПРЕСТОЙ ПАРКИРАНЕ МПС СПРЯНО ПОРАДИ ПОВРЕДА",
+  "topic": "12",
+  "questions": [
+    {
+      "number": "1/1",
+      "points": 2,
+      "question": "Този пътен знак забранява:",
+      "image": "data/media/topic_12/q_1_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "спирането за престой",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "паркирането",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "изпреварването",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "движението назад",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/1",
+      "points": 2,
+      "question": "След този пътен знак:",
+      "image": "data/media/topic_12/q_2_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "е забранено спирането за престой",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е забранено паркирането",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е разрешено спирането за престой",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е разрешено паркирането",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "3/1",
+      "points": 2,
+      "question": "Този пътен знак забранява :",
+      "image": "data/media/topic_12/q_3_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "паркирането",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "спирането за престой",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "престоя и паркирането",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/1",
+      "points": 2,
+      "question": "След този пътен знак:",
+      "image": "data/media/topic_12/q_4_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "е разрешено спирането за престой",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е забранено паркирането",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е забранено спирането за престой",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е разрешено паркирането",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/1",
+      "points": 2,
+      "question": "Кой автомобил е спрян правилно за престой?",
+      "image": "data/media/topic_12/q_5_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "само червеният автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само синият автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "и двата автомобила",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "6/1",
+      "points": 2,
+      "question": "Разрешено ли е след този знак да спрете върху платното за движение за слизане на пътник от автомобила?",
+      "image": "data/media/topic_12/q_6_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "6/2",
+      "points": 2,
+      "question": "Разрешено ли е след този знак да спрете върху платното за движение за извършване на товарно- разтоварна дейност?",
+      "image": "data/media/topic_12/q_6_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "7/1",
+      "points": 2,
+      "question": "Този пътен знак:",
+      "image": "data/media/topic_12/q_7_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "указва място, определено за паркиране на ППС, обслужващи хора с трайни увреждания",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "предупреждава за възможна поява на ППС, обслужващи хора с трайни увреждания",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранява движението на ППС, обслужващи хора с трайни увреждания",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва пътна лента за ППС, обслужващи хора с трайни увреждания",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/1",
+      "points": 2,
+      "question": "Задължително ли е присъствието на водача в близост до превозното средство, когато то е спряно за престой?",
+      "image": "data/media/topic_12/q_8_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "9/1",
+      "points": 2,
+      "question": "Пътно превозно средство е в престой, когато е спряно за ограничено време:",
+      "image": "data/media/topic_12/q_9_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "за качване на пътници",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "за слизане на пътници",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "за извършване на товарно-разтоварни работи в присъствието на водача",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "за изчакване пристигането на пътник",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/1",
+      "points": 2,
+      "question": "Спряното за престой превозно средство трябва:",
+      "image": "data/media/topic_12/q_10_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да не спира преминаването на другите превозни средства",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да бъде с работещ двигател",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да бъде с включени къси светлини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/2",
+      "points": 2,
+      "question": "Паркираното превозно средство трябва:",
+      "image": "data/media/topic_12/q_10_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да не пречи на останалите водачи да напуснат мястото си на паркиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да не спира преминаването на другите превозни средства",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да не остава с включена предавка",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да бъде с изключено радио",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "11/1",
+      "points": 2,
+      "question": "Кой от автомобилите е спрян неправилно за престой?",
+      "image": "data/media/topic_12/q_11_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "само товарният автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само лекият автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "и двата автомобила",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "12/1",
+      "points": 2,
+      "question": "Кой от автомобилите е паркиран в нарушение на правилата за движение?",
+      "image": "data/media/topic_12/q_12_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "само товарният автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само лекият автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "и двата автомобила",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "13/1",
+      "points": 2,
+      "question": "След този пътен знак спирането за престой върху платното за движение е:",
+      "image": "data/media/topic_12/q_13_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "13/2",
+      "points": 2,
+      "question": "След този пътен знак паркирането на ППС върху платното за движение е:",
+      "image": "data/media/topic_12/q_13_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "14/1",
+      "points": 2,
+      "question": "Правилно ли е спрян за престой товарният автомобил?",
+      "image": "data/media/topic_12/q_14_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да, защото е извън платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не, защото е паркиран след знак, който забранява изпреварването",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не, защото участъкът не е сигнализиран като място за паркиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "14/2",
+      "points": 2,
+      "question": "Правилно ли е паркиран товарният автомобил?",
+      "image": "data/media/topic_12/q_14_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "15/1",
+      "points": 2,
+      "question": "Спирането след знака върху платното за движение за качване на пътника е:",
+      "image": "data/media/topic_12/q_15_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "16/1",
+      "points": 2,
+      "question": "За престой в населено място МПС се спира:",
+      "image": "data/media/topic_12/q_16_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "възможно най-вдясно на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "задължително на тротоара",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на не повече от 70 cm от тротоара",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "възможно най-вдясно на пътното платно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "17/1",
+      "points": 2,
+      "question": "Спирането за престой по еднопосочен път в населено място:",
+      "image": "data/media/topic_12/q_17_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "е разрешено от дясната страна на пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "се допуска от лявата страна на пътя, ако това не пречи на движението на ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е разрешено от лявата страна на пътя, без ограничения",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/1",
+      "points": 2,
+      "question": "Престоят от лявата страна на еднопосочните улици в населените места е:",
+      "image": "data/media/topic_12/q_18_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешен, ако не се пречи на движението на ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранен",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешен без ограничение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешен, но само за товарно-разтоварна дейност",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/1",
+      "points": 2,
+      "question": "При тази ситуация правилно ли е спрян за престой лекият автомобил?",
+      "image": "data/media/topic_12/q_19_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да, защото не пречи на движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не, защото престоят е разрешен само от дясната страна на платното за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "20/1",
+      "points": 2,
+      "question": "При тази ситуация на еднопосочния път, когато и двата автомобила са спрени за престой:",
+      "image": "data/media/topic_12/q_20_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "синият автомобил е спрян правилно, ако това не пречи на движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "червеният автомобил е спрян правилно, защото за престой се спира от дясната страна на пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "синият автомобил е спрян неправилно, защото престоят от лявата страна е забранен във всички случаи",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/1",
+      "points": 2,
+      "question": "За паркиране в населено място МПС се спира:",
+      "image": "data/media/topic_12/q_22_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "възможно най-вдясно на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "задължително на тротоара",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на не повече от 70 cm от тротоара",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "възможно най-вдясно на пътното платно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "23/1",
+      "points": 2,
+      "question": "От коя страна на еднопосочен път в населено място е разрешено паркирането?",
+      "image": "data/media/topic_12/q_23_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "от дясната страна",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от лявата страна",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "от двете страни",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "23/2",
+      "points": 2,
+      "question": "На еднопосочен път в населено място паркирането от лявата страна е:",
+      "image": "data/media/topic_12/q_23_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено, когато водачът не напуска превозното средство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено, ако не се пречи на движението",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено само за товарни автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "24/1",
+      "points": 2,
+      "question": "При тази ситуация правилно ли е паркиран лекият автомобил?",
+      "image": "data/media/topic_12/q_24_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не, защото паркирането е разрешено само от дясната страна на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, защото не пречи на движението",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "25/1",
+      "points": 2,
+      "question": "При тази ситуация кой от автомобилите е паркиран неправилно?",
+      "image": "data/media/topic_12/q_25_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "синият автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "червеният автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/1",
+      "points": 2,
+      "question": "Кой автомобил е паркиран правилно?",
+      "image": "data/media/topic_12/q_26_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "само червеният автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само синият автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "и двата автомобила",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "27/1",
+      "points": 2,
+      "question": "Спирането върху платното за движение след този пътен знак е:",
+      "image": "data/media/topic_12/q_27_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено за слизане на пътник от автомобила",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено за извършване на товарно-разтоварна дейност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено за паркиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено за качване на пътник в автомобила",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "27/2",
+      "points": 2,
+      "question": "Върху платното за движение след този знак е разрешено да спрете за:",
+      "image": "data/media/topic_12/q_27_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "слизане на пътник от автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "извършване на товарно-разтоварна дейност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "качване на пътник в автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "паркиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "28/1",
+      "points": 2,
+      "question": "Къде по пътищата извън населените места е разрешен престоят?",
+      "image": "data/media/topic_12/q_28_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "извън платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "допуска се престой най-вдясно на пътното платно, когато пътният банкет е с недостатъчна широчина",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само на специално определените за това места",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "30/1",
+      "points": 2,
+      "question": "На път извън населено място, където пътният банкет е с недостатъчна широчина, спирането за престой е:",
+      "image": "data/media/topic_12/q_30_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено най-вдясно на пътното платно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено в най-дясната пътна лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено най-вдясно на платното за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "31/1",
+      "points": 2,
+      "question": "Правилно ли е спрян за престой товарният автомобил?",
+      "image": "data/media/topic_12/q_31_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "31/2",
+      "points": 2,
+      "question": "Правилно ли е спрян за престой товарният автомобил?",
+      "image": "data/media/topic_12/q_31_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да, защото е възможно най-вдясно на пътното платно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не, защото трябва да е извън платното за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не, защото участъкът не е сигнализиран като място за паркиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "32/1",
+      "points": 2,
+      "question": "Къде по пътищата извън населените места е разрешено паркирането?",
+      "image": "data/media/topic_12/q_32_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "извън платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на обозначените за тази цел места",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "най-вдясно на платното за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "33/1",
+      "points": 2,
+      "question": "Правилно ли е паркиран товарният автомобил на този път извън населено място?",
+      "image": "data/media/topic_12/q_33_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "33/2",
+      "points": 2,
+      "question": "Правилно ли е паркиран товарният автомобил на този път извън населено място?",
+      "image": "data/media/topic_12/q_33_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не, защото трябва да е извън платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, защото е възможно най-вдясно на пътното платно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не, защото участъкът не е сигнализиран като място за паркиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "34/1",
+      "points": 2,
+      "question": "Спирането за престой е забранено:",
+      "image": "data/media/topic_12/q_34_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на пешеходна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на разстояние по-малко от 5 метра преди пешеходна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на разстояние по-малко от 5 метра след пешеходна пътека",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "34/2",
+      "points": 2,
+      "question": "Спирането за престой е забранено:",
+      "image": "data/media/topic_12/q_34_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на велосипедна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на разстояние, по-малко от 5 метра преди велосипедна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на разстояние, по-малко от 5 метра след велосипедна пътека",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "35/1",
+      "points": 2,
+      "question": "Забранено е спирането за престой пред пешеходна пътека на разстояние по-малко от:",
+      "image": "data/media/topic_12/q_35_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "5 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "10 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "15 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "20 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "36/1",
+      "points": 2,
+      "question": "Кой от автомобилите е спрян правилно за престой?",
+      "image": "data/media/topic_12/q_36_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "товарният автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автобусът",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "37/1",
+      "points": 2,
+      "question": "Спирането за престой е забранено:",
+      "image": "data/media/topic_12/q_37_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "в тунел",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в подлез",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на участък от пътя, който е в ремонт",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на надлез",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "37/2",
+      "points": 2,
+      "question": "Спирането за престой е забранено:",
+      "image": "data/media/topic_12/q_37_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на мост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в тунел",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "непосредствено след пешеходна пътека",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на участък от пътя с наклон",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "38/1",
+      "points": 2,
+      "question": "Спирането за престой е забранено:",
+      "image": "data/media/topic_12/q_38_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "в стеснен участък от пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в участък с ограничена видимост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на път с еднопосочно движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на участък от пътя, който е в ремонт",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/1",
+      "points": 2,
+      "question": "Спирането за престой е забранено:",
+      "image": "data/media/topic_12/q_39_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на платното за движение, където с пътен знак е забранено изпреварването",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "върху пътна лента, предназначена за движение на бавнодвижещи се ППС, обозначена с пътен знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на място, където ППС закрива от другите участници в движението пътен знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на участък от пътя с интензивно движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "40/1",
+      "points": 2,
+      "question": "На кое от изброените места е забранено спирането за престой?",
+      "image": "data/media/topic_12/q_40_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на места, където ППС създава опасност или е пречка за движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на място, където ППС закрива от другите участници в движението сигнал на светофара",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "до друго, спряно за престой или паркирано ППС, от страната на движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на път с еднопосочно движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "41/1",
+      "points": 2,
+      "question": "Спирането за престой е забранено:",
+      "image": "data/media/topic_12/q_41_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на места, където превозното средство би закрило пътен знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на места, където превозното средство би закрило сигнал на светофара",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на улици, по които се движат трамваи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "пред входовете на театри и кина",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "42/1",
+      "points": 2,
+      "question": "Спирането за престой е забранено:",
+      "image": "data/media/topic_12/q_42_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "в стеснен участък от пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на платното за движение, където разстоянието между ППС и пътната маркировка, забранена за пресичане, е по-малко от 3 метра",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на неосветен участък от пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "при намалена видимост под 50 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "43/1",
+      "points": 2,
+      "question": "Спирането за престой е забранено:",
+      "image": "data/media/topic_12/q_43_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на място с ограничена видимост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "върху трамвайна линия",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "върху железопътна линия",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на неосветен участък от пътя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "44/1",
+      "points": 2,
+      "question": "Паркирането е забранено:",
+      "image": "data/media/topic_12/q_44_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на пешеходна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на разстояние по-малко от 5 м преди пешеходна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на разстояние по-малко от 5 м след пешеходна пътека",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "44/2",
+      "points": 2,
+      "question": "Паркирането е забранено:",
+      "image": "data/media/topic_12/q_44_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на велосипедна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на разстояние, по-малко от 5 метра преди велосипедна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на разстояние, по-малко от 5 метра след велосипедна пътека",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "45/1",
+      "points": 2,
+      "question": "Забранено е паркирането пред пешеходни пътеки, на разстояние по- малко от:",
+      "image": "data/media/topic_12/q_45_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "5 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "10 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "15 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "20 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "46/1",
+      "points": 2,
+      "question": "Кой от автомобилите е паркиран в нарушение на правилата за движение?",
+      "image": "data/media/topic_12/q_46_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "товарният автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автобусът",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "47/1",
+      "points": 2,
+      "question": "Когато паркирането върху тротоара е разрешено, разстоянието между превозното средство и сградата трябва да бъде не по-малко от:",
+      "image": "data/media/topic_12/q_47_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "2,0 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "0,5 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "1,0 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "1,5 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "48/1",
+      "points": 2,
+      "question": "Когато паркирането върху тротоара е разрешено, допустимата максимална маса на паркираното превозното средство не трябва да е по- голяма от:",
+      "image": "data/media/topic_12/q_48_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "2,5 t",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "1,0 t",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "1,5 t",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "2,0 t",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "49/1",
+      "points": 2,
+      "question": "Паркирането е забранено:",
+      "image": "data/media/topic_12/q_49_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на място, където ППС създава опасност или е пречка за движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на място, където ППС закрива от другите участници в движението пътен знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на място, където ППС закрива от другите участници в движението сигнал на светофара",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на път с еднопосочно движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "50/1",
+      "points": 2,
+      "question": "Паркирането е забранено:",
+      "image": "data/media/topic_12/q_50_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "в тунел",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в подлез",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на надлез",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на участък от пътя с наклон",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "51/1",
+      "points": 2,
+      "question": "Паркирането е забранено:",
+      "image": "data/media/topic_12/q_51_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "в стеснен участък от пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в участък с ограничена видимост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "върху трамвайна линия",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на участък от пътя с наклон",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "52/1",
+      "points": 2,
+      "question": "Паркирането е забранено:",
+      "image": "data/media/topic_12/q_52_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на платното за движение, където разстоянието между ППС и пътната маркировка, забранена за пресичане, е по-малко от 3 метра",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на платното за движение, където с пътен знак е забранено изпреварването",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "върху пътна лента, предназначена за движение на бавнодвижещи се ППС, обозначена с пътен знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на участък от пътя с интензивно движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "53/1",
+      "points": 2,
+      "question": "Паркирането е забранено:",
+      "image": "data/media/topic_12/q_53_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пред входовете на паркове, театри, кина, предприятия",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на места, където е възможно да влизат или да излизат пътни превозни средства",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "непосредствено пред входовете на гаражи, когато това затруднява достъпа до тях",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на участък от пътя в ремонт",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "54/1",
+      "points": 2,
+      "question": "Паркирането е забранено:",
+      "image": "data/media/topic_12/q_54_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на места, определени за ППС, обслужващи хора с трайни увреждания",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "до паркирано или спряно за престой ППС, от страната на движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на мост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на участък от пътя в ремонт",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "55/1",
+      "points": 2,
+      "question": "Паркирането е забранено:",
+      "image": "data/media/topic_12/q_55_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на спирките на превозните средства от редовните линии за обществен превоз на пътници",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в близост до трамвайна линия, което може да затрудни движението на трамвая",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на улици, по които се движат трамваи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "върху трамвайна линия",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "55/2",
+      "points": 2,
+      "question": "Паркирането е забранено:",
+      "image": "data/media/topic_12/q_55_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "непосредствено пред входовете на жилищни сгради, когато това затруднява достъпа до тях",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пред входовете на детските заведения и училищата",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на прилежащите тротоари на детските заведения и училищата",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пред здравни заведения",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "56/1",
+      "points": 2,
+      "question": "Престоят върху платното за движение е забранен, ако разстоянието между ППС и пътната маркировка, забранена за пресичане, е:",
+      "image": "data/media/topic_12/q_56_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "1 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "2 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "2.5 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "3.5 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "56/2",
+      "points": 2,
+      "question": "При паркиране върху платното за движение, водачът е в нарушение, ако разстоянието между ППС и пътната маркировка, забранена за пресичане, е:",
+      "image": "data/media/topic_12/q_56_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "1 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "2 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "2.5 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "3.5 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "57/1",
+      "points": 2,
+      "question": "Разрешен ли е престоят на ППС в участъци от пътя, които са в ремонт?",
+      "image": "data/media/topic_12/q_57_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "57/2",
+      "points": 2,
+      "question": "Разрешено ли е паркирането на ППС в участъци от пътя, които са в ремонт?",
+      "image": "data/media/topic_12/q_57_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "58/1",
+      "points": 2,
+      "question": "Разрешен ли е престоят на ППС в стеснени участъци от пътя?",
+      "image": "data/media/topic_12/q_58_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "58/2",
+      "points": 2,
+      "question": "Разрешено ли е паркирането на ППС в стеснени участъци от пътя?",
+      "image": "data/media/topic_12/q_58_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "59/1",
+      "points": 2,
+      "question": "Престоят на ППС е забранен на кръстовище и на разстояние от него, по- малко от:",
+      "image": "data/media/topic_12/q_59_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "5 метра преди кръстовище",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "5 метра след кръстовище",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "10 метра преди кръстовище",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "10 метра след кръстовище",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "59/2",
+      "points": 2,
+      "question": "Паркирането на ППС е забранено на кръстовище и на разстояние от него, по-малко от:",
+      "image": "data/media/topic_12/q_59_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "5 метра преди кръстовище",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "5 метра след кръстовище",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "10 метра преди кръстовище",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "10 метра след кръстовище",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "60/1",
+      "points": 2,
+      "question": "При спиране за престой преди кръстовище водачът е в нарушение, ако разстоянието от автомобила до кръстовището е:",
+      "image": "data/media/topic_12/q_60_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "2 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "4 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "6 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "10 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "60/2",
+      "points": 2,
+      "question": "При паркиране преди кръстовище водачът е в нарушение, ако разстоянието от автомобила до кръстовището е:",
+      "image": "data/media/topic_12/q_60_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "2 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "4 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "6 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "10 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "61/1",
+      "points": 2,
+      "question": "В населено място предупредителният светлоотразителен триъгълник, се поставя:",
+      "image": "data/media/topic_12/q_61_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на разстояние не по-малко от 30 м от повреденото ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в пътната лента, заета от повреденото ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "срещу посоката на движение на превозните средства които заобикалят повреденото ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на тротоара",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "62/1",
+      "points": 2,
+      "question": "На пътища с разрешена скорост за движение, по-висока от 90 km/h, предупредителният светлоотразителен триъгълник се поставя на разстояние от автомобила, не по-малко от:",
+      "image": "data/media/topic_12/q_62_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "100 метра",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "30 метра",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "50 метра",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "150 метра",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "63/1",
+      "points": 2,
+      "question": "На пътища с разрешена скорост за движение до 90 km/h, предупредителният светлоотразителен триъгълник се поставя на разстояние от автомобила не по-малко от:",
+      "image": "data/media/topic_12/q_63_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "30 метра",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "50 метра",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "70 метра",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "100 метра",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "64/1",
+      "points": 2,
+      "question": "Ако преместването на повредения автомобил извън платното за движение е невъзможно, отстраняването на повредата се извършва:",
+      "image": "data/media/topic_12/q_64_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "след поставяне на съответната сигнализация за обозначаване на автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "след като водачът облече светлоотразителна жилетка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "след уведомяване на контролните органи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "след уведомяване на съответната пътна служба",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "65/1",
+      "points": 2,
+      "question": "При отстраняване на повреда по ППС, което се намира на платно за движение, водачът е задължен:",
+      "image": "data/media/topic_12/q_65_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да е облечен със светлоотразителна жилетка, когато се намира извън превозното средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да обозначи превозното средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да съобщи на контролните органи за повредата",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да се обади на „пътна помощ”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

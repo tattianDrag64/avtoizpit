@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Авто Изпит – Теми</title>
+    <link rel="stylesheet" href="assets/index.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="agency">Изпълнителна агенция „Автомобилна администрация"</div>
+        <h1>📋 Въпроси за придобиване на правоспособност</h1>
+        <p>Категории АМ, А1, А2, А, В1, В и Т</p>
+    </header>
+
+    <main>
+        <h2>Изберете тема</h2>
+        <div class="topic-list" id="topic-list">
+            <!-- populated by JS -->
+        </div>
+
+        <!-- <div class="add-more">
+            За да добавите тема, изпълнете:<br><br>
+            <code>python3 scrape.py &lt;URL&gt; &lt;номер&gt;</code>
+        </div> -->
+    </main>
+
+    <footer>
+        Данните са от официалния сайт на ИА „Автомобилна администрация"
+    </footer>
+
+    <script>
+        // Topic definitions — name and file name
+        // Add entries here as you scrape more topics
+        const TOPICS = [
+            { num: 1, name: "Общи въпроси. Движение при различни пътни и атмосферни условия", file: "quiz_topic_1.html" },
+            { num: 2, name: "Скорост на движение", file: "quiz_topic_2.html" },
+            { num: 3, name: "Изпреварване. Разминаване. Движение на заден ход", file: "quiz_topic_3.html" },
+            { num: 4, name: "Пешеходци и пътници. Знаци и сигнали", file: "quiz_topic_4.html" },
+            { num: 5, name: "Светлинни сигнали на МПС", file: "quiz_topic_5.html" },
+            { num: 6, name: "Спиране и паркиране", file: "quiz_topic_6.html" },
+            { num: 7, name: "Предимство. Пропускане", file: "quiz_topic_7.html" },
+            { num: 8, name: "Преминаване през кръстовище, пътен възел, тунел, стеснен участък, ЖП прелез", file: "quiz_topic_8.html" },
+            { num: 9, name: "Движение на автомагистрала и път с две платна", file: "quiz_topic_9.html" },
+            { num: 10, name: "Теглене и буксиране. Товари и пренасяне на пътници", file: "quiz_topic_10.html" },
+            { num: 11, name: "Пътнотранспортни произшествия. Първа помощ", file: "quiz_topic_11.html" },
+            { num: 12, name: "Пътни знаци – предупредителни", file: "quiz_topic_12.html" },
+            { num: 13, name: "Пътни знаци – забранителни", file: "quiz_topic_13.html" },
+            { num: 14, name: "Пътни знаци – предписващи", file: "quiz_topic_14.html" },
+            { num: 15, name: "Пътни знаци – информационни и допълнителни", file: "quiz_topic_15.html" },
+            { num: 16, name: "Пътна маркировка", file: "quiz_topic_16.html" },
+            { num: 17, name: "Технически изисквания. Регистрация. Документи", file: "quiz_topic_17.html" },
+            { num: 18, name: "Екологично и икономично управление", file: "quiz_topic_18.html" },
+            { num: 19, name: "Конструкция и експлоатация на МПС", file: "quiz_topic_19.html" },
+        ];
+
+        const list = document.getElementById('topic-list');
+        const COMPLETED_TOPICS_KEY = 'quiz_completed_topics_v1';
+
+        function getCompletedTopics() {
+            try {
+                const raw = localStorage.getItem(COMPLETED_TOPICS_KEY);
+                const arr = raw ? JSON.parse(raw) : [];
+                if (!Array.isArray(arr)) return new Set();
+                return new Set(arr.map(v => String(v)));
+            } catch {
+                return new Set();
+            }
+        }
+
+        const completedTopics = getCompletedTopics();
+
+        TOPICS.forEach(t => {
+            const a = document.createElement('a');
+            a.href = t.file;
+            a.className = 'topic-card';
+
+            // Check if the file likely exists by trying (will show as not-ready if 404)
+            // We'll mark known-ready ones; for now check file availability
+            a.innerHTML = `
+    <div class="topic-num">${t.num}</div>
+    <div class="topic-info">
+            <div class="name">Тема ${t.num}: ${t.name} <span class="done-badge" id="done-${t.num}" style="display:none;">✔ Пройдена</span></div>
+      <div class="qs" id="qs-${t.num}">Зарежда...</div>
+    </div>
+    <div class="topic-arrow">→</div>
+  `;
+
+            list.appendChild(a);
+
+            // Try to detect if the quiz file exists
+            fetch(t.file, { method: 'HEAD' })
+                .then(r => {
+                    const el = document.getElementById(`qs-${t.num}`);
+                    const doneBadge = document.getElementById(`done-${t.num}`);
+                    if (r.ok) {
+                        if (completedTopics.has(String(t.num))) {
+                            el.textContent = '✅ Тема пройдена';
+                            a.classList.add('is-complete');
+                            if (doneBadge) doneBadge.style.display = 'inline-flex';
+                        } else {
+                            el.textContent = '✅ Готово за тест';
+                        }
+                    } else {
+                        el.textContent = '⏳ Не е изтеглено още';
+                        a.classList.add('not-ready');
+                    }
+                })
+                .catch(() => {
+                    const el = document.getElementById(`qs-${t.num}`);
+                    el.textContent = '⏳ Не е изтеглено още';
+                    a.classList.add('not-ready');
+                });
+        });
+    </script>
+</body>
+
+</html>

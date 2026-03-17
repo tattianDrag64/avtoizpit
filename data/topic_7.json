@@ -1,0 +1,3976 @@
+{
+  "title": "Тема 7: МАНЕВРИ",
+  "topic": "7",
+  "questions": [
+    {
+      "number": "2/1",
+      "points": 3,
+      "question": "Преди да предприеме маневра водачът трябва да се убеди, че няма да създаде опасност за участниците в движението, като:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да се съобрази с тяхното положение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да се съобрази с посоката им на движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да се съобрази със скоростта им на движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не е задължен да се съобразява със сигналите, които подават",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "3/1",
+      "points": 3,
+      "question": "При тази ситуация с предимство е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/69470.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "синият автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "червеният автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/1",
+      "points": 3,
+      "question": "При тази ситуация, водачът на червения автомобил:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/69503.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да пропусне синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е с предимство защото се намира отдясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е с предимство защото е подал сигнал за маневра",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/1",
+      "points": 3,
+      "question": "При тази ситуация, водачът на червения автомобил:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/69536.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да пропусне синия автомобил, защото навлиза в лентата, по която той се движи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "преди да се включи в движението трябва да се убеди, че няма да създаде опасност за другите участници в него",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е с предимство защото се намира отдясно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "6/1",
+      "points": 3,
+      "question": "Преди да се включи в движението, водачът на ППС е длъжен:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да се убеди, че няма да създаде опасност за другите участници в движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да подаде сигнал със съответния пътепоказател",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да подаде звуков или светлинен сигнал с фаровете, с което да си осигури предимство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да изчака сигнал от другите водачи, че може да потегли",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "7/1",
+      "points": 3,
+      "question": "Преди отклонение встрани, за навлизане в съседна пътна лента, водачът:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да подаде сигнал със съответния пътепоказател",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да се убеди, че няма да създаде опасност за другите участници в движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да пропусне ППС, които се движат по тази лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да пропусне ППС движещи се по нея, само ако тази  лента е за насрещното движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/1",
+      "points": 3,
+      "question": "При тази ситуация с предимство е водачът:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71987.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/2",
+      "points": 3,
+      "question": "Кой от водачите е с предимство при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/69569.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "водачът на лекия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "водачът на товарния автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "9/1",
+      "points": 3,
+      "question": "При тази ситуация кой от водачите трябва да осигури предимство?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/69636.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на товарния автомобил, защото навлиза в съседната пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на товарния автомобил, защото се намира отдясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на лекия автомобил, защото не е подал сигнал за маневра",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на лекия автомобил, защото е по-назад от товарния",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/1",
+      "points": 3,
+      "question": "При тази ситуация с предимство е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/69669.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "водачът на синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "водачът на червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "11/1",
+      "points": 3,
+      "question": "При тази ситуация с предимство е водачът на автомобила, който:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/69702.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "се намира отдясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "се намира отляво",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "първи е подал сигнал за маневра",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е по-напред от другия",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "12/1",
+      "points": 3,
+      "question": "При тази ситуация водачът на лекия автомобил:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/69735.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да пропусне товарния автомобил, защото навлиза в заеманата от него пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е с предимство при заобикалянето, защото е подал сигнал за маневрата",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е с предимство защото е по-близо до препятствието",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "13/1",
+      "points": 3,
+      "question": "Кой от водачите е с предимство при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/69768.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "водачът на товарния автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "водачът на лекия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "водачът на автомобила, който пръв достигне до препятствието",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "14/1",
+      "points": 3,
+      "question": "Когато има остров в средата на пътно платно с двупосочно движение, водачът:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/124137.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да премине от неговата дясна страна",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да премине от неговата лява страна",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "може да премине от неговата дясна или лява страна",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "15/1",
+      "points": 3,
+      "question": "Когато на кръстовище пътните ленти не са обозначени с пътна маркировка за движение в съответна посока, завиването надясно е разрешено да се извършва:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "от най-дясната част на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от която и да е част на платното за движение, ако радиусът на завиване на автомобила е по-голям от радиуса на завоя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "във всички случаи от най-удобната за водача пътна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "15/2",
+      "points": 3,
+      "question": "Когато на кръстовище пътните ленти са обозначени за движение в съответна посока, завиването надясно може да се извърши:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "от пътна лента обозначена за завиване надясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от която и да е пътна лента, ако радиусът на завиване на автомобила е по-голям от радиуса на завоя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от най-дясната пътна лента по посока на движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "във всички случаи от най-удобната за водача пътна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "16/1",
+      "points": 3,
+      "question": "Разрешено ли е да започнете завиването надясно от най-лявата пътна лента на платното за движение?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да, но само когато радиусът на завиване на автомобила е по-голям от радиуса на завоя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, винаги когато пътните ленти не са обозначени с пътна маркировка",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, във всички случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "17/1",
+      "points": 3,
+      "question": "Коя линия указва правилната траектория за движение при завиване надясно?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/69818.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "червената",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "синята",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/1",
+      "points": 3,
+      "question": "Завиването наляво може да се извършва:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "от най-лявата пътна лента по посока на движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от всяка лента, обозначена за завиване наляво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от най-лявата част на еднопосочно пътно платно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от най-удобната за водача пътна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/1",
+      "points": 3,
+      "question": "Коя линия указва правилната траектория за движение при завиване наляво?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/69851.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "синята",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "червената",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "и двете",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "21/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна пешеходеца.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/69884.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "21/2",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/69917.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да пропусна пешеходеца",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не  съм задължен да пропусна пешеходеца, защото завивам надясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не  съм задължен да пропусна пешеходеца, защото той не е достигнал средата на платното за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/1",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/270041864.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна пешеходеца",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди пешеходеца",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/2",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/69985.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да пропусна пешеходеца",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мога да премина преди пешеходеца, ако той се движи бавно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не съм задължен да пропусна пешеходеца, защото пешеходната пътека не е маркирана",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "23/1",
+      "points": 3,
+      "question": "При тази ситуация съм с предимство и не съм задължен да пропусна пешеходеца:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70018.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "24/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна пешеходеца.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70051.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "24/2",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна пешеходеца.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70084.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "27/1",
+      "points": 3,
+      "question": "При тази ситуация задължени ли сте да пропуснете червения автомобил?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70117.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "27/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70117.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "27/3",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70117.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "28/1",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70217.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "29/1",
+      "points": 3,
+      "question": "При тази ситуация с предимство е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70250.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "автомобилът, който завива надясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобилът, който завива наляво",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "30/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/67263.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "водачът на зеления автомобил е задължен да пропусне червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "водачът на червения автомобил е задължен да пропусне зеления автомобил",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "30/2",
+      "points": 3,
+      "question": "Как ще постъпите при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/84437.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пропускам червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "преминавам преди червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "31/1",
+      "points": 3,
+      "question": "При тази ситуация синият автомобил е с предимство.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70349.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "31/2",
+      "points": 3,
+      "question": "При тази ситуация съм задължен да пропусна синия автомобил.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/72020.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "32/1",
+      "points": 3,
+      "question": "При тази ситуация съм с предимство за преминаване преди червения автомобил.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70415.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "32/2",
+      "points": 3,
+      "question": "При тази ситуация съм с предимство пред червения автомобил:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70448.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "33/1",
+      "points": 3,
+      "question": "При тази ситуация червеният автомобил е с предимство.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70482.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "33/2",
+      "points": 3,
+      "question": "При тази ситуация с предимство е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70515.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "червеният автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "синият автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "33/3",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна синия автомобил.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70548.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "34/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да премина преди червения автомобил.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70581.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "34/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70614.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да премина преди автомобила и пешеходеца",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да пропусна автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна пешеходеца",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "35/1",
+      "points": 3,
+      "question": "При тази ситуация водачът на товарния автомобил:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70647.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да пропусне двата автомобила, защото излиза от гараж",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да пропусне пешеходците",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е с предимство пред синия автомобил, защото се намира от дясната му страна",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "37/1",
+      "points": 3,
+      "question": "При тази ситуация съм с предимство, защото се движа направо.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70713.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "37/2",
+      "points": 3,
+      "question": "При тази ситуация преминавам с предимство преди трамвая.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70746.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "37/3",
+      "points": 3,
+      "question": "При тази ситуация с предимство ли сте пред трамвая, който завива?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70779.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "38/1",
+      "points": 3,
+      "question": "При тази ситуация задължени ли сте да пропуснете трамвая?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70812.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да, защото е релсово ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не, защото се движа направо",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/1",
+      "points": 3,
+      "question": "При тази ситуация с предимство е водачът на:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70846.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трамвая",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "лекия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "40/1",
+      "points": 3,
+      "question": "При тази ситуация водачът на автомобила длъжен ли е да пропусне трамвая?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70879.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "41/1",
+      "points": 3,
+      "question": "При тази ситуация водачът на автомобила задължен ли е да пропусне трамвая?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70912.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "41/2",
+      "points": 3,
+      "question": "При тази ситуация водачът на лекия автомобил не е задължен да пропусне трамвая.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70945.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "42/1",
+      "points": 3,
+      "question": "При тази ситуация синият автомобил трябва да премине преди трамвая.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/70978.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "43/1",
+      "points": 3,
+      "question": "Когато е разрешено едновременното им преминаване, водачът на нерелсово ППС е длъжен да пропусне релсовото:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "винаги, независимо от местоположението  му",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "винаги, независимо от посоката му на движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само когато релсовото ППС се намира от дясната му страна",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само в случаите, когато релсовото превозно средство не завива",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "44/1",
+      "points": 3,
+      "question": "На кръстовище на равнозначни пътища водачът на нерелсово ППС:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да пропусне релсовите ППС, когато те завиват надясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не е длъжен да пропусне релсовите ППС, когато те завиват наляво",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трябва да пропусне релсовите ППС, когато те продължават направо",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "44/2",
+      "points": 3,
+      "question": "На кръстовище на равнозначни пътища водачът на нерелсово пътно превозно средство е длъжен да пропусне релсовите ППС:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "само когато релсовите ППС се намират от дясната му страна",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само когато релсовите ППС се намира от лявата му страна",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само когато релсовите ППС са в насрещното движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "винаги, независимо от местоположението  им",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "45/1",
+      "points": 3,
+      "question": "При тази ситуация с предимство е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71011.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трамваят, който завива надясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трамваят, който завива наляво",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "46/1",
+      "points": 3,
+      "question": "При завиване наляво за навлизане в друг път водачът на завиващото релсово ППС е длъжен да пропусне насрещно движещите се:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "трамваи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "тролейбуси",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "леки автомобили",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мотоциклети",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "47/1",
+      "points": 2,
+      "question": "Как се извършва завиването в обратна посока?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "чрез движение със завиване наляво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "чрез движение със завиване надясно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "48/1",
+      "points": 2,
+      "question": "Завиването в обратна посока може да започне:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "от най-лявата пътна лента по посока на движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от дясната част на платното за движение, когато е с недостатъчна широчина",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от най-удобната за водача пътна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "48/2",
+      "points": 2,
+      "question": "Завиването в обратна посока от крайната дясна лента е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено при недостатъчна широчина на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено във всички случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "49/1",
+      "points": 2,
+      "question": "Когато при недостатъчна широчина на платното за движение завиването в обратна посока започва от дясната пътна лента, водачът на завиващото ППС:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71077.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да пропусне насрещно движещите се ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да пропусне попътно движещите се от лявата му страна ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е с предимство пред насрещно движещите се ППС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "е с предимство пред попътно движещите се от лявата му страна ППС",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "49/2",
+      "points": 2,
+      "question": "При тази ситуация с предимство е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71077.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "водачът на лекия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "водачът на товарния автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "50/1",
+      "points": 2,
+      "question": "При тази ситуация с предимство е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/142934.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "водачът на товарния автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "водачът на лекия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "51/1",
+      "points": 2,
+      "question": "При тази ситуация с предимство е водачът на:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71177.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "52/1",
+      "points": 2,
+      "question": "Завиването в обратна посока на мост е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено, когато широчината на платното за движение е над 12 метра",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено, когато видимостта е над 50 метра",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено, без ограничение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "53/1",
+      "points": 2,
+      "question": "Завиването в обратна посока е забранено, когато видимостта е намалена под:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "50 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "250 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "150 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "100 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "54/1",
+      "points": 2,
+      "question": "Завиването в обратна посока е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "на жп прелез",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато видимостта е намалена под 50 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в тунел",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на участък от пътя с наклон",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "55/1",
+      "points": 2,
+      "question": "Завиването в обратна посока е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "на мост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на пешеходна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при ограничена видимост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на участък от пътя в ремонт",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "56/1",
+      "points": 2,
+      "question": "Завиването в обратна посока е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "на жп прелез",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на надлез",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на пешеходна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на път с интензивно движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "57/1",
+      "points": 2,
+      "question": "Завиването в обратна посока е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "на жп прелез",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в тунел",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато с пътен знак е ограничена скоростта на движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на 10 м преди пешеходна пътека",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "57/2",
+      "points": 2,
+      "question": "Завиването в обратна посока е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "на пешеходна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при ограничена видимост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на участък от пътя в ремонт",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на 160 м преди жп прелез",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "57/3",
+      "points": 2,
+      "question": "Завиването в обратна посока е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "в тунел",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при ограничена видимост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на участък от пътя в ремонт",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на път с интензивно движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "58/1",
+      "points": 2,
+      "question": "При тази ситуация разрешено ли е да завиете в обратна посока?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71210.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "58/2",
+      "points": 2,
+      "question": "При тази ситуация разрешено ли е да завиете в обратна посока?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71243.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "59/1",
+      "points": 2,
+      "question": "При тази ситуация разрешено ли е да завиете в обратна посока?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71276.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "60/1",
+      "points": 2,
+      "question": "При тази ситуация водачът на червения автомобил извършва ли нарушение?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71309.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "61/1",
+      "points": 2,
+      "question": "При разминаване на два автомобила задължението за осигуряване на необходимата странична дистанция е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "на двамата водачи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на водача на автомобила с по-големи габарити",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на водача на автомобила, който се движи с по-висока скорост",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на водача на автомобила с по-голяма обща маса",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "62/1",
+      "points": 2,
+      "question": "Когато, при голям надлъжен наклон, за разминаване на единично ППС със състав от ППС е необходимо движение назад, то се извършва от:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "единичното превозно средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ППС, което се изкачва по наклона",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ППС, което се спуска по наклона",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "състава от ППС",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "63/1",
+      "points": 2,
+      "question": "Когато, на път с голям надлъжен наклон, за разминаването на лек с товарен автомобил е необходимо движение назад, то се извършва от:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "лекия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "товарния автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автомобила, който се изкачва по наклона",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автомобила, който се спуска по наклона",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "64/1",
+      "points": 2,
+      "question": "Когато, при голям надлъжен наклон, за разминаване на товарен автомобил с автобус е необходимо движение назад, то се извършва от:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "товарния автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ППС, което се изкачва по наклона",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ППС, което се спуска по наклона",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автобуса",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "65/1",
+      "points": 2,
+      "question": "На път с голям надлъжен наклон, когато разминаването е невъзможно и редът за преминаване не е уреден с пътни знаци, предимство има ППС, което:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "се изкачва по наклона",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "се спуска по наклона",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "се движи по-бързо",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "се намира по-близо до стеснения участък",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "66/1",
+      "points": 2,
+      "question": "При тази ситуация задължен да пропусне насрещно движещото се превозно средство е водачът на:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71342.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "67/1",
+      "points": 2,
+      "question": "При тази ситуация червеният автомобил е с предимство за преминаване през стеснения участък от пътя.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71375.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "68/1",
+      "points": 2,
+      "question": "Как трябва да постъпите при тази ситуация, след като червеният автомобил е навлязъл в стеснения участък?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71408.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "длъжен съм да пропусна червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да продължа движението си, защото съм с предимство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трябва да подам сигнал към червения автомобил за да ми осигури предимство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "68/2",
+      "points": 2,
+      "question": "При тази ситуация водачът на синия автомобил:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/72053.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да пропусне автомобила, който вече е навлязъл в стеснения участък",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "е с предимство и трябва да продължи движението си",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "69/1",
+      "points": 2,
+      "question": "Този пътен знак сигнализира, че:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/67460.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "навлизането след него е разрешено, ако пътят е свободен",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "навлизането след него е забранено",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "навлизането след него е разрешено във всички случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "движението след знака е двупосочно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "71/1",
+      "points": 3,
+      "question": "Кое от изброените действия е задължително при маневрата изпреварване?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "подаване на сигнал за отклонение наляво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "подаване на сигнал за отклонение надясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "подаване на звуков сигнал, когато маневрата се извършва в населено място",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "включване на дългите светлини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "72/1",
+      "points": 3,
+      "question": "Изпреварването на товарен автомобил е по-рисковано от изпреварването на лек автомобил защото:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "дължината на товарните автомобили е по-голяма от тази на леките автомобили",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "видимостта напред при движение зад товарен автомобил е по-ограничена",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "спирачките на товарните автомобили не са толкова ефективни",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "товарните автомобили изкачват стръмните наклони по-бавно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "73/1",
+      "points": 3,
+      "question": "Как трябва да постъпите когато автомобилът който ви изпреварва се прибере в лентата, по която се движите, без да осигури необходимата дистанция?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да намаля скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да премина в лявата лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трябва да продължа движението си със същата скорост",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трябва да подам светлинен сигнал",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "74/1",
+      "points": 3,
+      "question": "Този пътен знак забранява изпреварването:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/67557.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "на МПС, с изключение на мотоциклети без кош и мотопеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на всички ППС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само на леки автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "75/2",
+      "points": 3,
+      "question": "Кое от изброените ППС е разрешено да изпреварвате след този пътен знак?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/67607.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "мотоциклет без кош",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотопед",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трактор",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "съчленен автобус",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "75/3",
+      "points": 3,
+      "question": "Кое от изброените ППС е разрешено да изпреварвате след този пътен знак?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/67607.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "велосипед",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "каруца",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трактор",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "товарен автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "76/2",
+      "points": 3,
+      "question": "Кое от изброените ППС е забранено да изпреварвате след този пътен знак?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/67607.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трактор",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "товарен автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотопед",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "велосипед",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "76/3",
+      "points": 3,
+      "question": "Кое от изброените ППС е забранено да изпреварвате след този пътен знак?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/67607.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "лек автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "съчленен автобус",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклет без кош",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "каруца",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "77/1",
+      "points": 3,
+      "question": "След този пътен знак забраната да изпреварват се отнася за водачите на товарни автомобили с допустима максимална маса над:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/1123828545.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "1,5 t",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "3,5 t",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "5,5 t",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "7,5 t",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "78/1",
+      "points": 3,
+      "question": "След този пътен знак на водачите на товарни автомобили с допустима максимална маса над 3,5 т е разрешено да изпреварват:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/67956.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "мотоциклети без кош",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "леки автомобили",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автобуси",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "79/1",
+      "points": 3,
+      "question": "След този пътен знак на водачите на товарни автомобили с допустима максимална маса до 3,5 т е разрешено да изпреварват:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/67607.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "мотоциклети без кош",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотопеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автобуси",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трактори",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "79/2",
+      "points": 3,
+      "question": "След този пътен знак на водачите на товарни автомобили с допустима максимална маса до 3,5 т е разрешено да изпреварват:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/67607.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "велосипеди",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "каруци",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "леки автомобили",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "товарни автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "80/1",
+      "points": 3,
+      "question": "След този пътен знак разрешено ли е на водачите на товарни автомобили да изпреварват други автомобили?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/68072.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "81/1",
+      "points": 3,
+      "question": "Разрешено ли е да продължите изпреварването при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71507.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "82/1",
+      "points": 3,
+      "question": "Разрешено ли е да продължите изпреварването при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71540.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "83/1",
+      "points": 3,
+      "question": "Разрешено ли е да изпреварите мотоциклетиста при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71573.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "84/1",
+      "points": 3,
+      "question": "Разрешено ли е да предприемете изпреварване при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71606.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "85/1",
+      "points": 3,
+      "question": "Разрешено ли е да предприемете изпреварване, когато автомобилът зад вас е подал сигнал за отклонение наляво?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/69437.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "86/1",
+      "points": 3,
+      "question": "Разрешено ли е изпреварването при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71672.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "87/1",
+      "points": 3,
+      "question": "Изпреварването е забранено, когато:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "при използване на пътна лента за насрещното движение не е възможно безпрепятственото връщане в напуснатата лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "видимостта е ограничена",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "изпреварващият автомобил е с повредени пътепоказатели",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "се извършва по двулентов двупосочен път",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "88/1",
+      "points": 3,
+      "question": "Разрешено ли е да предприемете изпреварване на колоната от МПС при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71738.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "90/1",
+      "points": 3,
+      "question": "Изпреварването на МПС, с изключение на мотопеди и мотоциклети без кош, е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "при използване на пътна лента за насрещно движение, когато изпреварващият не може да се върне безпрепятствено в напуснатата пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пред и върху сигнализирана пешеходна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в стеснен участък от пътя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на железопътен прелез с бариери",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "91/1",
+      "points": 3,
+      "question": "Изпреварването на МПС, с изключение на мотопеди и мотоциклети без кош, е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "при ограничена видимост, когато разстоянието е по-малко от необходимото за изпреварване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пред и върху сигнализирана пешеходна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на път с еднопосочно движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на мост",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "92/1",
+      "points": 3,
+      "question": "Изпреварването на МПС, с изключение на мотопеди и мотоциклети без кош, е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "на кръстовище на равнозначни пътища",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на железопътен прелез без бариери",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при използване на пътна лента за насрещно движение, когато изпреварващият не може да се върне безпрепятствено в напуснатата пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в тунел",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "92/2",
+      "points": 3,
+      "question": "Изпреварването на МПС, с изключение на мотопеди и мотоциклети без кош, е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "при намалена видимост, когато разстоянието е по-малко от необходимото за изпреварване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пред и върху сигнализирана пешеходна пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на надлез",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "при движение през нощта",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "92/3",
+      "points": 3,
+      "question": "Изпреварването на МПС, с изключение на мотопеди и мотоциклети без кош, е забранено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "на кръстовище на равнозначни пътища",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на железопътен прелез без бариери",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пред пешеходна пътека, когато изпреварваното превозно средство закрива видимостта към пешеходната пътека",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на пътища с двупосочно движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "93/1",
+      "points": 3,
+      "question": "Разрешено ли е изпреварването при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71819.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "94/1",
+      "points": 3,
+      "question": "При тази ситуация изпреварването е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71852.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено, защото видимостта е ограничена",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено, защото пътят е неравен",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено, защото пътят е с голям наклон",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "95/1",
+      "points": 3,
+      "question": "Разрешено ли е при изпреварване да използвате превключването на светлините като допълнителен сигнал?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "96/1",
+      "points": 3,
+      "question": "При тази ситуация разрешено ли е да продължите изпреварването?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71885.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "98/1",
+      "points": 3,
+      "question": "При тази ситуация, когато пешеходецът напуска платното за движение и имам видимост към пешеходната пътека, е разрешено да продължа изпреварването.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71919.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "99/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/71954.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "прекратявам изпреварването",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "продължавам изпреварването, за да премина преди пешеходците да са навлезли в лявата лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "продължавам изпреварването, като предупреждавам пешеходците със звуков сигнал",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "100/1",
+      "points": 3,
+      "question": "При изпреварване се преминава от лявата страна на изпреварваното ППС:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "101/1",
+      "points": 3,
+      "question": "При изпреварване водачът на изпреварваното ППС длъжен ли е да не увеличава скоростта?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "102/1",
+      "points": 3,
+      "question": "Водачът на изпреварваното ППС е длъжен :",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да не увеличава скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да не пречи на изпреварването",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да намали скоростта",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да премине плътно вдясно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "103/1",
+      "points": 3,
+      "question": "Ако през нощта, при започване на изпреварване, водачът на превозното средство бъде заслепен, той трябва:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да прекрати изпреварването и се върне в дясната лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да продължи изпреварването, като се приближи до изпреварваното превозно средство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да продължи изпреварването, като включи дългите светлини",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да прекрати изпреварването, като спре незабавно в лентата в която се движи",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "104/1",
+      "points": 3,
+      "question": "При изпреварване задължението за осигуряване на достатъчно странично разстояние е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "на водача на изпреварващото ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на водача на изпреварваното ППС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на двамата водачи",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "105/1",
+      "points": 3,
+      "question": "Водач, който ще предприеме изпреварване, преди да подаде сигнал е длъжен да се убеди, че:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не го изпреварва друго пътно превозно средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "движещото се след него ППС не е подало сигнал за изменение на посоката си на движение наляво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ППС, което ще изпреварва, не е подало сигнал за изменение на посоката си на движение наляво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "че водачите от насрещното движение ще спрат за да го пропуснат",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "106/1",
+      "points": 3,
+      "question": "Водач, който ще предприеме изпреварване, след като подаде сигнал е длъжен да се убеди, че:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "има видимост на достатъчно разстояние",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "има свободен път на разстояние, достатъчно за изпреварване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "няма да принуждава изпреварваното ППС да намалява скоростта или да изменя посоката на движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "че водачът на изпреварвания автомобил е започнал да намалява скоростта на движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "106/2",
+      "points": 3,
+      "question": "Водач, който ще предприеме изпреварване, след като подаде сигнал е длъжен да се убеди, че:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "има свободен път на разстояние, достатъчно за изпреварване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да заеме място в пътната лента пред изпреварваното пътно превозно средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "няма да принуждава изпреварваното ППС да намалява скоростта или да изменя посоката на движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "че водачът на изпреварвания автомобил е превключил на по-ниска предавка",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "107/1",
+      "points": 3,
+      "question": "Водач, който изпреварва, е длъжен:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да осигури достатъчно странично разстояние между своето и изпреварваното ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато навлиза в лента за насрещното движение, да не създава опасност за превозните средства, движещи се по нея",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да се убеди, че с безопасна скорост, може да извърши изпреварването за кратко време",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да се движи в непосредствена близост до изпреварваното превозно средство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "108/1",
+      "points": 3,
+      "question": "Как ще постъпите при тази ситуация, когато автомобилът зад вас е подал сигнал за отклонение вляво?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/124384.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "намалявам скоростта и пропускам автомобила зад мен",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "подавам сигнал и заобикалям повредения автомобил, преди автомобила, който се движи зад мен",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "109/1",
+      "points": 3,
+      "question": "Разрешено ли е изпреварването при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/128556.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "110/1",
+      "points": 3,
+      "question": "Разрешено ли е да предприемете изпреварване при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/124482.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "111/1",
+      "points": 3,
+      "question": "Разрешено ли е да продължите изпреварването при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/124449.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "112/1",
+      "points": 3,
+      "question": "Разрешено ли е да изпреварите при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/270042809.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "113/1",
+      "points": 3,
+      "question": "Длъжни ли сте при тази ситуация да сигнализирате с ляв пътепоказател, че започвате изпреварването?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/124581.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "114/1",
+      "points": 3,
+      "question": "Разрешено ли е да предприемете изпреварване при тази ситуация?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/124548.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "115/1",
+      "points": 3,
+      "question": "При тази ситуация водачът на синия автомобил:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/124334.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да прекрати изпреварването",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да продължи изпреварването, като премине по трамвайната линия",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "115/2",
+      "points": 3,
+      "question": "При тази ситуация разрешено ли е да преминете по трамвайните линии, за да изпреварите товарния автомобил?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/128523.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "116/1",
+      "points": 3,
+      "question": "При тази ситуация разрешено ли е да заобиколите трамвая отляво за да не пречите на слизащите и качващите се пътници?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/124301.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "117/1",
+      "points": 2,
+      "question": "Какво трябва да направи водачът на МПС когато видимостта при движение назад е ограничена?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да осигури човек, който да сигнализира за опасност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да отвори вратата и да гледа назад",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да отвори страничното стъкло за да гледа назад",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "118/1",
+      "points": 2,
+      "question": "Движението назад при ограничена видимост е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено само ако е осигурено лице, което да сигнализира при поява на опасност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено, ако има огледало за виждане назад",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "119/1",
+      "points": 2,
+      "question": "Разрешено ли е движение назад при завиване в обратна посока на кръстовище?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "119/2",
+      "points": 2,
+      "question": "Разрешено ли е движение назад при завиване в обратна посока на път извън кръстовище?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "120/1",
+      "points": 3,
+      "question": "Какъв е правилният начин на действие при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/18_video.mp4",
+      "answers": [
+        {
+          "text": "изпреварвам велосипедиста преди той да заобиколи товарния автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "изпреварвам велосипедиста, след като той премине през завоя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "изпреварвам велосипедиста веднага, след като заобиколи товарния автомобил (преди да премине през завоя)",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "121/1",
+      "points": 3,
+      "question": "При тази ситуация кое действие на водача на автомобила от насрещното движение трябва да предвидите?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/19_video.mp4",
+      "answers": [
+        {
+          "text": "да изпревари велосипедиста без да навлиза във вашата лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да изчака велосипедистът да се размине с автомобилите от насрещното движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да изпревари велосипедиста, като навлезе частично в лентата за насрещно движение",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "122/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да предвидите, че товарният автомобил:",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/20_video.mp4",
+      "answers": [
+        {
+          "text": "ще остане в дясната лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ще навлезе още повече в съседната лява лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ще спре",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "123/1",
+      "points": 3,
+      "question": "Защо трябва да спрете при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/21_video.mp4",
+      "answers": [
+        {
+          "text": "заради велосипедиста",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "заради зеленият автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "заради пешеходеца",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "124/1",
+      "points": 3,
+      "question": "Какъв е правилният начин на действие при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/22_video.mp4",
+      "answers": [
+        {
+          "text": "продължавам движението си, без да променям скоростта си",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "продължавам движението си в лентата за паркиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "продължавам движението си, като увеличавам скоростта си",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "намалявам скоростта си",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "125/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да осигурите предимство на:",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/23_video.mp4",
+      "answers": [
+        {
+          "text": "трамвая",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "белия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "велосипедиста",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "126/1",
+      "points": 3,
+      "question": "На кои участници в движението трябва да осигурите предимство преди да завиете надясно?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/24_video.mp4",
+      "answers": [
+        {
+          "text": "на велосипедиста",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на водача на черния автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на пешеходеца",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "127/1",
+      "points": 3,
+      "question": "Преди да преминете през кръстовището трябва да имате готовност да спрете заради:",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/25_video.mp4",
+      "answers": [
+        {
+          "text": "автомобила със специално предназначение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "велосипедиста",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "състава от пътни превозни средства",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "128/1",
+      "points": 3,
+      "question": "При тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/26_video.mp4",
+      "answers": [
+        {
+          "text": "намалявам скоростта си, за да може изпреварващото превозно средство да се прибере пред мен",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ускорявам, за да може изпреварващото превозно средство да премине в дясната лента зад мен",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "поддържам скоростта си, защото има достатъчно безопасно разстояние",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "129/1",
+      "points": 3,
+      "question": "Какъв е правилният начин на действие при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/27_video.mp4",
+      "answers": [
+        {
+          "text": "да остана в средата на заеманата лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да намаля скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина възможно най-вдясно",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "130/1",
+      "points": 2,
+      "question": "При тази ситуация управлявате с готовност за спиране заради:",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/28_video.mp4",
+      "answers": [
+        {
+          "text": "товарния автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклетиста",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "131/1",
+      "points": 3,
+      "question": "Какъв е правилният начин на действие при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/29_video.mp4",
+      "answers": [
+        {
+          "text": "да продължа да намалявам скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина в лявата лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да изчакам преди препятствието",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "132/1",
+      "points": 3,
+      "question": "При тази ситуация не трябва да предприема изпреварване, поради?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/30_video.mp4",
+      "answers": [
+        {
+          "text": "състоянието на пътната настилка",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ограничената видимост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "наличието на превозни средства от насрещното движение",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "133/1",
+      "points": 3,
+      "question": "Какъв е правилният начин на действие?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/31_video.mp4",
+      "answers": [
+        {
+          "text": "продължавам изпреварването",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "прекратявам изпреварването и се връщам в дясната лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "намалявам скоростта, но продължавам изпреварването",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "134/1",
+      "points": 3,
+      "question": "Какъв е правилният начин на действие при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/32_video.mp4",
+      "answers": [
+        {
+          "text": "да подам сигнал с превключване на дългите светлини",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да продължа без да променям скоростта, като се движа възможно най-вдясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да намаля скоростта своевременно",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "135/1",
+      "points": 3,
+      "question": "Какво трябва да направите при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/33_video.mp4",
+      "answers": [
+        {
+          "text": "да увелича скоростта",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да се движа възможно най-вдясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да намаля скоростта",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "136/1",
+      "points": 3,
+      "question": "Защо трябва да прекратите изпреварването?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/34_video.mp4",
+      "answers": [
+        {
+          "text": "защото тракторът е подал сигнал за завой наляво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "защото в този участък изпреварването е забранено",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "защото в лентата за насрещно движение приближава автомобил",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "137/1",
+      "points": 3,
+      "question": "Какъв е правилният начин на действие при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/35_video.mp4",
+      "answers": [
+        {
+          "text": "изпреварвам трактора, защото свободното разстояние пред него е достатъчно за изпреварване",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "изпреварвам внимателно, защото тракторът ми сигнализира за това",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не предприемам изпреварване, защото тракторът иска да премине наляво",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "138/1",
+      "points": 3,
+      "question": "Позволено ли е да предприемете изпреварване при тази ситуация сега?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/36_video.mp4",
+      "answers": [
+        {
+          "text": "не, защото видимостта е ограничена",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, защото при разминаването с велосипеда и мотоциклета мога да осигуря достатъчно странично разстояние",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не, защото в лентата за насрещно движение има превозно средство",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "139/1",
+      "points": 2,
+      "question": "Какъв е правилният начин на действие в тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/37_video.mp4",
+      "answers": [
+        {
+          "text": "да намаля скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да увелича скоростта си",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да продължа движението си, без да променям скоростта",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "140/1",
+      "points": 3,
+      "question": "Какво трябва да направите в тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/38_video.mp4",
+      "answers": [
+        {
+          "text": "продължавам движението си в заеманата лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "отклонявам се наляво",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "рязко намалявам скоростта/аварийно спиране",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "141/1",
+      "points": 3,
+      "question": "Какво трябва да направите при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/39_video.mp4",
+      "answers": [
+        {
+          "text": "трябва да намаля скоростта и да продължа движението си в заеманата лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина в лявата лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "продължавам движението си в заеманата лента, без да намалявам скоростта",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "142/1",
+      "points": 3,
+      "question": "Какво трябва да направите при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/40_video.mp4",
+      "answers": [
+        {
+          "text": "трябва да намаля скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да включа аварийните светлини",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "продължавам движението си в свободната лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "143/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да намалите скоростта си заради:",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/41_video.mp4",
+      "answers": [
+        {
+          "text": "ограничението на скоростта",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "жълтия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "синия автомобил",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "144/1",
+      "points": 3,
+      "question": "При тази ситуация не трябва да предприемате изпреварване заради:",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/30_video.mp4",
+      "answers": [
+        {
+          "text": "превозните средства от насрещното движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "завоя на пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "състоянието на пътната настилка",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "145/1",
+      "points": 3,
+      "question": "Какво е правилното действие при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/42_video.mp4",
+      "answers": [
+        {
+          "text": "прекратявам изпреварването и се връщам в дясната лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "продължавам изпреварването с непроменена скорост",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "увеличавам скоростта си и продължавам изпреварването",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "146/1",
+      "points": 3,
+      "question": "Искате да изпреварите. При тази ситуация:",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/43_video.mp4",
+      "answers": [
+        {
+          "text": "изпреварвам трите превозни средства, които се движат пред мен, наведнъж (с една маневра)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не предприемам изпреварване, преди да се убедя, че водачът на синия автомобил няма да изпреварва",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато синият автомобил започне изпреварването, изпреварвам, като се движа зад него",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "147/1",
+      "points": 3,
+      "question": "Какъв е правилният начин на действие при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_7_04.07.2023%2017_36_24_BG/assets/44_video.mp4",
+      "answers": [
+        {
+          "text": "продължавам движението си, без да променям скоростта",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "преминавам в дясната лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "намалявам скоростта си",
+          "image": null,
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4263 @@
+{
+  "title": "Тема 8: ПРЕМИНАВАНЕ ПРЕЗ КРЪСТОВИЩЕ ПЪТЕН ВЪЗЕЛ ТУНЕЛ СТЕСНЕН УЧАСТЪК ОТ ПЪТЯ ЖП ПРЕЛЕЗ",
+  "topic": "8",
+  "questions": [
+    {
+      "number": "1/1",
+      "points": 3,
+      "question": "При приближаване към кръстовище водачът трябва:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "своевременно да прецени как се определя реда за преминаване през кръстовището",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "своевременно да заеме пътна лента, която е предназначена за неговата посока на движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да има готовност за намаляване на скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да увеличи скоростта за да премине по-бързо през кръстовището",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "1/2",
+      "points": 3,
+      "question": "При приближаване към кръстовище водачът трябва:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "своевременно да заеме пътна лента, която е предназначена за неговата посока на движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да управлява с готовност за спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да подаде звуков или светлинен сигнал, когато е с предимство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да има готовност да пропусне преминаващи през платното за движение пешеходци",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "2/1",
+      "points": 3,
+      "question": "Разрешено ли е на водача на ППС да навлезе в кръстовище, ако обстановката ще го принуди да спре в кръстовището и да възпрепятства преминаването през него?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, при разрешаващ сигнал на светофар",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, но само когато се намира на пътя с предимство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/2",
+      "points": 3,
+      "question": "Разрешено ли е да навлезете в кръстовище, ако преди да преминете ще се наложи да спрете в кръстовището?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не, ако по този начин ще възпрепятствам преминаването през него",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не, ако изходът на кръстовището е зает и ще остана с превозното средство в кръстовището",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, когато се намирам на пътя с предимство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, винаги",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/3",
+      "points": 3,
+      "question": "В кой от случаите водачът не трябва да навлиза в кръстовище?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "когато обстановката ще го принуди да спре в кръстовището, при което ще възпрепятства напречното движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато по напречния път приближава автомобил със специален режим на движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато преминаването се регулира от светофар със жълта мигаща светлина",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "3/1",
+      "points": 3,
+      "question": "В кой от изброените случаи при този сигнал на светофара е забранено да навлезете в кръстовището?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/102946.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "когато ще се наложи да остана в кръстовището поради задръстване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато на платното за движение има стоп-линия",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "когато на кръстовището са поставени пътни знаци относно предимството",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "3/2",
+      "points": 3,
+      "question": "При този сигнал на светофара навлизането в кръстовището е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/102995.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено, освен когато водачът може да остане в кръстовището поради задръстване",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено без ограничения",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/1",
+      "points": 3,
+      "question": "Ще извърши ли нарушение водачът, ако при тази ситуация завие в обратна посока?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/48171.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/2",
+      "points": 3,
+      "question": "При тази ситуация разрешено ли е червеният автомобил да продължи движението си направо?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/48188.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/1",
+      "points": 3,
+      "question": "При тази ситуация разрешено ли е да завиете надясно?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/48207.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/2",
+      "points": 3,
+      "question": "При тази ситуация разрешено ли е да завиете надясно?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/48224.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "7/1",
+      "points": 3,
+      "question": "При тази ситуация разрешено ли е да завиете надясно?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/48258.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/1",
+      "points": 3,
+      "question": "Редът за преминаване на автомобила и мотоциклета през това кръстовище се определя:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/48275.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "с правилото за „предимството на дясностоящия”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в зависимост от посоката им на движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "в зависимост от категорията на превозните средства",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "9/1",
+      "points": 3,
+      "question": "Редът за преминаване на тези автомобили през кръстовището се определя:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/48294.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "от пътните знаци относно предимството",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с правилото за „предимството на дясностоящия”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "в зависимост от посоката на движение на автомобилите",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/1",
+      "points": 3,
+      "question": "При тази ситуация, при определяне на реда за преминаване през кръстовището, се прилагат следните правила:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/48311.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "ППС, които са на пътя с предимство, трябва да преминат преди ППС от другия път",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "завиващите наляво ППС от пътя с предимство пропускат насрещнодвижещите се ППС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ППС на пътя с предимство, помежду си прилагат правилото за „предимството на дясностоящия”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "11/1",
+      "points": 3,
+      "question": "При тази ситуация, при определяне на реда за преминаване през кръстовището, се прилагат следните правила:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/48329.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "ППС, на пътя с предимство, трябва да преминат преди ППС на другия път",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ППС на пътя с предимство, помежду си прилагат правилото за „предимството на дясностоящия”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "завиващите наляво ППС от пътя с предимство пропускат насрещнодвижещите се ППС",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "11/2",
+      "points": 3,
+      "question": "При тази ситуация при определяне на реда за преминаване през кръстовището се прилагат следните правила:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/66850.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "ППС на пътя с предимство, трябва да преминат преди ППС от другите пътища",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ППС на пътя с предимство, помежду си прилагат правилото за „предимството на дясностоящия”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "завиващите наляво ППС от пътя с предимство пропускат насрещнодвижещите се ППС",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "12/1",
+      "points": 3,
+      "question": "Редът за преминаване на тези автомобили през кръстовището се определя:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/48346.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "с правилото за „предимството на дясностоящия”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в зависимост от посоката на движение на автомобилите",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "12/2",
+      "points": 3,
+      "question": "Редът за преминаване на тези автомобили през кръстовището се определя:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/48363.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "с правилото за „предимството на дясностоящия”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в зависимост от посоката на движение на автомобилите",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "13/1",
+      "points": 3,
+      "question": "При тази ситуация при определяне на реда за преминаване през кръстовището се прилагат следните правила:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/103109.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "през кръстовището преминават ППС, които имат разрешаващ сигнал от светофара",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "завиващите наляво ППС на разрешаващ сигнал пропускат насрещнодвижещите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ППС на разрешаващ сигнал, помежду си прилагат правилото за „предимството на дясностоящия”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "14/1",
+      "points": 3,
+      "question": "Редът за преминаване на тези автомобили през кръстовището се определя:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/48397.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "от сигналите на регулировчика",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с правилото за „предимството на дясностоящия”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "в зависимост от посоката на движение на автомобилите",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "15/1",
+      "points": 3,
+      "question": "При несъответствие между сигналите на регулировчика, сигналите на светофара и пътните знаци относно предимството трябва да се съобразявате:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/51102.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "със сигналите на регулировчика",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с предписанията на пътните знаци",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "със сигналите на светофара",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "15/2",
+      "points": 3,
+      "question": "При тази ситуация, при преминаване през кръстовището, трябва да се съобразявате:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/51152.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "със сигналите на регулировчика",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "със сигналите на светофара",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с предписанията на пътните знаци относно предимството",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "16/1",
+      "points": 3,
+      "question": "При тази ситуация редът за преминаване на автомобилите през кръстовището се определя:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/82624.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "от сигналите на регулировчика",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от пътните знаци относно предимството",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "в зависимост от посоката на движение на автомобилите",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с „правилото на десния”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "17/1",
+      "points": 3,
+      "question": "При тази ситуация редът за преминаване на автомобилите през кръстовището се определя:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/51266.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "от сигналите на регулировчика",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от сигналите на светофара",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с „правилото на десния”",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "в зависимост от посоката на движение на автомобилите",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/1",
+      "points": 3,
+      "question": "При тази ситуация разрешено ли е да преминете през кръстовището?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/51366.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, но след като пропусна синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/2",
+      "points": 3,
+      "question": "При тази ситуация разрешено ли е да преминете през кръстовището?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/51399.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "20/1",
+      "points": 3,
+      "question": "При несъответствие между сигналите на светофара и пътните знаци относно предимството трябва да се съобразявате:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/51448.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "със светлинните сигнали",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с предписанията на пътните знаци",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "21/1",
+      "points": 3,
+      "question": "При тази ситуация при определяне на реда за преминаване през кръстовището се прилагат следните правила:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/578632772.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "през кръстовището преминават ППС, които имат разрешаващ сигнал от светофара",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ППС завиващо наляво пропуска насрещнодвижещото се",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ППС на пътя с предимство, трябва да премине преди ППС от другия път",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ППС преминаващи при разрешаващ сигнал, прилагат правилото за „предимството на дясностоящия”",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/1",
+      "points": 3,
+      "question": "При тази ситуация, при преминаване през кръстовището, трябва да се съобразявате:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/51499.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "със сигнала на светофара",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с пьтния знак забраняващ завиването надясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с пьтния знак относно предимството",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/2",
+      "points": 3,
+      "question": "При тази ситуация, при преминаване през кръстовището, трябва да се съобразявате:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/51516.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "със сигнала на светофара",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с пьтния знак за задължителна посока за движение в кръстовището",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с пьтния знак относно предимството",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "23/1",
+      "points": 3,
+      "question": "При несъответствие между предписанията на пътните знаци и маркировката на пътя водачите са длъжни да се съобразяват:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/51535.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "с предписанията на пътните знаци",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с маркировката на пътя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "24/1",
+      "points": 3,
+      "question": "Ще извърши ли нарушение водачът на автомобила, ако при тази ситуация завие наляво?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/82690.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "25/1",
+      "points": 3,
+      "question": "При тази ситуация посоката, в която на червения автомобил е разрешено да премине, се определя от:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/1123584872.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътната маркировка",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "пътния знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "светлинния сигнал",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/1",
+      "points": 3,
+      "question": "Как трябва да постъпите при тази ситуация, ако водачът на червения автомобил, който трябва да ви пропусне, не показва с действията си, че ще спре?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/51552.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да намаля скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да управлявам с готовност за спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не съм длъжен да се съобразявам с него, защото съм с предимство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/2",
+      "points": 3,
+      "question": "Как трябва да постъпите при тази ситуация, ако водачът на синия автомобил, който трябва да ви пропусне, не показва с действията си, че ще спре?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/52820.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да намаля скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да се движа с готовност за спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не съм длъжен да се съобразявам с него, защото се движа направо",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/3",
+      "points": 3,
+      "question": "Как трябва да постъпите при тази ситуация, ако водачът на червения автомобил, който трябва да ви пропусне, не показва с действията си, че ще спре?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/53360.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да намаля скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да се движа с готовност за спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не съм длъжен да се съобразявам с него, защото съм с предимство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/4",
+      "points": 3,
+      "question": "Как трябва да постъпите при тази ситуация, ако водачът на синия автомобил, който трябва да ви пропусне, не показва с действията си, че ще спре?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/53047.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да намаля скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да управлявам с готовност за спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не съм длъжен да се съобразявам с него, защото съм с предимство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/5",
+      "points": 3,
+      "question": "Как трябва да постъпите при тази ситуация, ако водачът на червения автомобил, който трябва да ви пропусне, не показва с действията си, че ще спре?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/53542.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да намаля скоростта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да управлявам с готовност за спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ускорявам, защото съм с предимство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не съм длъжен да се съобразявам с него, защото съм с предимство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "27/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/53658.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "спирам, за да изчакам разрешаващ сигнал от регулировчика",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "спирам, за да пропусна червения автомобил и преминавам след него",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "преминавам преди червения автомобил, защото съм отдясно и се движа по път с предимство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "27/2",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/53713.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "спирам, за да изчакам разрешаващ сигнал от регулировчика",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пропускам синия автомобил и преминавам след него",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "преминавам преди синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "28/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/53752.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "спирам, за да изчакам разрешаващ сигнал от регулировчика",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "спирам за да пропусна червения автомобил и преминавам след него",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "преминавам преди червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "29/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/54367.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да премина преди синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "спирам, за да пропусна синия автомобил и преминавам след него",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "спирам, за да изчакам разрешаващ сигнал от регулировчика",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "30/1",
+      "points": 3,
+      "question": "При тази ситуация разрешено ли е да завиете надясно?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/103209.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "31/1",
+      "points": 3,
+      "question": "При тази ситуация трябва задължително да завия наляво.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/54487.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "32/1",
+      "points": 3,
+      "question": "Преминавайки през кръстовището при този сигнал на регулировчика няма да извърша нарушение, при условие, че:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/54571.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "преди подаването на този сигнал е било разрешено преминаването ми",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в момента на подаването на сигнала съм толкова близо, че не мога да спра безопасно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "подам звуков или светлинен сигнал за това, че ще премина през кръстовището",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "33/1",
+      "points": 3,
+      "question": "Преминавайки през кръстовището при този сигнал на регулировчика няма да извърша нарушение, при условие, че:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/54674.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "преди подаването на този сигнал е било разрешено преминаването ми",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "в момента на подаването на сигнала съм толкова близо, че не мога да спра безопасно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "подам звуков или светлинен сигнал за това, че ще премина през кръстовището",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "34/1",
+      "points": 3,
+      "question": "След подаването на този сигнал от светофара:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/103424.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "навлизането в кръстовището е забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да се подготвя за потегляне",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да завия надясно, но с повишено внимание",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "навлизането в кръстовището е разрешено",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "35/1",
+      "points": 3,
+      "question": "При този немигащ сигнал на светофара:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/103275.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "е забранено да премина през кръстовището",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мога да премина, но с повишено внимание",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "преминаването е разрешено само за пешеходци",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "36/1",
+      "points": 3,
+      "question": "При този немигащ сигнал на светофара навлизането в кръстовището е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/103326.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено освен в случаите, когато не можем да спрем, без да създадем опасност за движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено, без ограничения",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "забранено във всички случаи",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/1",
+      "points": 3,
+      "question": "След кой от тези знаци, при преминаване през кръстовището, превозното средство от другия път трябва да ви пропусне?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/55245.png",
+          "correct": true
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/55246.png",
+          "correct": true
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/55247.png",
+          "correct": false
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/55248.png",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/2",
+      "points": 3,
+      "question": "След кой от тези знаци, при преминаване през кръстовището, превозното средство от другия път трябва да ви пропусне?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/55265.png",
+          "correct": true
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/55266.png",
+          "correct": true
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/334693.png",
+          "correct": false
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/55247.png",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/3",
+      "points": 3,
+      "question": "След кой от тези знаци, при преминаване през кръстовището, трябва да пропуснем ППС, идващи по пътя отдясно?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/55267.png",
+          "correct": true
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/55265.png",
+          "correct": false
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/55266.png",
+          "correct": false
+        },
+        {
+          "text": "",
+          "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/55247.png",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "40/1",
+      "points": 3,
+      "question": "Този знак изисква от водачите да спрат:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/55422.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "винаги, независимо дали по пресичания път се движи превозно средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само ако по пресичания път се движи превозно средство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ако те преценят, че е необходимо",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "40/2",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/56379.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да спра, преди да премина през кръстовището",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мога да премина, без да спирам, но трябва да пропусна ППС от другия път",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мога да премина без да спирам, ако няма други ППС",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "41/1",
+      "points": 3,
+      "question": "При тази ситуация мога да премина без да спирам, при условие, че пропусна синия автомобил.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/56446.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "42/1",
+      "points": 3,
+      "question": "При тази ситуация трябва ли да спрете, преди да преминете през кръстовището?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/56497.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да, при наличие на този пътен знак съм задължен да спра",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не, защото червеният автомобил завива надясно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "43/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/56596.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "е разрешено да премина, без да спирам, но трябва да пропусна ППС от другия път",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "задължен съм да спра, преди да премина през кръстовището",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мога да премина без да спирам, защото пътят, по който се движа, е с предимство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "44/1",
+      "points": 3,
+      "question": "При този пътен знак:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/56647.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "е разрешено да премина, без да спирам, защото пътят, по който се движа, е с предимство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "задължен съм да спра, преди да премина през кръстовището",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мога да премина, без да спирам, но трябва да пропусна ППС от другия път",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "45/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/56768.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "е разрешено да премина, без да спирам",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пътят, по който се движа, е с предимство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ППС от другия път трябва да ме пропуснат",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "задължен съм да спра, преди да премина през кръстовището",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "46/1",
+      "points": 3,
+      "question": "При тази ситуация преминавам преди синия автомобил защото се движа направо.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/56819.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "46/2",
+      "points": 3,
+      "question": "При тази ситуация съм с предимство, защото се движа направо.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/56891.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "47/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна товарния автомобил, защото се движи направо.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/56964.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "48/1",
+      "points": 3,
+      "question": "При тази ситуация с предимство е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/57101.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "лекият автомобил, защото се движи по пътя с предимство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклетистът, защото се намира от дясната страна на лекия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мотоциклетистът, защото се движи направо",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "49/1",
+      "points": 3,
+      "question": "При тази ситуация автомобилът, който се движи направо, е с предимство пред автомобила, който завива надясно.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/62980.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "50/1",
+      "points": 3,
+      "question": "При тази ситуация задължени ли сте да пропуснете товарния автомобил?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/64917864.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да, независимо от посоката, в която ще продължи да се движи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "зависи от посоката, в която ще продължи да се движи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "51/1",
+      "points": 3,
+      "question": "При тази ситуация задължени ли сте да пропуснете товарния автомобил?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/64917897.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да, защото се намира на пътя с предимство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, защото се намира отдясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не, защото се движа направо",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "52/1",
+      "points": 3,
+      "question": "При тази ситуация червеният автомобил е с предимство.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/64917931.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "53/1",
+      "points": 3,
+      "question": "При тази ситуация преминавам преди товарния автомобил, защото се движа направо.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/63096.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "54/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да премина преди червения автомобил защото:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/64639.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "съм на пътя с предимство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "се движа направо",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "червеният автомобил завива наляво",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "55/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/64917965.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да премина преди лекия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да пропусна лекия автомобил, който се движи направо",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "56/1",
+      "points": 3,
+      "question": "При тази ситуация червеният автомобил, който завива надясно, е с предимство.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/63115.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "57/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна червения автомобил защото:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/64738.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "се намира на пътя с предимство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "се движи направо",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "завивам наляво",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "58/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна червения автомобил.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/63275.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "59/1",
+      "points": 3,
+      "question": "При тази ситуация преминавам преди синия автомобил защото се движа направо.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/64917998.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "60/1",
+      "points": 3,
+      "question": "При тази ситуация съм с предимство.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/63169.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "61/1",
+      "points": 3,
+      "question": "При тази ситуация съм с предимство.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/63188.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "62/1",
+      "points": 3,
+      "question": "При тази ситуация с предимство е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/64819.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "червеният автомобил, защото приближава кръстовището от дясната страна на зеления автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "зеленият автомобил, защото се движи направо",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "червеният автомобил, защото се намира на пътя с предимство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "63/1",
+      "points": 3,
+      "question": "При тази ситуация съм с предимство.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/63240.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "64/1",
+      "points": 3,
+      "question": "При тази ситуация кой от автомобилите трябва да пропуснете?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/57175.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "65/1",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/57242.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да пропусна синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "66/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/57314.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "само червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само синия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "и двата автомобила",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "66/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/57381.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна синия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "67/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна само червения автомобил.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/57449.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "67/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/57534.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна мотоциклетиста",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди мотоциклетиста",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да премина преди автомобила",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "68/1",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/57673.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да пропусна синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "69/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/57775.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "мотоциклетиста",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "товарния автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "лекия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "70/1",
+      "points": 3,
+      "question": "Задължени ли сте при тази ситуация да пропуснете синия автомобил?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/57946.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "70/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/58116.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди синия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "71/1",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/58268.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да премина преди синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "72/1",
+      "points": 3,
+      "question": "При тази ситуация жълтият автомобил трябва да премине преди синия и червения автомобил защото:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/65468.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "се намира на пътя с предимство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "се намира от дясната страна на синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "завива надясно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не напуска пътят с предимство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "73/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/66300.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "само синия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "и двата автомобила",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "73/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/65568.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди синия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "74/1",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/66249.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна жълтия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "74/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/66249.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна червения автомобил, защото се намира на пътя с предимство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна жълтия автомобил, защото се намира на пътя с предимство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди синия автомобил, защото той завива наляво",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "75/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/65840.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "жълтия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "76/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да премина след:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/82756.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "синия автомобил",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "76/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/65617.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди синия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "77/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да премина преди:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/64918031.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "жълтия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "78/1",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/65693.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да премина преди синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да премина преди жълтия автомобил",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "79/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/66833.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пропускам синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "преминавам преди синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "80/1",
+      "points": 3,
+      "question": "При тази ситуация пропускам червения автомобил, защото:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/66883.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "се намира от дясната ми страна",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "се движи направо",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "завивам наляво",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "81/1",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/66950.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пропускам червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "преминавам преди червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "82/1",
+      "points": 3,
+      "question": "При тази ситуация червеният автомобил е с предимство.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/66983.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "83/1",
+      "points": 3,
+      "question": "При тази ситуация с предимство е водачът на:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/67148.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклета",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "83/2",
+      "points": 3,
+      "question": "При тази ситуация:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/67115.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "лекият автомобил е с предимство, защото е отдясно на мотоциклетиста",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклетистът е с предимство, защото се движи направо",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мотоциклетистът е с предимство, защото е двуколесно МПС",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "84/1",
+      "points": 3,
+      "question": "При тази ситуация задължени ли сте да пропуснете синия автомобил?",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/67198.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "84/2",
+      "points": 3,
+      "question": "При тази ситуация съм с предимство защото се движа направо.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/67328.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "85/1",
+      "points": 3,
+      "question": "При тази ситуация с предимство е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/67378.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "синият автомобил, защото се намира отдясно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "червеният автомобил, защото се движи направо",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "синият автомобил, защото завива надясно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "86/1",
+      "points": 3,
+      "question": "При тази ситуация синият автомобил, е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/67411.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "без предимство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с предимство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "87/1",
+      "points": 3,
+      "question": "При тази ситуация пропускам червения автомобил защото:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/67574.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "се намира от дясната ми страна",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пътят, по който се движа, няма продължение направо",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "се движи по пътя, който продължава направо",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "защото завива наляво",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "88/1",
+      "points": 3,
+      "question": "При тази ситуация червеният автомобил е с предимство.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/67674.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "89/1",
+      "points": 3,
+      "question": "При тази ситуация преминавам едновременно с червения автомобил и не съм задължен да пропусна синия автомобил.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/67757.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "90/1",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/67906.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна лекия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна товарния автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди лекия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да премина преди товарния автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "91/1",
+      "points": 3,
+      "question": "При тази ситуация преминавам с предимство, защото се движа направо.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68039.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "92/1",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68169.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна мотоциклетиста",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди мотоциклетиста",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "93/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да премина след:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68203.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "93/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68203.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да премина преди синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "94/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна червения автомобил.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68269.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "95/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68303.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да премина преди синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна синия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "96/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68353.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди синия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "97/1",
+      "points": 3,
+      "question": "При тази ситуация първи трябва да премине:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68370.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "червеният автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "зеленият автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "синият автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "98/1",
+      "points": 3,
+      "question": "При тази ситуация водачът на зеления автомобил трябва да пропусне:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68387.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "двата автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само синия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "98/2",
+      "points": 3,
+      "question": "При тази ситуация водачът на зеления автомобил трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68404.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусне червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусне синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премине преди синия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да премине преди червения автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "99/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68421.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "99/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68438.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да пропусна синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "100/1",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68473.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да премина преди двата автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна само червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да пропусна само синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "100/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68490.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да премина преди червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да пропусна синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "101/1",
+      "points": 3,
+      "question": "При тази ситуация червеният автомобил е с предимство, защото се движи направо.",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68524.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "102/1",
+      "points": 3,
+      "question": "При тази ситуация водачът на зеления автомобил трябва да пропусне:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68541.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "само синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "двата автомобила",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "102/2",
+      "points": 3,
+      "question": "При тази ситуация водачът на зеления автомобил трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/68558.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусне синия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премине преди червения автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусне червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да премине преди синия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "103/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/61874.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "само  трамвая",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само  лекия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "и двете превозни средства",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "103/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/61451.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна трамвая",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди лекия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна лекия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да премина преди трамвая",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "104/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/61976.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "само  трамвая",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само автомобила",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "двете превозни средства",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "104/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/61585.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна трамвая",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди лекия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна лекия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да премина преди трамвая",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "105/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/62077.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "двете превозни средства",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само  трамвая",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само автомобила",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "105/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/61654.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна лекия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да пропусна трамвая",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди лекия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да премина преди трамвая",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "106/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да пропусна:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/62113.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "само  трамвая",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само автомобила",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "двете превозни средства",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "106/2",
+      "points": 3,
+      "question": "При тази ситуация трябва:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/61772.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да пропусна трамвая",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди лекия автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да премина преди трамвая",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да пропусна лекия автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "107/1",
+      "points": 3,
+      "question": "При тази ситуация с предимство е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/62132.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "червеният автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "жълтият автомобил",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "108/1",
+      "points": 3,
+      "question": "При тази ситуация с предимство е:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/62187.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "червеният автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "жълтият автомобил",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "109/1",
+      "points": 2,
+      "question": "Задължен ли е водачът да изключи двигателя при принудително спиране в тунел?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да, когато началото на тунела е обозначено с пътен знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, когато спирането не е кратковременно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, независимо от причината за спирането и продължителността на спирането",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "110/1",
+      "points": 2,
+      "question": "Задължен ли е водачът да изключи двигателя при принудително спиране в тунел, когато началото на тунела е обозначено с пътен знак?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да, когато това спиране не е кратковременно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, независимо от продължителността на спирането",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "111/1",
+      "points": 2,
+      "question": "При принудително спиране в тунел водачът е задължен да изключи двигателя, когато:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "началото на тунела е обозначено с пътен знак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "спирането не е кратковременно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "тунелът е осветен",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "движението в тунела е еднопосочно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "112/1",
+      "points": 2,
+      "question": "Извършването на коя от изброените маневри е забранено в тунел?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "движение назад",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "завиване в обратна посока",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "заобикаляне",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "изпреварване",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "113/1",
+      "points": 2,
+      "question": "В тунел, завиването в обратна посока е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено само на път с три и повече пътни ленти",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено, ако няма насрещно движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено, ако движението в тунела е двупосочно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "114/1",
+      "points": 2,
+      "question": "При навлизане в тунел, на който началото е обозначено с пътен знак, водачът задължен ли е да включи късите светлини на автомобила?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "115/1",
+      "points": 2,
+      "question": "Този знак:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/66215.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "сигнализира авариен изход в тунел",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "обозначава вход на пешеходен подлез",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва място за излизане на пешеходците от автомагистрала",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "116/1",
+      "points": 2,
+      "question": "Този знак:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/66232.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "указва посока за движение към авариен изход в тунел",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "указва задължителна посока за движение по пешеходна алея",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "обозначава направление към пешеходен подлез",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "указва място за излизане на пешеходците от автомагистрала",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "117/1",
+      "points": 2,
+      "question": "В тунел този знак сигнализира:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/84141.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "уширение на пътното платно с аварийна станция",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "допълнителна пътна лента за принудително спиране",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "място за паркиране",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "118/1",
+      "points": 2,
+      "question": "В тунел този знак с допълнителна табела сигнализира:",
+      "image": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/84174.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "място за принудително спиране",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "място за паркиране с телефон и пожарогасител",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "119/1",
+      "points": 2,
+      "question": "При движение в тунел с дължина над 500 м, дистанцията между леките автомобили, трябва да е равна на разстоянието, изминавано за две секунди с разрешената скорост на движение.",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "120/1",
+      "points": 2,
+      "question": "При спиране в тунел с дължина над 500 м,  дистанцията между автомобилите трябва да е не по-малка от:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "5 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "4 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "3 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "2 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "121/1",
+      "points": 2,
+      "question": "За кои водачи са задължителни сигналите за спиране, подавани от застаналия на прелеза железопътен служител?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "за водачите от двете страни на жп прелеза",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само за водачите, които се приближават от тази страна на прелеза, от която се намира жп служителя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигналите на жп служителя не са задължителни за водачите на МПС",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "122/1",
+      "points": 2,
+      "question": "В случай на принудително спиране на превозното средство върху релсите на жп прелез, водачът е длъжен:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да изведе пътниците извън превозното средство на безопасно разстояние",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да вземе мерки за извеждането на превозното средство извън обсега на релсовия път",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да вземе мерки за своевременното предупреждаване на машинистите от двете посоки на релсовия път",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да остане в автомобила и да уведоми органите за контрол",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "123/1",
+      "points": 2,
+      "question": "Когато мястото за спиране преди жп прелеза се определя по отношение на релсите, разстоянието от първата релса трябва да бъде:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не по-малко от 2 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не повече от 1 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не повече от 5 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "по преценка на водача",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "124/1",
+      "points": 2,
+      "question": "Когато мястото за спиране преди жп прелеза се определя по отношение на релсите, разстоянието от първата релса трябва да бъде:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не по-малко от 2 метра",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не повече от 2 метра",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "възможно най-малкото",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "по преценка на водача",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "125/1",
+      "points": 2,
+      "question": "Задължително ли е спирането пред жп прелез, когато той е без бариери?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да, във всички случаи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, но само когато към прелеза приближава влак",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "127/1",
+      "points": 2,
+      "question": "Как ще сигнализирате през деня, за да спрете влака, ако автомобилът, който управлявате, поради повреда остане върху релсите?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "с кръгово движение на ръката, в която се държи лесно забелязващ се предмет",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с насочена встрани ръка",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с вдигната ръка, в която може да се държи привличащ вниманието предмет",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "със стоп-палка",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "128/1",
+      "points": 2,
+      "question": "Как ще сигнализирате през нощта, за да спрете влака, ако автомобилът, който управлявате, поради повреда остане върху релсите?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "с кръгово движение на ръката, в която се държи запалена факла или фенер",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "със запален до релсите огън",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с вдигната ръка, в която се държи привличащ вниманието предмет",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "със светлоотразителна стоп-палка",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "129/1",
+      "points": 2,
+      "question": "На водача е забранено да навлиза на железопътния прелез, когато:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "от другата страна на прелеза няма достатъчно място за продължаване на движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на прелеза трябва да се размине с друго ППС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на прелеза няма съоръжения за подаване на звуков и светлинен сигнал",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "130/1",
+      "points": 2,
+      "question": "На водача е забранено да навлиза на железопътния прелез:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "преди да се е убедил, че към прелеза не се приближава влак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато е включена звуковата сигнализация",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато светофарната уредба подава сигнал от бавно мигащата светлина с луннобял цвят",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "когато от другата страна на прелеза няма достатъчно място за продължаване на движението",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "131/1",
+      "points": 2,
+      "question": "На водача е забранено да навлиза на железопътния прелез:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "когато бариерите са спуснати и започват да се вдигат",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато е включена звуковата сигнализация",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при мигаща червена светлина на светофара",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато светофарната уредба подава сигнал от бавно мигащата светлина с луннобял цвят",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "132/1",
+      "points": 2,
+      "question": "На водача е забранено да навлиза на железопътния прелез когато:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "бариерите се спускат",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "бариерите са спуснати",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на прелеза трябва да се размине с друго ППС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на прелеза няма съоръжения за подаване на звуков и светлинен сигнал",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "132/2",
+      "points": 2,
+      "question": "На водача е забранено да навлиза на железопътния прелез:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "преди да се е убедил, че към прелеза не се приближава влак",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато от другата страна на прелеза няма достатъчно място за продължаване на движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато на прелеза трябва да се размине с друго ППС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "когато на прелеза няма съоръжения за подаване на звуков и светлинен сигнал",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "133/1",
+      "points": 2,
+      "question": "Задължително ли е спирането на ППС пред жп прелеза, ако бариерите са вдигнати, но светофарът подава мигаща червена светлина?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да, във всички случаи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, но само когато към прелеза приближава влак",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не е задължително",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "134/1",
+      "points": 2,
+      "question": "Задължително ли е спирането на ППС пред жп прелеза, когато е включена само звуковата сигнализация?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "135/1",
+      "points": 2,
+      "question": "Когато, на жп прелез без бариери, след преминаването на влака червените светлини на светофара продължават да светят, водачът:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не трябва да навлиза с автомобила на жп прелеза",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да премине внимателно през жп прелеза",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трябва да слезе от автомобила и да провери какво се случва",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "може да премине, като включи аварийните светлини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "136/1",
+      "points": 2,
+      "question": "Когато при преминаване през жп прелез се включат звуковия сигнал и червените светлини на светофара, водачът трябва:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да продължи движението си и да освободи прелеза",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да спре незабавно и да включи аварийните светлини",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да завие в обратна посока за да освободи прелеза по-бързо",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "137/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да:",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/45_video.mp4",
+      "answers": [
+        {
+          "text": "осигурите предимство на зеления автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "осигурите предимство на червения автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "изчакате преминаването на велосипедиста",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "138/1",
+      "points": 3,
+      "question": "При тази ситуация трябва да намалите скоростта, с готовност за спиране заради:",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/46_video.mp4",
+      "answers": [
+        {
+          "text": "мотоциклета",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "синия автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "велосипедиста",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "139/1",
+      "points": 3,
+      "question": "Какво трябва да направите при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/47_video.mp4",
+      "answers": [
+        {
+          "text": "да намаля скоростта и при необходимост да спра",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да осигуря предимство на автомобила, който се движи  в кръстовището с кръгово движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да включа десен пътепоказател",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "140/1",
+      "points": 3,
+      "question": "Какво трябва да направите при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/48_video.mp4",
+      "answers": [
+        {
+          "text": "да спра в разделителната ивица между платната на релсовия път, където е спрял другият автомобил",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да спра, преди да завия наляво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да завия наляво, за да не възпрепятствам движението на автомобилите зад мен",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "141/1",
+      "points": 3,
+      "question": "Искате да продължите движението си направо. Как трябва да постъпите при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/49_video.mp4",
+      "answers": [
+        {
+          "text": "спирам непосредствено зад жълтото превозно средство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "спирам пред кръстовището",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "спирам между жълтото и синьото превозно средство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "142/1",
+      "points": 2,
+      "question": "Какъв е правилният начин на действие при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/50_video.mp4",
+      "answers": [
+        {
+          "text": "изчаквам на коловозите",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "внимателно пресичам релсите",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "изчаквам пред прелеза",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "143/1",
+      "points": 2,
+      "question": "Какъв е правилният начин на действие при тази ситуация?\nСпирам, изключвам двигателя и:",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/51_video.mp4",
+      "answers": [
+        {
+          "text": "напускам тунела през най-близкия авариен изход",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "изчаквам в превозното средство на мястото на инцидента, докато пътят се освободи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "спирам автомобила извън лентата за принудително спиране",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "144/1",
+      "points": 3,
+      "question": "На кое превозно средство трябва да осигурите предимство, преди да завиете надясно?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/52_video.mp4",
+      "answers": [
+        {
+          "text": "на трактора",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "на мотоциклета",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "на превозните средства, идващи отляво",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "145/1",
+      "points": 3,
+      "question": "Искате да продължите по пътя с предимство. Какво трябва да очаквате при тази ситуация?",
+      "image": null,
+      "video": "https://rta.government.bg/services/exam-themes/BG/Category_1_Topic_8_04.07.2023%2017_47_41_BG/assets/53_video.mp4",
+      "answers": [
+        {
+          "text": "че децата ще слязат на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "че микробусът ще продължи движението си по пътя с предимство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "че водачът на червения автомобил няма да ме види навреме",
+          "image": null,
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

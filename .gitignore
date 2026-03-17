@@ -1,0 +1,15 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local generated/source artifacts
+_topic_source.pdf
+
+# macOS
+.DS_Store
+
+# Node (if ever used)
+node_modules/

@@ -1,0 +1,1230 @@
+{
+  "title": "Тема 16: ЗАДЪЛЖЕНИЯ НА ВОДАЧА",
+  "topic": "16",
+  "questions": [
+    {
+      "number": "1/1",
+      "points": 1,
+      "question": "При спиране за проверка от контролен орган, ако няма други указания, водачът трябва:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да спре плавно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да спре в най-дясната част на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да спре незабавно пред контролния орган",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да спре в средата на заеманата лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/1",
+      "points": 1,
+      "question": "Разрешено ли е използването на мобилен телефон по време на управление на превозното средство?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не, освен при наличие на устройство, позволяващо използването на телефона без участието на ръцете",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, без ограничение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не, забранено е във всички случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, извън населените места",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "3/1",
+      "points": 1,
+      "question": "Ако няма устройство, позволяващо използването на мобилен телефон без участие на ръцете му, за да отговори на повикване по телефона водачът:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да намери безопасно място, където да спре",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да държи кормилното колело с една ръка и да разговаря",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "достатъчно е да намали скоростта, след което да използва телефона",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трябва незабавно да спре",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/1",
+      "points": 1,
+      "question": "В кой от случаите е разрешено водачът да държи мобилния телефон с ръка докато разговаря?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "когато е спрял автомобила на безопасно място",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато трябва да се свърже с телефонния номер за спешни и аварийни обаждания",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "когато движението по пътя не е интензивно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "когато се движи с ниска скорост",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/1",
+      "points": 1,
+      "question": "При коя от изброените неизправности е разрешено да се придвижите до място за нейното отстраняване?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "неизправен е скоростомерът",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не светят пътепоказателите през деня",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "нарушена е херметичността на охладителната уредба",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "липсва или е повреден елемент за закрепване на джантата към главината на колелото",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "16/1",
+      "points": 1,
+      "question": "Разрешено ли е движението на състав от ППС, когато ремаркето е с неизправна спирачна уредба?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "20/1",
+      "points": 1,
+      "question": "При движение по пътищата, отворени за обществено ползване, водачът:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не трябвада изхвърля и да оставя предмети на пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не е задължен да отстранява предмети, паднали от превозното средство",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трябва да спазва действащите норми за вредни емисии на отработени газове от МПС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с поведението си не трябва да създава опасности и пречки за движението",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "22/1",
+      "points": 1,
+      "question": "Разрешено ли е да превозвате пътници в туристическо ремарке?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "23/1",
+      "points": 1,
+      "question": "Разрешено ли е да превозвате пътници в товарно ремарке?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "24/1",
+      "points": 1,
+      "question": "Допуска ли се на задната седалка в лек автомобил да се превозват повече от определения брой пътници?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не се допуска",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "допуска се превозването на едно дете до 7 години",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "допуска се превозването на едно дете до 14 години",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "25/1",
+      "points": 1,
+      "question": "Какви са задълженията на водача, ако по време на движение товарът, който превозва, падне на пътя?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да вземе необходимите мерки за сигнализиране на товара и превозното средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да вземе мерки за отстраняване на товара от пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "водачът няма задължения във връзка с товара, който превозва",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "длъжен е само да уведоми пътните органи",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/1",
+      "points": 1,
+      "question": "При превоз на товари допуска ли се масата на ППС да надвишава допустимата максимална маса, отразена в свидетелството за регистрация?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, при превоз в населено място",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, при превоз на разстояние до 10 km",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, ако това превишение е до 25%",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "27/1",
+      "points": 1,
+      "question": "По кой от изброените начини може да се обозначи товар, който излиза отпред на най-издадената част на превозното средство с повече от 1 м?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "с червен флаг при движение през деня",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с бял светлоотразител при движение през нощта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с бяла светлина при движение през нощта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с червена светлина при движение през деня",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "28/1",
+      "points": 1,
+      "question": "При движение през нощта по кой от изброените начини може да се обозначи товар, който излиза с повече от 1 м отпред на най-издадената част на превозното средство?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "с бял светлоотразител",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с бяла светлина",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с червен флаг",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с червена светлина",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "29/1",
+      "points": 1,
+      "question": "По кой от изброените начини може да се обозначи товар, който излиза отзад на най-издадената част на превозното средство с повече от 1 м?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "с червен флаг през деня",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с червен светлоотразител през нощта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с червена светлина през нощта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с бяла светлина през деня",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "30/1",
+      "points": 1,
+      "question": "При движение през нощта по кой от изброените начини може да се обозначи товар, който излиза с повече от 1 м отзад на най-издадената част на превозното средство?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "с червен светлоотразител",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с червена светлина",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с червен флаг",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с бяла светлина",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "31/1",
+      "points": 1,
+      "question": "При движение през деня, товарът, който излиза с повече от 1 м отпред или отдзад на най-издадената част на превозното средство, се обозначава:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "с червен флаг",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с червена светлина",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с бяла светлина",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с червен светлоотразител",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "33/1",
+      "points": 1,
+      "question": "Товарът не се обозначава, ако излиза отпред на най-издадената част на ППС на разстояние:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "до 1 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "до 1,5 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "до 2 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "до 3 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "34/1",
+      "points": 1,
+      "question": "Товарът не се обозначава, ако излиза отстрани на най-издадената част на ППС на разстояние:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "до 0,2 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "до 0,5 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "до 1,0 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "до 1,5 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "35/1",
+      "points": 1,
+      "question": "Товарът не се обозначава, ако излиза отзад на най-издадената част на ППС на разстояние:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "до 1 м",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "до 1,5 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "до 2 м",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "до 3 м",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "36/1",
+      "points": 1,
+      "question": "Задължение на водача е превозваният товар:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да не закрива огледалата за виждане назад",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да не закрива светлинните и сигналните устройства на автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да е укрепен",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да е застрахован",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "37/1",
+      "points": 1,
+      "question": "Задължение на водача е превозваният товар:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да е покрит, когато отразява светлината и може да заслепи други участници в движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да е укрепен",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да не закрива светлинните устройства на автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да е опакован съгласно изискванията на производителя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "38/1",
+      "points": 1,
+      "question": "Задължение на водача е превозваният товар да бъде:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "покрит, когато отразява светлината и може да заслепи други участници в движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "укрепен",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "застрахован",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "опакован съгласно изискванията на производителя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/1",
+      "points": 1,
+      "question": "На кое от посочените изисквания трябва да отговаря превозваният товар?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да не закрива огледалата за виждане назад",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да не закрива светлинните устройства на автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да не закрива сигналните устройства на автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да е опакован и да има етикети",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "40/1",
+      "points": 1,
+      "question": "Задължително изискване е превозваният товар да не закрива:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "сигналните устройства на автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "огледалата за виждане назад",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "осветлението вътре в автомобила",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "приспособленията, с които е осигурен срещу падане",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "41/1",
+      "points": 1,
+      "question": "В кой от посочените случаи безопасността на движението изисква превозваният товар да бъде задължително покрит?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "когато товарът отразява светлината и може да заслепи други участници в движението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато товарът може да бъде разпилян",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "когато вали дъжд или сняг",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "когато товарът не е укрепен",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "42/1",
+      "points": 1,
+      "question": "Кой от изброените документи е задължен да носи водачът, когато управлява МПС?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "свидетелство за управление валидно за категорията на МПС, което управлява",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "свидетелство за регистрация на МПС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "документ за сключена застраховка „Гражданска отговорност”",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "документ за платен данък МПС",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "42/2",
+      "points": 1,
+      "question": "Кой от изброените документи е задължен да носи водачът, когато управлява МПС?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "знак за първоначален технически преглед или удостоверение за периодичен преглед за техническа изправност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "свидетелство за регистрация на МПС",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "документ за сключена застраховка „Гражданска отговорност” на автомобилиста",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "документ за платен данък МПС",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "43/1",
+      "points": 1,
+      "question": "Кога водачът е задължен да предостави за проверка документите си за управление на МПС?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "във всички случаи, когато представител на контролните органи поиска това",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само когато е допуснал нарушение на правилата за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само при участие в пътнотранспортно произшествие",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "44/1",
+      "points": 1,
+      "question": "Длъжен ли е водачът на МПС да носи документ за сключена застраховка “Гражданска отговорност”?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "45/1",
+      "points": 1,
+      "question": "При управление на състав от ППС водачът трябва ли да носи свидетелство за регистрация на тегленото ремарке?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "46/1",
+      "points": 1,
+      "question": "За да участва в движението, МПС задължително трябва да бъде:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "регистрирано",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "със сключена застраховка \"Каско\"",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "оборудвано с инструменти за ремонт",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "47/1",
+      "points": 1,
+      "question": "Движещите се по пътя три- и четириколесни моторни превозни средства трябва да бъдат оборудвани:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "със светлоотразителна жилетка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с обезопасителен триъгълник",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с въже за теглене",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с пожарогасител",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "47/2",
+      "points": 1,
+      "question": "Движещите се по пътя три- и четириколесни моторни превозни средства трябва да бъдат оборудвани:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "с аптечка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "със светлоотразителна жилетка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с обезопасителен триъгълник",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с вериги за движение през зимата",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "47/3",
+      "points": 1,
+      "question": "Движещите се по пътя три- и четириколесни моторни превозни средства трябва да бъдат оборудвани:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "с аптечка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с пожарогасител",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с въже за теглене",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с инструменти за ремонт",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "48/1",
+      "points": 1,
+      "question": "Превозването на дете под 12 години на предната седалка на лек автомобил е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено, при условие че за него е поставена допълнителна специална седалка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено във всички случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено, при условие че го държи възрастен човек",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено, ако детето е с височина над 120 cm",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "49/1",
+      "points": 1,
+      "question": "Кога водачът е длъжен да използва обезопасителния колан?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "винаги, независимо от това по какъв път се движи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само при движение по път извън населено място",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само при движение по път в населено място",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само при движение със скорост над 50 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "50/1",
+      "points": 1,
+      "question": "В кой от изброените случаи водачът е длъжен да използва обезопасителния колан?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "при движение по път извън населено място",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при движение по път в населено място",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "при движение по автомагистрала",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "само при движение със скорост над 30 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "51/1",
+      "points": 1,
+      "question": "Намаляването на прозрачността на стъклата на задните странични врати на автомобил е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешено, ако автомобилът има от двете страни огледала за виждане назад",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено във всички случаи",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "51/2",
+      "points": 1,
+      "question": "Намаляване на прозрачността на стъклата на задните странични врати на леките автомобили е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено във всичси случаи",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено без ограничение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "се допуска само при наличие на огледала за виждане назад от двете страни на автомобила",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "51/3",
+      "points": 1,
+      "question": "Намаляването на прозрачността на челното и задното стъкла на автомобила, осигуряващи видимостта на водача към пътя е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено във всичси случаи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено, освен за леките автомобили",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено в допустимите граници",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "52/1",
+      "points": 1,
+      "question": "Разрешено ли е тегленето на ремарке без регистрационен номер?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не е разрешено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, когато ремаркето е с допустима максимална маса до 750 kg",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, когато ремаркето се тегли от колесен трактор",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, когато ремаркето е едноосно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "53/1",
+      "points": 1,
+      "question": "Как трябва да постъпите, когато поради движение с ниска скорост причинявате образуване на колона от ППС?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "при първа възможност спирам и пропускам колоната",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "нямам задължение да се съобразявам с превозните средства, движещи се зад мен",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "55/1",
+      "points": 1,
+      "question": "Разрешено ли е водачът на МПС да oрганизира или участва в нерегламентирани състезания по пътищата, отворени за обществено ползване?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не, забранено е във всички случаи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не, освен по пътища извън населените места",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "56/1",
+      "points": 1,
+      "question": "Разрешено ли е водачът на МПС да използва пътищата, отворени за обществено ползване, за други цели, освен в съответствие с тяхното предназначение?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "57/1",
+      "points": 1,
+      "question": "Водачът на ППС е длъжен да не извършва маневри, изразяващи се в последователно внезапно преминаване в лентите за движение:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "само в населените места",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "само извън населените места",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "в населените и извън населените места",
+          "image": null,
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

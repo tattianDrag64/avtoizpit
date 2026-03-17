@@ -1,0 +1,2123 @@
+{
+  "title": "Тема 1: ОСНОВНИ ПОНЯТИЯ",
+  "topic": "1",
+  "questions": [
+    {
+      "number": "1/1",
+      "points": 2,
+      "question": "Участници в движението са:",
+      "image": "data/media/topic_1/q_1_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "водачите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобилите",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "пешеходците",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "лицата, работещи на пътя",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "1/2",
+      "points": 2,
+      "question": "Участници в движението са:",
+      "image": "data/media/topic_1/q_1_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "водачите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пешеходците",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пътните превозни средства",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "моторните превозни средства",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/1",
+      "points": 2,
+      "question": "Участници в движението са:",
+      "image": "data/media/topic_1/q_2_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "водачите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пътниците",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобилите",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "двуколесните превозни средства",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/2",
+      "points": 2,
+      "question": "Участници в движението са:",
+      "image": "data/media/topic_1/q_2_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пешеходците",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "лицата, работещи на пътя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пътните превозни средства",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "самоходните машини",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/3",
+      "points": 2,
+      "question": "Извън населените места, при липса на банкет, лицата бутащи мотопед са длъжни да се движат по платното за движение, като:",
+      "image": "data/media/topic_1/q_2_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "се придържат възможно най-близо до дясната му граница",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "се придържат възможно най-близо до лявата му граница",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/6",
+      "points": 2,
+      "question": "Кои от изброените лица се считат за пешеходци?",
+      "image": "data/media/topic_1/q_2_6.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "които бутат пътно превозно средство без двигател и с широчина, по-малка от 1 метър",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "които бутат велосипед",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "които бутат мотопед или мотоциклет",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "които водят ездитни животни по пътищата",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/1",
+      "points": 2,
+      "question": "Водач с правоспособност за управление на МПС от категория А има право да управлява и МПС от:",
+      "image": "data/media/topic_1/q_5_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "категория АМ",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "категория А1",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "категория В1",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "категория Ткт",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "6/1",
+      "points": 2,
+      "question": "Водач с правоспособност за управление на МПС от категория А1 има право да управлява и МПС от:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "категория АМ",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "категория Ткт",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "категория А2",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "категория А",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "7/1",
+      "points": 1,
+      "question": "Разрешено ли е водач с правоспособност за категория Ткт (колесен трактор) да управлява мотопед?",
+      "image": "data/media/topic_1/q_7_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "7/2",
+      "points": 1,
+      "question": "Водач с правоспособност за управление на МПС от категория Ткт (колесен трактор) има право да управлява и:",
+      "image": "data/media/topic_1/q_7_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "мотопед",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "двуколесни МПС от категория А2",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "двуколесни МПС от категория А1",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "автомобили от категория В1",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "7/3",
+      "points": 1,
+      "question": "Водач с правоспособност за управление на МПС от категория “Ткт” (колесен трактор) има право да управлява и МПС от:",
+      "image": "data/media/topic_1/q_7_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "категория АМ",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "категория А1",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "категория В1",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "категория С1",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/1",
+      "points": 2,
+      "question": "Автомобил, с допустима максимална маса над 3,5 т, е разрешено да се управлява с правоспособност за категория В, ако броят на местата за сядане, без мястото на водача, не надвишават 8.",
+      "image": "data/media/topic_1/q_8_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "9/1",
+      "points": 2,
+      "question": "Разрешено ли е водач с правоспособност за категория В да управлява товарен автомобил?",
+      "image": "data/media/topic_1/q_9_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "да, когато допустимата му максимална маса не надвишава 3,5 t",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, когато масата му с товар не надвишава 3,5 t",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, когато масата на товара не надвишава 3,5 t",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "9/2",
+      "points": 2,
+      "question": "На водач с правоспособност за категория В е разрешено да управлява товарен автомобил, когато:",
+      "image": "data/media/topic_1/q_9_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "допустимата максимална маса на автомобила не надвишава 3,5 t",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "товара на автомобила не надвишава 3,5 t",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "водачът има стаж над 5 години",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "притежава правоспособност за категория Ткт",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/1",
+      "points": 2,
+      "question": "Водач с правоспособност за управление на МПС от категория В1 има право да управлява и:",
+      "image": "data/media/topic_1/q_10_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "мотопед",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мотоциклет",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "колесен трактор",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "11/1",
+      "points": 2,
+      "question": "Водач с правоспособност за управление на МПС от категория В има право да управлява и МПС от:",
+      "image": "data/media/topic_1/q_11_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "категория АМ",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "категория В1",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "категория Ткт",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "категория А1",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "15/2",
+      "points": 2,
+      "question": "Състав от МПС от категория В с допустимата максимална маса над 7000 kg но не повече от 12000 kg е разрешено да се управлява с правоспособност за:",
+      "image": "data/media/topic_1/q_15_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "категория С1Е",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "категория С1",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "категория В",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "категория ВЕ",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "16/2",
+      "points": 2,
+      "question": "На водач с правоспособност за категория ВЕ е разрешено да управлява състав от ППС с теглещо превозно средство от категория В и ремарке с допустима максимална маса не повече от:",
+      "image": "data/media/topic_1/q_16_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "3500 kg",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "2500 kg",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "1250 kg",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "750 kg",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/1",
+      "points": 2,
+      "question": "Кои от изброените пътни превозни средства са моторни?",
+      "image": "data/media/topic_1/q_18_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "мотопедите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "велосипедите",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "тракторите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "тролейбусите",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "18/2",
+      "points": 2,
+      "question": "Кои от изброените пътни превозни средства са моторни?",
+      "image": "data/media/topic_1/q_18_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "мотопедите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобилите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "тракторите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трамваите",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/3",
+      "points": 2,
+      "question": "Кои от изброените пътни превозни средства са моторни?",
+      "image": "data/media/topic_1/q_18_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "автомобилите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "тракторите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "велосипедите",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "трамваите",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/1",
+      "points": 2,
+      "question": "Тракторът принадлежи към групата на:",
+      "image": "data/media/topic_1/q_19_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътните превозни средства",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "моторните превозни средства",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "товарните автомобили",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "специалните автомобили",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/2",
+      "points": 2,
+      "question": "Трамваят е релсово превозно средство, което:",
+      "image": "data/media/topic_1/q_19_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "се приравнява към групата на пътните превозни средства",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не се счита за моторно превозно средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "се приравнява към автомобилите",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "се приравнява към тролейбусите",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/3",
+      "points": 2,
+      "question": "Трамваят е релсово превозно средство, което се приравнява към групата на моторните превозни средства.",
+      "image": "data/media/topic_1/q_19_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/4",
+      "points": 2,
+      "question": "Трамваите се приравняват към:",
+      "image": "data/media/topic_1/q_19_4.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътните превозни средства",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "моторните превозни средства",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "специалните автомобили",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "тролейбусите",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "24/1",
+      "points": 2,
+      "question": "Леки са автомобилите, предназначени за превоз на пътници с не повече от:",
+      "image": "data/media/topic_1/q_24_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "8 места за сядане без мястото на водача",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "6 места за сядане без мястото на водача",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "10 места за сядане без мястото на водача",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "12 места за сядане без мястото на водача",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "25/1",
+      "points": 2,
+      "question": "Специалните автомобили:",
+      "image": "data/media/topic_1/q_25_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "имат постоянно монтирана апаратура, която не позволява използването им за други цели",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "са обозначени с жълта пробляскваща светлина",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "сигнализират със синя или червена пробляскваща светлина",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ползват специален режим на движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/1",
+      "points": 2,
+      "question": "Мотопедът има двигател с работен обем до 50 cm³ и конструктивна максимална скорост, която не надвишава 45 km/h.",
+      "image": "data/media/topic_1/q_26_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/2",
+      "points": 2,
+      "question": "Двигателят на мотопеда е с работен обем до:",
+      "image": "data/media/topic_1/q_26_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "50 cm³",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "30 cm³",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "75 cm³",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "125 cm³",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "27/1",
+      "points": 2,
+      "question": "Конструктивната максимална скорост на мотопеда е не по-голяма от:",
+      "image": "data/media/topic_1/q_27_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "45 km/h",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "50 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "55 km/h",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "60 km/h",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "28/1",
+      "points": 2,
+      "question": "Състав от пътни превозни средства са:",
+      "image": "data/media/topic_1/q_28_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "механично свързани ППС, които участват в движението като едно цяло",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "МПС с полуремарке",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "МПС теглещо ремарке",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобилите с допълнително монтирани съоръжения",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "28/2",
+      "points": 2,
+      "question": "Състав от пътни превозни средства са:",
+      "image": "data/media/topic_1/q_28_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "автомобил с ремарке",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобил с полуремарке",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобил, който тегли друг повреден автомобил",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "автомобилите с допълнително монтирани съоръжения",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "29/1",
+      "points": 2,
+      "question": "Масата с товар на превозното средство:",
+      "image": "data/media/topic_1/q_29_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "включва масата на превозното средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не включва масата на водача",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не включва масата на пътниците",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "включва масата на товара",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "29/2",
+      "points": 2,
+      "question": "\"Допустима максимална маса\" на превозното средство е:",
+      "image": "data/media/topic_1/q_29_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разрешената от компетентните органи максимална маса в натоварено състояние",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "максималната маса в натоварено състояние, посочена от производителя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "максималната маса на превозното средство без товар",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешената товароносимост на превозното средство",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "30/1",
+      "points": 2,
+      "question": "Двуколесно МПС, с работен обем на двигателя до 50 cm³ и конструктивна максимална скорост над 45 km/h, принадлежи към:",
+      "image": "data/media/topic_1/q_30_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "категория А",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "категория В1",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "категория В",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "категория АМ",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "31/2",
+      "points": 2,
+      "question": "За да принадлежи към категория А, масата на моторното превозно средство с три колела не трябва да надвишава:",
+      "image": "data/media/topic_1/q_31_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "400 kg",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "550 kg",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "750 kg",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "32/1",
+      "points": 2,
+      "question": "Мотоциклетите от категория А1 са с максимална мощност не по-голяма от:",
+      "image": "data/media/topic_1/q_32_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "11 kW",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "7 kW",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "17 kW",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "25 kW",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "33/1",
+      "points": 2,
+      "question": "Каква е максималната стойност на работния обем на двигателя на мотоциклетите от категория А1?",
+      "image": "data/media/topic_1/q_33_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "125 cm³",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "75 cm³",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "175 cm³",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "250 cm³",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "33/2",
+      "points": 2,
+      "question": "Кои от изброените показатели се използват за да се определят мотоциклетите, които принадлежат към категория А1?",
+      "image": "data/media/topic_1/q_33_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "работният обем на двигателя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мощността на двигателя",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "отношението мощност/тегло",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разположението на колелата спрямо средната ос на мотоциклета",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "33/3",
+      "points": 2,
+      "question": "Кое от изброените отношения се използва при определяне на мотоциклетите, които принадлежат към категория А1?",
+      "image": "data/media/topic_1/q_33_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "мощност/тегло",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "мощност/обем на двигателя",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "обем на двигателя/тегло",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "34/1",
+      "points": 2,
+      "question": "Каква е максималната стойност на масата без товар на автомобилите от категория В1 предназначени за превоз на товари?",
+      "image": "data/media/topic_1/q_34_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "550 kg",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "1250 kg",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "750 kg",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "400 kg",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "34/2",
+      "points": 2,
+      "question": "Автомобилите от категория В1, предназначени за превоз на пътници, имат маса без товар не по-голяма от:",
+      "image": "data/media/topic_1/q_34_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "400 kg",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "550 kg",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "750 kg",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "900 kg",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "35/1",
+      "points": 2,
+      "question": "Към МПС от категория В принадлежат товарните автомобили с допустима максимална маса не повече от:",
+      "image": "data/media/topic_1/q_35_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "3500 kg",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "2500 kg",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "4500 kg",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "7500 kg",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "36/1",
+      "points": 2,
+      "question": "Към МПС от категория В принадлежат автомобили, за превоз на пътници, които, без мястото на водача, имат не повече от:",
+      "image": "data/media/topic_1/q_36_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "8 места за сядане",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "6 места за сядане",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "9 места за сядане",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "12 места за сядане",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "37/1",
+      "points": 2,
+      "question": "Правилата за движение в населено място се прилагат:",
+      "image": "data/media/topic_1/q_37_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "след знака, с който е обозначено началото на населеното място",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "от първата сграда в населеното място",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "по всички участъци от пътя, по които се движат пешеходци",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "38/1",
+      "points": 2,
+      "question": "Кои от изброените правила се прилагат при движение в населено място?",
+      "image": "data/media/topic_1/q_38_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътниците в лекия автомобил може да не използват обезопасителните колани",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "по двулентовите двупосочни пътища пешеходците могат да пресичат платното за движение и извън пешеходните пътеки",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "допуска се паркиране на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да се паркира на обозначени места върху тротоарите",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "38/2",
+      "points": 2,
+      "question": "Кои от изброените правила се прилагат при движение в населено място?",
+      "image": "data/media/topic_1/q_38_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "ако няма други ограничения, се спазва ограничението на скоростта в населено място",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "допуска се паркиране на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "няма ограничения за използване на звуков сигнал",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "водачът не е длъжен да ползва обезопасителен колан",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "38/3",
+      "points": 2,
+      "question": "Кои от изброените правила се прилагат при движение в населено място?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "допуска се паркиране на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да се паркира на обозначени места върху тротоарите",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "забранено е паркирането на платното за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "няма ограничение за паркиране върху тротоарите",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/1",
+      "points": 2,
+      "question": "Коя част от пътя на показаната схема е означена с буквата „А”?",
+      "image": "data/media/topic_1/q_39_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътна лента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пътното платно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "платното за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/2",
+      "points": 2,
+      "question": "Коя част от пътя на показаната схема е означена с буквата „B”?",
+      "image": "data/media/topic_1/q_39_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пътното платно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "пътна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "39/3",
+      "points": 2,
+      "question": "Коя част от пътя на показаната схема е означена с буквата „C”?",
+      "image": "data/media/topic_1/q_39_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътното платно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "платното за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "пътна лента",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "40/1",
+      "points": 2,
+      "question": "Платното за движение включва:",
+      "image": "data/media/topic_1/q_40_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътните ленти",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "тротоарите",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "пътните банкети",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "островите на платното за движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "41/1",
+      "points": 2,
+      "question": "\"Пътното платно\" включва:",
+      "image": "data/media/topic_1/q_41_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътните банкети",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "отводнителните канавки",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "островите на платното за движение",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "42/1",
+      "points": 2,
+      "question": "Тротоарът е част от:",
+      "image": "data/media/topic_1/q_42_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътното платно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "платното за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "най-дясната пътна лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разделителната ивица",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "42/2",
+      "points": 2,
+      "question": "Пътният банкет е част от:",
+      "image": "data/media/topic_1/q_42_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "пътното платно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "платното за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "най-дясната пътна лента",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разделителната ивица",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "43/1",
+      "points": 2,
+      "question": "“Граница на платното за движение” е линията:",
+      "image": "data/media/topic_1/q_43_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "с която се очертава “ВUS”-лентата",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с която се очертава края на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с която се очертават островите на платното за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с която се отделят пътните ленти",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "43/2",
+      "points": 2,
+      "question": "„Граница на платното за движение” е линията, очертана или не с пътна маркировка, която отделя платното за движение от другите конструктивни елементи на пътното платно.",
+      "image": "data/media/topic_1/q_43_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "43/3",
+      "points": 2,
+      "question": "“Граница на платното за движение” е линията, очертана или не, с пътна маркировка, която отделя пътните платна едно от друго.",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "43/4",
+      "points": 2,
+      "question": "“Граница на платното за движение” е линията, очертана или не, с пътна маркировка, която отделя:",
+      "image": "data/media/topic_1/q_43_4.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "платното за движение от другите конструктивни елементи на пътното платно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "пътните платна едно от друго",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "пътните ленти една от друга",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "44/1",
+      "points": 2,
+      "question": "Линията, с която се очертава “ВUS”-лентата, е граница на платното за движение.",
+      "image": "data/media/topic_1/q_44_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "45/1",
+      "points": 2,
+      "question": "Разделителната ивица е надлъжна част от пътя, която:",
+      "image": "data/media/topic_1/q_45_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "разделя пътя на отделни платна за движение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разделя пътя на отделни ленти за движение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "отделя платното за движение от другите елементи на пътя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "46/1",
+      "points": 2,
+      "question": "Видимостта е намалена при:",
+      "image": "data/media/topic_1/q_46_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "мъгла",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "проливен дъжд",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "силен снеговалеж",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "завой",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "47/1",
+      "points": 2,
+      "question": "Видимостта е намалена при:",
+      "image": "data/media/topic_1/q_47_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "здрач",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "запрашеност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "стръмни наклони",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "завои",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "47/2",
+      "points": 2,
+      "question": "Видимостта е намалена при:",
+      "image": "data/media/topic_1/q_47_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "здрач",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "запрашеност",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "задименост",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "препятствия, които пречат на видимостта",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "48/1",
+      "points": 2,
+      "question": "На показаната фигура видимостта е:",
+      "image": "data/media/topic_1/q_48_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "намалена",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ограничена",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "49/1",
+      "points": 2,
+      "question": "Видимостта е ограничена при:",
+      "image": "data/media/topic_1/q_49_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "стръмни наклони",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "завои",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "запрашеност",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "крайпътни обекти, които ограничават видимостта",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "50/1",
+      "points": 2,
+      "question": "Видимостта е ограничена при:",
+      "image": "data/media/topic_1/q_50_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "стръмни наклони",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "завои",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "здрач",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мъгла",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "50/2",
+      "points": 2,
+      "question": "Видимостта е ограничена при:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "препятствия, които пречат на видимостта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "крайпътни обекти, които ограничават видимостта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "проливен дъжд",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "силен снеговалеж",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "50/3",
+      "points": 2,
+      "question": "Видимостта е ограничена при:",
+      "image": "data/media/topic_1/q_50_3.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "стръмни наклони",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "препятствия, които пречат на видимостта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "крайпътни обекти, които ограничават видимостта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "запрашеност",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "51/1",
+      "points": 2,
+      "question": "На показаната фигура видимостта е:",
+      "image": "data/media/topic_1/q_51_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "ограничена",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "намалена",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "52/1",
+      "points": 2,
+      "question": "Триколесно МПС задвижвано от електродвигател, с конструктивна максимална скорост не по-висока от 45 km/h, се управлява с правоспособност за категория АМ ако максималната постоянна номинална мощност на двигателя е:",
+      "image": "data/media/topic_1/q_52_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "не повече от 3 kW",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не повече от 4 kW",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не повече от 5 kW",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не повече от 6 kW",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "52/2",
+      "points": 2,
+      "question": "Към категория АМ принадлежат превозни средства с конструктивна максимална скорост до 45 km/h и двигатели с вътрешно горене с работен обем до 50 cm3, които са:",
+      "image": "data/media/topic_1/q_52_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "с две колела",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с три колела",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с четири колела и маса без товар не повече от 350 kg",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с четири колела и маса без товар не повече от 400 kg",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "53/1",
+      "points": 2,
+      "question": "Триколесни моторни превозни средства с мощност по-голяма от 15 kW се управляват с правоспособност за:",
+      "image": "data/media/topic_1/q_53_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "категория АМ",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "категория А1",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "категория А",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "категория В1",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "53/2",
+      "points": 2,
+      "question": "Триколесно МПС задвижвано от електродвигател с максималната постоянна номинална мощност на двигателя над 4 kW, когато мощността не надвишава 15 kW се управлява с правоспособност за:",
+      "image": "data/media/topic_1/q_53_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "категория АМ",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "категория А1",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "категория А",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "категория А2",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "54/1",
+      "points": 2,
+      "question": "Триколесни моторни средства (със симетрично разположени колела), с двигател с работен обем на цилиндъра над 50 cm3 и/или с конструктивна максимална скорост, по-висока от 45 km/h се управляват:",
+      "image": "data/media/topic_1/q_54_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "с правоспособност за категория АМ",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с правоспособност за категория А1",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "с правоспособност за категория А",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "с правоспособност за категория В1",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "54/2",
+      "points": 2,
+      "question": "С правоспособност за категория А1 може да се управляват триколесните моторни превозни средства с мощност, която не превишава:",
+      "image": "data/media/topic_1/q_54_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "11 kW",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "13 kW",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "15 kW",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "9 kW",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "56/1",
+      "points": 2,
+      "question": "Каква е максималната мощността на двигателя на мотоциклет, който може да се управлява с правоспособност за категория А2?",
+      "image": "data/media/topic_1/q_56_1.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "35 kW",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "25 kW",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "15 kW",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "11 kW",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "56/2",
+      "points": 2,
+      "question": "Колко е максималният работен обем на двигателя с вътрешно горене на мотоциклет, който може да се управлява с правоспособност за категория А2?",
+      "image": "data/media/topic_1/q_56_2.png",
+      "video": null,
+      "answers": [
+        {
+          "text": "няма ограничение",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "125 cm³",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "175 cm³",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "250 cm³",
+          "image": null,
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

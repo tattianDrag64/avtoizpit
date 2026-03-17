@@ -1,0 +1,836 @@
+{
+  "title": "Тема 14: ОРГАНИЗАЦИЯ НА ПЪТУВАНЕТО",
+  "topic": "14",
+  "questions": [
+    {
+      "number": "1/1",
+      "points": 1,
+      "question": "Движението при едни и същи условия, по ежедневно използван маршрут, води до привикване с пътната обстановка и отслабване на вниманието.",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "1/2",
+      "points": 1,
+      "question": "Движението при едни и същи условия, по ежедневно използван маршрут:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "води до привикване с пътната обстановка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "води до отслабване на вниманието при пътуването",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "позволява на водача да се движи безопасно, със скорост по-висока от разрешената",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "2/1",
+      "points": 1,
+      "question": "При пътуване на дълги разстояния за водачът с малък опит ще бъде по- безопасно ако:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "избягва пътуването през нощта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не се движи с високи скорости",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "избягва движението по автомагистрали",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "3/1",
+      "points": 1,
+      "question": "При предстоящо пътуване на дълго разстояние придвижването ще бъде по-безопасно и улеснено:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "ако предварително изберем маршрут",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ако предварително планираме подходящи места за спиране за почивка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ако придвижването се извършва с по-малко спирания",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ако движението се извършва през нощта",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "4/1",
+      "points": 1,
+      "question": "Причина за по-бързото настъпване на умора у водача на МПС са:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "неправилната стойка на тялото по време на управлението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разговорите с пътниците в автомобила",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "рекламните пана край пътя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "5/1",
+      "points": 1,
+      "question": "Неправилното положение на тялото на водача по време на управление води до по-бърза умора.",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "6/1",
+      "points": 1,
+      "question": "Какви са последиците за водача, когато той управлява продържително време при нерегулирана седалка?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "по-бързо настъпване на умора",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "натоварване и болки в гръбначния стълб и мускулатурата",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "остава по-дълго време концентриран",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "намаляване на умората",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "8/1",
+      "points": 1,
+      "question": "Когато защитната каска на водача на двуколесно МПС има пукнатина е необходимо:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "каската да се подмени с нова",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "МПС да се управлява с ниска скорост",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "каската да се залепи",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "9/1",
+      "points": 1,
+      "question": "Водачът не е защитен достатъчно при управление на двуколесно МПС, когато:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "защитната му каска е с пукнатина",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "няма предназначена специално за това екипировка",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не работят пътепоказателите на двуколесното МПС",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/1",
+      "points": 1,
+      "question": "При управление на двуколесно МПС в населено място, водачът задължен ли е да използва предпазна каска?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да, във всички случаи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, но само при движение с висока скорост",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "10/2",
+      "points": 1,
+      "question": "При управление на двуколесно МПС извън населено място водачът трябва ли да използва предпазна каска?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да, във всички случаи",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, но само при управление на мотоциклет",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "11/1",
+      "points": 1,
+      "question": "Превозването на предмети върху покрива на автомобила води до увеличаване на разхода на гориво.",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "11/2",
+      "points": 1,
+      "question": "Превозването на предмети върху покрива на автомобила води до:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "увеличаване на разхода на гориво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "увеличаване на устойчивостта на автомобила в завой",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "увеличаване на стабилността на автомобила при страничен вятър",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "12/1",
+      "points": 1,
+      "question": "При движение на превозното средство разходът на гориво:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "се увеличава при превозване на предмети върху покрива на автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "се увеличава при понижено налягане на въздуха в автомобилните гуми",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "намалява при често използване на спирачките",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "намялява при рязко увеличаване на скоростта",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "12/2",
+      "points": 1,
+      "question": "При движение на превозното средство разходът на гориво се увеличава при:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "превозване на предмети върху покрива на автомобила",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "понижено налягане на въздуха в автомобилните гуми",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "по-рядко използване на спирачките",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "рязко увеличаване на скоростта",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "13/1",
+      "points": 1,
+      "question": "Разрешено ли е зареждането с гориво да се извършва при работещ двигател на автомобила?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "14/1",
+      "points": 1,
+      "question": "При зареждане на автомобила с гориво пушенето е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено само извън автомобила",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено само в автомобила",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "15/1",
+      "points": 1,
+      "question": "Поддържането на табелите с регистрационните номера на превозното средство чисти и видими е задължение на:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "водача",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "собственика на МПС",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "пътниците",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "16/1",
+      "points": 1,
+      "question": "Как влияе върху управляемостта на превозното средство пониженото налягане на въздуха в гумите?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "влошава управляемостта",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "подобрява управляемостта",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не влияе на управляемостта",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "16/2",
+      "points": 1,
+      "question": "Оказва ли влияние върху управляемостта на превозното средство намаленото налягане на въздуха в гумите?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "17/1",
+      "points": 1,
+      "question": "Какво влияние оказва ниското налягане на въздуха в гумите върху поведението на превозното средство?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "влошава управляемостта на превозното средство",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "увеличава разхода на гориво",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не оказва влияние",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/1",
+      "points": 1,
+      "question": "Пониженото налягане на въздуха в автомобилните гуми води до увеличаване на разхода на гориво.",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "18/2",
+      "points": 1,
+      "question": "Как влияе пониженото налягане на въздуха в автомобилните гуми върху разхода на гориво?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "увеличава го",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "намалява го",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не оказва влияние",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "19/1",
+      "points": 1,
+      "question": "Ако по време на движение при натискане спирачният педал “потъне” и спирачките не се задействат, водачът трябва:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да отпусне бързо педала и пак да го натисне",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да продължи да натиска педала, без да го отпуска",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да натисне педала на съединителя",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "20/1",
+      "points": 1,
+      "question": "Ако водач трябва да управлява МПС, но преди това е консумирал алкохол:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да изчака да премине въздействието на алкохола",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "трябва да спи около 2 часа",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "достатъчно е да изпие едно силно кафе или силен чай без захар",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "достатъчно е да изпие студена енергийна напитка",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "21/1",
+      "points": 1,
+      "question": "Какъв съвет ще дадете на водач, който е употребил алкохол?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да се придвижи с такси или друг обществен транспорт",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да изчака да премине действието на алкохола",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да изпие чаша силно кафе и след това да управлява",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да управлява внимателно и да се движи с ниска скорост",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "22/1",
+      "points": 1,
+      "question": "Ако водачът трябва да приеме лекарство, за което не знае дали е съвместимо с управлението на МПС:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "преди да приеме лекарството, трябва да се консултира с лекар или фармацевт",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да приеме лекарството, но трябва за приеме и тонизиращи напитки",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "не трябва да продължи да управлява след приемане на лекарството, ако не знае дали е съвместимо с управлението",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "преди да приеме лекарството, трябва да се запознае с описанието на лекарството в листовката за пациента",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "23/1",
+      "points": 1,
+      "question": "Има ли лекарства, след приемането на които е забранено управлението на МПС?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "да",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "не",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "24/1",
+      "points": 1,
+      "question": "Как трябва да постъпите ако се налага да управлявате МПС, а приемате лекарство, за което не знаете дали е съвместимо с управлението?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "трябва да се запозная с описанието на лекарството в листовката за пациента",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "може да приема лекарството и да управлявам ако се чувствам добре",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "мога да се доверя на съвет от приятел или роднина и да управлявам",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "преди да приема лекарството, трябва да се консултирам с лекар или фармацевт",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "number": "25/1",
+      "points": 1,
+      "question": "Как трябва да постъпите, ако се налага да пътувате, но сте приели лекарство, което влияе отрицателно при уравлението на автомобила?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "ще осигуря друг водач за пътуването",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "ще управлявам, като се движа с ниска скорост",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "ще управлявам, като избягвам участъци с интензивно движение",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "26/1",
+      "points": 1,
+      "question": "Трябва ли да се управлява МПС при влошено здравословно състояние?",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "не трябва да се управлява",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "да, но след това трябва да се отдели повече време за почивка",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "да, но трябва да се вземе подходящо лекарство преди управлението",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "27/1",
+      "points": 1,
+      "question": "Управление на МПС след употреба на упойващо вещество е:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "забранено",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "разрешено, без ограничение",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "разрешено, когато се взема по лекарско предписание",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "28/1",
+      "points": 1,
+      "question": "На водача е забранено да управлява пътно превозно средство с концентрация на алкохол в кръвта над 0,5 на хиляда и/или след употреба на наркотични вещества или техни аналози:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "29/1",
+      "points": 1,
+      "question": "На водача е забранено да управлява пътно превозно средство, което е спряно от движение и няма издадено разрешение за временно движение:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": true
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "number": "30/1",
+      "points": 1,
+      "question": "На водача на пътно превозно средство е позволено да извършва маневри, изразяващи се в последователно внезапно преминаване в лентите за движение:",
+      "image": null,
+      "video": null,
+      "answers": [
+        {
+          "text": "правилно",
+          "image": null,
+          "correct": false
+        },
+        {
+          "text": "неправилно",
+          "image": null,
+          "correct": true
+        }
+      ]
+    }
+  ]
+}
